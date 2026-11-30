@@ -83,7 +83,6 @@ def card(s, images_dir):
     img = Image.new("RGB", (W, H), BG); d = ImageDraw.Draw(img)
     d.text((M, 96), "juujuu collects", font=F_BRAND, fill=CREAM)
     d.text((M, 182), s["theme"], font=F_THEME, fill=GREY)
-    d.text((W - M, 100), f"no. {s['no']:02d}", font=F_NO, fill=GOLD, anchor="ra")
     for k, w in enumerate(s["works"]):
         x = M + k * (PW + GAP)
         art = cover(Image.open(fetch(w, images_dir)), PW, PH, w.get("focus_x", .5), w.get("focus_y", .5), w.get("trim", False))

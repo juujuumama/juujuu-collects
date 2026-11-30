@@ -1,11 +1,13 @@
 """juujuu collects: daily post kit.
 
   python3 kit.py next                 # number of the next set still to be drafted
-  python3 kit.py render <no> [cache]  # render cards/no-XX.jpg + captions for one set
+  python3 kit.py render <no> [cache]  # render cards/<theme>.jpg + captions for one set
+  python3 kit.py drafted <no> <x_post_id> <bluesky_post_id>  # log drafts + posted works
 
 render picks a template from the works' colours (unless the set names one with "template"),
-writes cards/no-XX.jpg (X + Bluesky safe, under 950 KB) and cards/no-XX.json with the
-x and bluesky captions, the template used and the public image url.
+writes cards/<theme>.jpg (X + Bluesky safe, under 950 KB) and cards/<theme>.json with the
+x and bluesky captions, the reply, the template used and the public image url.
+sets keep a "no" internally for ordering only; it never appears on a card or in a post.
 """
 import colorsys, io, json, os, re, sys
 from PIL import Image
@@ -55,12 +57,16 @@ def handle_bsky(w):
     b = w.get("bsky")
     return f"@{b.lower()}" if b else w["artist"].lower()
 
+HEADER = "juujuu collects: a selection of artworks from my vault"
+REPLY = f"full collection → {VAULT}"
+
 def caption(s, platform):
+    """main post text; the vault link goes in the reply (REPLY)."""
     h = handle_x if platform == "x" else handle_bsky
-    lines = [f"juujuu collects no. {s['no']:02d} ✦", ""]
-    lines += [f"\"{w['title'].lower()}\" by {h(w)}" for w in s["works"]]
-    lines += ["", s["why"].lower(), "", f"full collection → {VAULT}"]
-    return "\n".join(lines)
+    return "\n".join([HEADER, ""] + [f"\"{w['title'].lower()}\" by {h(w)}" for w in s["works"]])
+
+def slug(s):
+    return re.sub(r"[^a-z0-9]+", "-", s["theme"].lower()).strip("-")
 
 def save_jpeg(img, path):
     for q in (92, 88, 84, 80, 76, 72):
@@ -77,19 +83,34 @@ def render(no, cache):
     rng = np.random.default_rng(no * 101 + len(tname))
     img = T.TEMPLATES[tname](s, cache, rng).convert("RGB")
     os.makedirs(os.path.join(HERE, "cards"), exist_ok=True)
-    jpg = os.path.join(HERE, "cards", f"no-{no:02d}.jpg")
+    jpg = os.path.join(HERE, "cards", f"{slug(s)}.jpg")
     size, q = save_jpeg(img, jpg)
     meta = {"no": no, "theme": s["theme"], "template": tname,
-            "image_url": f"{REPO_RAW}/cards/no-{no:02d}.jpg",
-            "caption_x": caption(s, "x"), "caption_bluesky": caption(s, "bluesky"),
+            "image_url": f"{REPO_RAW}/cards/{slug(s)}.jpg",
+            "caption_x": caption(s, "x"), "caption_bluesky": caption(s, "bluesky"), "reply": REPLY,
             "missing_handles": [w["artist"] for w in s["works"] if not w.get("x")]}
-    json.dump(meta, open(os.path.join(HERE, "cards", f"no-{no:02d}.json"), "w"), indent=1, ensure_ascii=False)
+    json.dump(meta, open(os.path.join(HERE, "cards", f"{slug(s)}.json"), "w"), indent=1, ensure_ascii=False)
     s["template"] = tname; save_sets(sets)
     print(json.dumps({**meta, "bytes": size, "jpeg_quality": q, "bluesky_chars": len(meta["caption_bluesky"])}, ensure_ascii=False, indent=1))
+
+def mark_drafted(no, x_id, bsky_id):
+    """record the buffer drafts and add the set's works to posted.json so they never repeat."""
+    import datetime
+    sets = load_sets(); s = next(x for x in sets if x["no"] == no)
+    s["status"] = "drafted"; s["buffer"] = {"x": x_id, "bluesky": bsky_id}
+    save_sets(sets)
+    lp = os.path.join(HERE, "posted.json")
+    led = json.load(open(lp)) if os.path.exists(lp) else {}
+    for w in s["works"]:
+        led[w["token"]] = {"artist": w["artist"], "title": w["title"], "theme": s["theme"],
+                           "drafted": datetime.date.today().isoformat()}
+    json.dump(led, open(lp, "w"), indent=1, ensure_ascii=False)
 
 if __name__ == "__main__":
     cmd = sys.argv[1]
     if cmd == "next":
         print(next((s["no"] for s in load_sets() if s.get("status", "planned") == "planned"), "none"))
+    elif cmd == "drafted":
+        mark_drafted(int(sys.argv[2]), sys.argv[3], sys.argv[4])
     elif cmd == "render":
         render(int(sys.argv[2]), sys.argv[3] if len(sys.argv) > 3 else os.path.join(HERE, "cache"))

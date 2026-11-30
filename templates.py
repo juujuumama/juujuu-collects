@@ -140,7 +140,6 @@ def t_scraps(s, imgdir, rng):
     c = grain((W, H), bg, 5, seed=s["no"]).convert("RGBA"); d = ImageDraw.Draw(c)
     d.text((120, 78), "juujuu collects", font=F("serif", 92), fill=ink)
     d.text((124, 200), s["theme"], font=F("type", 32), fill=dim)
-    d.text((W - 120, 112), f"no. {s['no']:02d}", font=F("type", 44), fill=gold, anchor="ra")
     PW, PH, GAP, X0, Y0 = 600, 780, 120, 150, 300
     rots = rng.uniform(-1.6, 1.6, 3)
     for k, w in enumerate(s["works"]):
@@ -160,7 +159,6 @@ def t_newsprint(s, imgdir, rng):
     bg = (233, 228, 218); ink, dim, red = (28, 26, 23), (118, 112, 102), (150, 58, 40)
     c = grain((W, H), bg, 7, seed=s["no"]).convert("RGBA"); d = ImageDraw.Draw(c)
     d.text((120, 84), "juujuu collects", font=F("serif", 96), fill=ink)
-    d.text((W - 120, 100), f"no. {s['no']:02d}", font=F("serif-i", 70), fill=red, anchor="ra")
     d.text((124, 196), s["theme"], font=F("serif-i", 44), fill=dim)
     d.line([(120, 268), (W - 120, 268)], fill=(190, 183, 170), width=2)
     PW, PH, GAP, X0, Y0 = 620, 800, 90, 135, 330
@@ -180,7 +178,6 @@ def t_tape(s, imgdir, rng):
     c = grain((W, H), bg, 4, seed=s["no"]).convert("RGBA"); d = ImageDraw.Draw(c)
     d.text((120, 96), "juujuu collects", font=F("inter", 60), fill=ink)
     d.text((122, 178), s["theme"], font=F("serif-i", 46), fill=dim)
-    d.text((W - 120, 104), f"no. {s['no']:02d}", font=F("type", 46), fill=gold, anchor="ra")
     PW, PH, GAP, X0 = 620, 800, 90, 135
     ys = [312, 290, 324]; rots = [-.8, .5, -.3]
     for k, w in enumerate(s["works"]):
@@ -208,7 +205,6 @@ def t_band(s, imgdir, rng):
     sd.text((70 + w1 + 30, 86), f"— {s['theme']}", font=fb, fill=(105, 98, 88), anchor="ls")
     strip = rotate(strip, -1.2)
     shadow_paste(c, strip, (92, 70), (4, 8), 10, 0.6)
-    d.text((W - 120, 150), f"no. {s['no']:02d}", font=F("type", 46), fill=(212, 175, 95), anchor="rs")
     PW, PH, GAP, X0, Y0 = 640, 820, 80, 120, 300
     for k, w in enumerate(s["works"]):
         x = X0 + k * (PW + GAP)

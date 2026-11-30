@@ -1,0 +1,10 @@
+{
+ "_about": "confirmed handles, keyed by the artist's vault name. these win over the vault profile links. x: null means never tag on x (use the plain name).",
+ "Domino111": {
+  "x": "dominoart11"
+ },
+ "NiNiOLA": {
+  "x": "Niniola4u",
+  "note": "confirmed by sierra; the vault link @Sammyybee1 is suspended"
+ }
+}

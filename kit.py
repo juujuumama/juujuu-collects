@@ -50,15 +50,26 @@ def pick_template(s, cache, previous=None):
         if t != previous: return t
     return fits[0]
 
+def overrides():
+    p = os.path.join(HERE, "handles.json")
+    return json.load(open(p)) if os.path.exists(p) else {}
+
+def resolved(w, platform):
+    """handle to tag, or None. a confirmed entry in handles.json wins over the vault link."""
+    o = overrides().get(w["artist"], {})
+    if platform in o: return o[platform]
+    return w.get("x") if platform == "x" else w.get("bsky")
+
 def handle_x(w):
-    return f"@{w['x'].lower()}" if w.get("x") else f"[@handle? — {w['artist'].lower()}]"
+    h = resolved(w, "x")
+    return f"@{h.lower()}" if h else w["artist"].lower()     # no handle: plain username, no tag
 
 def handle_bsky(w):
-    b = w.get("bsky")
-    return f"@{b.lower()}" if b else w["artist"].lower()
+    h = resolved(w, "bluesky")
+    return f"@{h.lower()}" if h else w["artist"].lower()
 
-HEADER = "juujuu collects: a selection of artworks from my vault"
-REPLY = f"full collection → {VAULT}"
+HEADER = "juujuu collects: a selection of artworks from my vault 🔒"
+REPLY = f"see my full collection → {VAULT}"
 
 def caption(s, platform):
     """main post text; the vault link goes in the reply (REPLY)."""
@@ -88,7 +99,9 @@ def render(no, cache):
     meta = {"no": no, "theme": s["theme"], "template": tname,
             "image_url": f"{REPO_RAW}/cards/{slug(s)}.jpg",
             "caption_x": caption(s, "x"), "caption_bluesky": caption(s, "bluesky"), "reply": REPLY,
-            "missing_handles": [w["artist"] for w in s["works"] if not w.get("x")]}
+            "untagged_on_x": [w["artist"] for w in s["works"] if not resolved(w, "x")],
+            "x_handles_from_vault_unconfirmed": [f'{w["artist"]} → @{w["x"]}' for w in s["works"]
+                                                 if w.get("x") and "x" not in overrides().get(w["artist"], {})]}
     json.dump(meta, open(os.path.join(HERE, "cards", f"{slug(s)}.json"), "w"), indent=1, ensure_ascii=False)
     s["template"] = tname; save_sets(sets)
     print(json.dumps({**meta, "bytes": size, "jpeg_quality": q, "bluesky_chars": len(meta["caption_bluesky"])}, ensure_ascii=False, indent=1))

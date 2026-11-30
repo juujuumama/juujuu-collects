@@ -74,7 +74,9 @@ REPLY = f"see my full collection → {VAULT}"
 def caption(s, platform):
     """main post text; the vault link goes in the reply (REPLY)."""
     h = handle_x if platform == "x" else handle_bsky
-    return "\n".join([HEADER, ""] + [f"\"{w['title'].lower()}\" by {h(w)}" for w in s["works"]])
+    lines = [HEADER, ""]
+    if s.get("today"): lines += [f"today's theme: {s['today']}", ""]
+    return "\n".join(lines + [f"\"{w['title'].lower()}\" by {h(w)}" for w in s["works"]])
 
 def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s["theme"].lower()).strip("-")

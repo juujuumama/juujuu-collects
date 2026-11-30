@@ -46,7 +46,7 @@ def trim_mat(im, tol=10):
     while r - l > 50 and flat((r - 1, t, r, b)): r -= 1
     while b - t > 50 and flat((l, t, r, t + 1)): t += 1
     while b - t > 50 and flat((l, b - 1, r, b)): b -= 1
-    pad = max(2, (r - l) // 200)   # shave a hair more to lose anti-aliased edge pixels
+    pad = max(6, (r - l) // 70)    # shave past any keyline / anti-aliased edge left inside the mat
     return im.crop((l + pad, t + pad, r - pad, b - pad))
 
 def fetch(w, images_dir):

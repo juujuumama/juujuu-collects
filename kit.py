@@ -1,0 +1,95 @@
+"""juujuu collects: daily post kit.
+
+  python3 kit.py next                 # number of the next set still to be drafted
+  python3 kit.py render <no> [cache]  # render cards/no-XX.jpg + captions for one set
+
+render picks a template from the works' colours (unless the set names one with "template"),
+writes cards/no-XX.jpg (X + Bluesky safe, under 950 KB) and cards/no-XX.json with the
+x and bluesky captions, the template used and the public image url.
+"""
+import colorsys, io, json, os, re, sys
+from PIL import Image
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import templates as T
+from make_cards import fetch
+
+REPO_RAW = "https://raw.githubusercontent.com/juujuumama/juujuu-collects/main"
+VAULT = "thevault.art/c/juujuumama"
+MAX_BYTES = 950_000
+
+def load_sets():
+    return json.load(open(os.path.join(HERE, "sets.json")))
+
+def save_sets(sets):
+    json.dump(sets, open(os.path.join(HERE, "sets.json"), "w"), indent=1, ensure_ascii=False)
+
+def mood(s, cache):
+    """mean value (brightness) and saturation across the set's three works."""
+    vs, ss = [], []
+    for w in s["works"]:
+        im = Image.open(fetch(w, cache)); im.seek(0)
+        px = list(im.convert("RGB").resize((40, 40)).getdata())
+        hsv = [colorsys.rgb_to_hsv(*[c / 255 for c in p]) for p in px]
+        vs.append(sum(h[2] for h in hsv) / len(hsv)); ss.append(sum(h[1] for h in hsv) / len(hsv))
+    return sum(vs) / 3, sum(ss) / 3
+
+def pick_template(s, cache, previous=None):
+    """dark or moody work sits best on light newsprint; bright, saturated work on a dark,
+    clean ground (band / tape); everything in between on paper scraps. never repeat the
+    previous day's template when another one fits."""
+    v, sat = mood(s, cache)
+    if v < 0.36:            fits = ["newsprint", "scraps"]
+    elif sat < 0.15:        fits = ["newsprint", "tape"]
+    elif sat > 0.48:        fits = ["band", "tape"]
+    else:                   fits = ["scraps", "tape", "band"]
+    for t in fits:
+        if t != previous: return t
+    return fits[0]
+
+def handle_x(w):
+    return f"@{w['x'].lower()}" if w.get("x") else f"[@handle? — {w['artist'].lower()}]"
+
+def handle_bsky(w):
+    b = w.get("bsky")
+    return f"@{b.lower()}" if b else w["artist"].lower()
+
+def caption(s, platform):
+    h = handle_x if platform == "x" else handle_bsky
+    lines = [f"juujuu collects no. {s['no']:02d} ✦", ""]
+    lines += [f"\"{w['title'].lower()}\" by {h(w)}" for w in s["works"]]
+    lines += ["", s["why"].lower(), "", f"full collection → {VAULT}"]
+    return "\n".join(lines)
+
+def save_jpeg(img, path):
+    for q in (92, 88, 84, 80, 76, 72):
+        buf = io.BytesIO(); img.save(buf, "JPEG", quality=q, optimize=True, progressive=True)
+        if buf.tell() <= MAX_BYTES: break
+    open(path, "wb").write(buf.getvalue())
+    return buf.tell(), q
+
+def render(no, cache):
+    import numpy as np
+    sets = load_sets(); s = next(x for x in sets if x["no"] == no)
+    prev = next((x.get("template") for x in sets if x["no"] == no - 1), None)
+    tname = s.get("template") or pick_template(s, cache, prev)
+    rng = np.random.default_rng(no * 101 + len(tname))
+    img = T.TEMPLATES[tname](s, cache, rng).convert("RGB")
+    os.makedirs(os.path.join(HERE, "cards"), exist_ok=True)
+    jpg = os.path.join(HERE, "cards", f"no-{no:02d}.jpg")
+    size, q = save_jpeg(img, jpg)
+    meta = {"no": no, "theme": s["theme"], "template": tname,
+            "image_url": f"{REPO_RAW}/cards/no-{no:02d}.jpg",
+            "caption_x": caption(s, "x"), "caption_bluesky": caption(s, "bluesky"),
+            "missing_handles": [w["artist"] for w in s["works"] if not w.get("x")]}
+    json.dump(meta, open(os.path.join(HERE, "cards", f"no-{no:02d}.json"), "w"), indent=1, ensure_ascii=False)
+    s["template"] = tname; save_sets(sets)
+    print(json.dumps({**meta, "bytes": size, "jpeg_quality": q, "bluesky_chars": len(meta["caption_bluesky"])}, ensure_ascii=False, indent=1))
+
+if __name__ == "__main__":
+    cmd = sys.argv[1]
+    if cmd == "next":
+        print(next((s["no"] for s in load_sets() if s.get("status", "planned") == "planned"), "none"))
+    elif cmd == "render":
+        render(int(sys.argv[2]), sys.argv[3] if len(sys.argv) > 3 else os.path.join(HERE, "cache"))

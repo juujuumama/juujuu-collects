@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+# rendered cards and image cache
+no-*/
+out/
+cache/

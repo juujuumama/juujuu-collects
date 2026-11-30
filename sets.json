@@ -1,0 +1,218 @@
+[
+ {
+  "no": 1,
+  "theme": "red heat",
+  "works": [
+   {
+    "src": "evm_0xe752b5f9926ee00d2edd3e11a1a40f854d242044_82.img",
+    "title": "et plus encore.",
+    "title_onchain": "et plus encore.",
+    "artist": "luluxXX",
+    "x": "luluixixix",
+    "chain": "base",
+    "token": "evm:0xe752b5f9926ee00d2edd3e11a1a40f854d242044:82",
+    "vault": "https://thevault.art/c/juujuumama/artists/0x751f655ff4",
+    "focus_x": 0.5,
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/2a589d518f74b9f2a1e1215097705e9850f5bab5fcb250a91c680a528b8e3329.png"
+   },
+   {
+    "src": "evm_0x77a3335122d938a5f5c1f642ba2cacf2656840b3_19.img",
+    "title": "godesses",
+    "title_onchain": "godesses@4x",
+    "artist": "Domino111",
+    "x": "David78208353",
+    "chain": "base",
+    "token": "evm:0x77a3335122d938a5f5c1f642ba2cacf2656840b3:19",
+    "vault": "https://thevault.art/c/juujuumama/artists/0x7421764589",
+    "focus_x": 0.5,
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/492cfa99e038b2c06b9d08464fdb2f3b088c2c83692019e1e5be4c4203429904.avif"
+   },
+   {
+    "src": "evm_0x7342d6e344f108c78338c36104e542287ee3c3ad_209.img",
+    "title": "The view of Nature",
+    "title_onchain": "The view of Nature",
+    "artist": "NiNiOLA",
+    "x": "Sammyybee1",
+    "chain": "zora",
+    "token": "evm:0x7342d6e344f108c78338c36104e542287ee3c3ad:209",
+    "vault": "https://thevault.art/c/juujuumama/artists/Niniola4u",
+    "focus_x": 0.5,
+    "trim": true,
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeibn6uvaw2lur3emob2mqhl5cfdyl5ol7jxxoxqlhy5hzvf5kxchee.jpg"
+   }
+  ],
+  "why": "three kinds of heat: a body traced in light, a crown of stars, one tree in a red world."
+ },
+ {
+  "no": 2,
+  "theme": "blue hour",
+  "works": [
+   {
+    "src": "evm_0x69167736f5f012331c154d475bc3a254b1f58d57_1.img",
+    "title": "I Am Human",
+    "title_onchain": "I Am Human",
+    "artist": "Kubti",
+    "x": "KubtiTheCreator",
+    "chain": "zora",
+    "token": "evm:0x69167736f5f012331c154d475bc3a254b1f58d57:1",
+    "vault": "https://thevault.art/c/juujuumama/artists/0x38328514da",
+    "focus_x": 0.5,
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeibal742dtocjkjaxi3kvglbaim7mpeykv4fjuwblmzbpf6wmxkdny.png"
+   },
+   {
+    "src": "tezos_kt18zwn8n7ypg8wexanubfjup1iczijbdssm_5.img",
+    "title": "Fragments of Being",
+    "title_onchain": "Fragments of Being",
+    "artist": "stulka",
+    "x": "_stulka",
+    "chain": "tezos",
+    "token": "tezos:kt18zwn8n7ypg8wexanubfjup1iczijbdssm:5",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz1iahncqnrp",
+    "focus_x": 0.5,
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeifzporbjnjvomjp45crojrzix2z4sisv4w6ixwgkdarmg5bqgnpym.gif"
+   },
+   {
+    "src": "evm_0xf12e23091fc919cccda4009abdbe5950679b7c4c_23.img",
+    "title": "Daily Doodle 7.0",
+    "title_onchain": "Daily Doodle 7.0",
+    "artist": "Dehiscence",
+    "x": "dehiscenceart",
+    "chain": "base",
+    "token": "evm:0xf12e23091fc919cccda4009abdbe5950679b7c4c:23",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz1bvsrkvhpm",
+    "focus_x": 0.5,
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/0e9d0b50bd4db75cdb8cb06c97e9ee19b2262b03374a81d7887c554020adaf7a.jpg"
+   }
+  ],
+  "why": "blue as a place to stand: each figure turned toward something we can't quite see."
+ },
+ {
+  "no": 3,
+  "theme": "golden",
+  "works": [
+   {
+    "src": "evm_0xcb37a79704cd5c6a5cba1ca3f0bfbda6172f02bb_1.img",
+    "title": "Give them flowers while they are alive 💜",
+    "title_onchain": "Give them flowers while they are alive 💜",
+    "artist": "HelloFady",
+    "x": null,
+    "chain": "zora",
+    "token": "evm:0xcb37a79704cd5c6a5cba1ca3f0bfbda6172f02bb:1",
+    "vault": "https://thevault.art/c/juujuumama/artists/0xc24a9aeed5",
+    "focus_x": 0.5,
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeihltbeboyrzy75mnvipnvyggitfo2mmxcaearnc3l6jfztwhxxoke.png"
+   },
+   {
+    "src": "evm_0x0d648a41de3b87bcde526a921f5f178148f27f65_15.img",
+    "title": "self control 2016",
+    "title_onchain": "self control 2016",
+    "artist": "vintagemozart",
+    "x": "vintagemozart",
+    "chain": "base",
+    "token": "evm:0x0d648a41de3b87bcde526a921f5f178148f27f65:15",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz1qrychrbpk",
+    "focus_x": 0.5,
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeidjclelvqay6rhjwjps5wwgbx2s2sixl3gghlxzv4pshgrkgdijkm.jpg"
+   },
+   {
+    "src": "evm_0xff4ee5a119abb4c5a5c0b3c84fca1cf401f4e228_1.img",
+    "title": "Winding up",
+    "title_onchain": "Winding up",
+    "artist": "Remixitphotos",
+    "x": "remixitphotos",
+    "chain": "zora",
+    "token": "evm:0xff4ee5a119abb4c5a5c0b3c84fca1cf401f4e228:1",
+    "vault": "https://thevault.art/c/juujuumama/artists/0x71ba127ff0",
+    "focus_x": 0.5,
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeia2k4tngyu3wqpet6swedgvf44aams6l66yg2vyfzmj5xvwxsq74q.jpg"
+   }
+  ],
+  "why": "yellow as tenderness: flowers, a gold halo, a body wrapped in light."
+ },
+ {
+  "no": 4,
+  "theme": "pink frequency",
+  "works": [
+   {
+    "src": "evm_0x4b806b0036ecc35c70c18600126ab510e2753d15_30.img",
+    "title": "sintaria",
+    "title_onchain": "sintaria",
+    "artist": "Aoife O’Dwyer",
+    "x": "aoifeodwyer",
+    "chain": "base",
+    "token": "evm:0x4b806b0036ecc35c70c18600126ab510e2753d15:30",
+    "vault": "https://thevault.art/c/juujuumama/artists/aoifeodwyer",
+    "focus_x": 0.5,
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/d8d40b2b1b2bf69d1c1307bdf4b6b2f5c87d6f06d0fcb60a890103324ff4b1c1.png"
+   },
+   {
+    "src": "evm_0x28aa49080b332805e5c1fecec92019fd5b3ff151_4.img",
+    "title": "Full Moon, Wolf Moon",
+    "title_onchain": "Full Moon, Wolf Moon",
+    "artist": "Empress Trash",
+    "x": "Empresstrash",
+    "chain": "base",
+    "token": "evm:0x28aa49080b332805e5c1fecec92019fd5b3ff151:4",
+    "vault": "https://thevault.art/c/juujuumama/artists/empresstrash",
+    "focus_x": 0.5,
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/8d0fd3855e34edbda66919b428b104edc10a046b63bd42588fa688e50f1b8179.png"
+   },
+   {
+    "src": "evm_0x7ff5b865e49491e7d0eec92bca486855bc5c86db_5.img",
+    "title": "New Lands",
+    "title_onchain": "New Lands",
+    "artist": "sebacestaro",
+    "x": "sebacestaro",
+    "chain": "base",
+    "token": "evm:0x7ff5b865e49491e7d0eec92bca486855bc5c86db:5",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz2hddmf2ykv",
+    "focus_x": 0.5,
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/4e5f334f8a01d053911db7869aadeb52a0d9454aabc8dea1dcf1879bde0444ae.jpg"
+   }
+  ],
+  "why": "pink that hums: soft neon, a wolf at rest, and a view that glows from the inside."
+ },
+ {
+  "no": 5,
+  "theme": "black & white",
+  "works": [
+   {
+    "src": "tezos_kt1mb6qcaman8dzjmra3xfub1qypcgu94sqt_6.img",
+    "title": "WATER",
+    "title_onchain": "WATER",
+    "artist": "BITUA",
+    "x": "bitua388_bitua",
+    "chain": "tezos",
+    "token": "tezos:kt1mb6qcaman8dzjmra3xfub1qypcgu94sqt:6",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz2jg7gfuakc",
+    "focus_x": 0.5,
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeih7u4buf462jdzfise563o4mu5v7c5ntggay2kxtvwjefs2st7hmq.jpg"
+   },
+   {
+    "src": "evm_0xdd0d6c8b9a45614f6109cbe1e9a5fce814d2805d_23.img",
+    "title": "Judgement",
+    "title_onchain": "Judgement",
+    "artist": "Morph_VGArt",
+    "x": "Morph_VGArt",
+    "chain": "base",
+    "token": "evm:0xdd0d6c8b9a45614f6109cbe1e9a5fce814d2805d:23",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz1xrad9psyn",
+    "focus_x": 0.5,
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/d382f279d1e72e61f9d1785df2343a950d91aa36ed0e772fad124094330dd564.png"
+   },
+   {
+    "src": "evm_0x34cdf4d4976495db753462d658f562e802ec7466_15.img",
+    "title": "SIMPLICITY",
+    "title_onchain": "SIMPLICITY",
+    "artist": "imit0r",
+    "x": null,
+    "chain": "base",
+    "token": "evm:0x34cdf4d4976495db753462d658f562e802ec7466:15",
+    "vault": "https://thevault.art/c/juujuumama/artists/0xefd0d426b7",
+    "focus_x": 0.5,
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeicrbce4e6csa6pfsmg6li77fy5cod27e5dta5kaasqxskki7zt5su.jpg"
+   }
+  ],
+  "why": "stripped back to black and white: water, line and stone, each holding one quiet gesture."
+ }
+]

@@ -10,6 +10,6 @@ Copy for each post is in `posts.py` (X text; run it to check lengths and see the
 | N4 tokyo | n4-billboard.jpg, n4-crystal-republic-inside.jpg, n4-artists-projection.jpg, n4-venue-street.jpg (n4-on-screen-inside.jpg is a spare) |
 | N5 philly | n5-big-screen.jpg, n5-algorithmic-bloom.jpg |
 | N6 webbie social | n6-pruning-for-the-algo.jpg, n6-harvesting-likes.jpg |
-| N7 nygilia | n7-nygilia-1.jpg or n7-nygilia-2.jpg (Sierra's photos) |
+| N7 nygilia | n7-nygilia-1.jpg (the laughing selfie; n7-nygilia-2.jpg is a spare) |
 
 Exhibition photos come from the exhibitions page on juujuumama.art.

@@ -6,8 +6,9 @@ Screenshots of juujuumama.art and its tools, taken Dec 2, 2026 (1440×900 at 2x,
 - `site-home.jpg`: home page
 - `tool-juujuumosh.jpg`: Sierra's own MOSH piece (boy under glitched fireworks) loaded in, shown with "no fx"
 - `tool-juujuuscrap.jpg`: Sierra's own SCRAP collage (green mask, pink asemic writing) loaded in
-- `tool-juujuuscribble.jpg`: for your safety, with cursive asemic writing
+- `tool-juujuuscribble.jpg`: Sierra's own SCRIBBLE piece (child under a yellow star, green asemic writing) loaded in
 - `tool-juujuuxxl.jpg`: mountain, set to 4× at 300 dpi
 - `tool-juujuugen.jpg`: sample editions
 - `made-with-juujuumosh.gif`: the finished MOSH piece (768×430, 8 frames, 2.4 MB)
 - `made-with-juujuuscrap.jpg`: the finished SCRAP collage
+- `made-with-juujuuscribble.jpg`: the finished SCRIBBLE piece

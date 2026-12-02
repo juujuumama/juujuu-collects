@@ -1,0 +1,11 @@
+# screenshots: website + tools
+
+Screenshots of juujuumama.art and its tools, taken Dec 2, 2026 (1440×900 at 2x, saved as JPEGs under 1 MB). They're for the site + tools post and for the X article's shot list. Kept apart from `batch-1/` and `for-sale/`.
+
+- `site-and-tools.jpg`: all six in one image (home, MOSH, SCRAP, SCRIBBLE, XXL, GEN), for the combined post
+- `site-home.jpg`: home page
+- `tool-juujuumosh.jpg`: harvesting likes, glitched with the "raining gems" roll
+- `tool-juujuuscrap.jpg`: hidden gem, mid "find everything"
+- `tool-juujuuscribble.jpg`: for your safety, with cursive asemic writing
+- `tool-juujuuxxl.jpg`: mountain, set to 4× at 300 dpi
+- `tool-juujuugen.jpg`: sample editions

@@ -1,7 +1,7 @@
-"""2x2 reply image with a title + price caption under each work (for calls that ask for prices).
-usage: python3 grid_card.py <out.jpg> "<footer right>" <img>::<title>::<price> x4
-row 1 = works 1-2, row 2 = works 3-4. works are shown whole (no crop); each row is
-scaled to the same width, so pair a landscape with a portrait in each row."""
+"""reply image: works in rows, each with a title + price caption (for calls that ask for prices).
+usage: python3 grid_card.py <out.jpg> "<footer right>" <layout> <img>::<title>::<price> ...
+layout = works per row, e.g. 22 (2x2) or 31 (three on top, one below).
+works are shown whole (no crop); every row spans the same width, shrunk to fit the square."""
 import sys, os
 from PIL import Image, ImageDraw
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
@@ -11,14 +11,22 @@ W, H = 1800, 1800
 INK, PINK = (28, 24, 22), (212, 70, 128)
 GAP, ROW_W, CAP, ROWGAP, FOOT = 36, 1520, 104, 30, 150
 
-def main(out, footer, items):
+def main(out, footer, layout, items):
     c = grain((W, H), (241, 233, 216), 9, seed=3).convert("RGBA")
     d = ImageDraw.Draw(c)
     ft, fp = F("type-b", 32), F("type", 30)
-    x0 = (W - ROW_W) // 2
-    rows = (items[:2], items[2:4])
-    hs = [int((ROW_W - GAP) / sum(Image.open(p).width / Image.open(p).height for p, *_ in r)) for r in rows]
-    block = sum(hs) + 2 * CAP + ROWGAP
+    rows, i = [], 0
+    for n in map(int, layout):
+        rows.append(items[i:i + n]); i += n
+    ars = [sum(Image.open(p).width / Image.open(p).height for p, *_ in r) for r in rows]
+    fixed = len(rows) * CAP + (len(rows) - 1) * ROWGAP
+    gaps = [(len(r) - 1) * GAP for r in rows]
+    row_w = ROW_W
+    while sum((row_w - g) / a for g, a in zip(gaps, ars)) + fixed > H - FOOT - 60:
+        row_w -= 4
+    hs = [int((row_w - g) / a) for g, a in zip(gaps, ars)]
+    block = sum(hs) + fixed
+    x0 = (W - row_w) // 2
     y = (H - FOOT - block) // 2 + 10
     for row, h in zip(rows, hs):
         ims = [Image.open(p).convert("RGB") for p, *_ in row]
@@ -36,9 +44,9 @@ def main(out, footer, items):
     fy = H - FOOT + 10
     d.text((x0, fy), "sierra renee", font=F("serif-i", 64), fill=PINK)
     f = F("type", 36)
-    d.text((x0 + ROW_W - d.textlength(footer, font=f), fy + 18), footer, font=f, fill=INK)
+    d.text((x0 + row_w - d.textlength(footer, font=f), fy + 18), footer, font=f, fill=INK)
     c.convert("RGB").save(out, "JPEG", quality=90, optimize=True)
     print(out, os.path.getsize(out) // 1024, "KB, rows end at", y)
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2], [a.split("::") for a in sys.argv[3:7]])
+    main(sys.argv[1], sys.argv[2], sys.argv[3], [a.split("::") for a in sys.argv[4:]])

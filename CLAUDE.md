@@ -5,6 +5,9 @@ three works by other artists from her collection (thevault.art/c/juujuumama), sh
 collage card, saved to Buffer **as drafts** for her to approve. Nothing here belongs to her
 juujuumama.art site; never touch that repo.
 
+`social-posts/` holds sierra's other social work (separate sessions). The daily routine never
+edits it; always `git pull` before committing so that work is never overwritten.
+
 ## Hard rules
 - **Drafts only.** Every `create_post` call has `saveToDraft: true`. Never publish, never use
   shareNow/shareNext, never queue a post. Sierra approves and schedules in Buffer herself.

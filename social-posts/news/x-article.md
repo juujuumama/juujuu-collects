@@ -1,6 +1,6 @@
 # everything i built while i was offline
 
-*[cover: screenshots/site-and-tools.jpg]*
+*[cover: screenshots/article-cover-5x2.jpg]*
 
 while i was away from social media, i spent a lot of my quiet time building: a new home for my work, five creative tools made for my own practice, and the AI models i train on my own art. here's what i made and why.
 

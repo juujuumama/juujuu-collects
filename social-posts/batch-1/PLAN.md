@@ -344,6 +344,15 @@ all mediums, styles, and artists are welcome!
 drop your @objktcom artwork below 👇🏽
 ```
 
+### X12 · article share (Sat Dec 12, 4pm · X only)
+Thread: first post = text + `screenshots/article-cover-5x2.jpg`, reply = the article's link (Sierra sends it once the article is up).
+```
+in case you missed it: i wrote about everything i built while i was offline 🛠️
+
+a new portfolio site, five free creative tools made for my own practice, and the custom models i train on @titlesxyz … plus why i stopped juggling a dozen paywalled apps ↓
+```
+Reply: `[article link]`
+
 ### X article (Fri Dec 4, by hand)
 The draft is in Sierra's plan doc under "Tools" (title: "everything i built while i was offline"). It covers the site, the 4 tools (juujuuMOSH, juujuuSCRAP, juujuuXXL, juujuuSCRIBBLE), and the 4 Titles models. Its "why" section still needs her words. Shot list: home page wall, one project page, each tool in use, collect page.
 

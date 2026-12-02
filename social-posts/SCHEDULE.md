@@ -18,7 +18,7 @@ Same posts on both channels unless noted. "thread" = first post is text + image,
 | Wed Dec 9 | 🔒 blue hour (drafted) | X4 merriment |
 | Thu Dec 10 | A4 for your safety 🟢 thread | N7 nygilia |
 | Fri Dec 11 | V2 💟 allowlist last call, thread | X5 black history |
-| Sat Dec 12 | N9 open calls | |
+| Sat Dec 12 | N9 open calls | X12 article share, thread (X only) |
 | Sun Dec 13 | 🔒 golden | N11 wrap-up |
 | Mon Dec 14 | V3 💟 allowlist minting open, thread | A3 held in love 🟢 thread |
 | Tue Dec 15 | 10am V4 💟 launch, thread | 1pm X10 tezos tuesday: COZY |

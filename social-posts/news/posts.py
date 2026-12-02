@@ -3,7 +3,7 @@ X = {
 "N1 superrare sales": """💎 sold two 1/1s on @SuperRare while i was away: system agents to @justinaversano and overstimulation to @sjf_keef
 
 that makes four months in a row of 1/1 sales there, after almost three years without a single sale on the platform. thank you both 💟""",
-"N2 modda board": """🏛️ i've accepted a seat on the advisory council of @moddadotorg | museum of diasporan digital art, as founder and curator of ÌTÀN: west african artistry.
+"N2 modda board": """🏛️ i've accepted a seat on the advisory council of @moddadotorg, as founder and curator of ÌTÀN: west african artistry.
 
 @h0piummm has championed Black artists for years, and it's an honor to contribute. thank you for trusting me + for everything you're building 💟""",
 "N3 marfa art blocks": """🌎 my work was included in two separate curations at marfa art blocks: e dey sweet in @moddadotorg's opening exhibition, proof of culture, and system agents in a separate show curated by @aventurine_eth""",

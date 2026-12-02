@@ -12,4 +12,4 @@ Screenshots of juujuumama.art and its tools, taken Dec 2, 2026 (1440×900 at 2x,
 - `made-with-juujuumosh.gif`: the finished MOSH piece (768×430, 8 frames, 2.4 MB)
 - `made-with-juujuuscrap.jpg`: the finished SCRAP collage
 - `made-with-juujuuscribble.jpg`: the finished SCRIBBLE piece
-- `article-cover-5x2.jpg`: 3000×1200 (5:2) X article cover, home page + all five tools in a 3×2 grid
+- `article-cover-5x2.jpg`: 3000×1200 (5:2) X article cover, the juujuumama.art home page

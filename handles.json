@@ -1,14 +1,26 @@
 {
- "_about": "confirmed handles, keyed by the artist's vault name. these win over the vault profile links. x: null means never tag on x (use the plain name).",
- "Domino111": {
-  "x": "dominoart11"
- },
- "NiNiOLA": {
-  "x": "Niniola4u",
-  "note": "confirmed by sierra; the vault link @Sammyybee1 is suspended"
- },
- "luluxXX": {
-  "x": "luluixixix",
-  "note": "confirmed by sierra"
- }
+  "_about": "confirmed handles, keyed by the artist's vault name. these win over the vault profile links. x: null means never tag on x (use the plain name).",
+  "Domino111": {
+    "x": "dominoart11"
+  },
+  "NiNiOLA": {
+    "x": "Niniola4u",
+    "note": "confirmed by sierra; the vault link @Sammyybee1 is suspended"
+  },
+  "luluxXX": {
+    "x": "luluixixix",
+    "note": "confirmed by sierra"
+  },
+  "Kubti": {
+    "x": "KubtiTheCreator",
+    "note": "confirmed by sierra"
+  },
+  "stulka": {
+    "x": "_stulka",
+    "note": "confirmed by sierra"
+  },
+  "Dehiscence": {
+    "x": "dehiscenceart",
+    "note": "confirmed by sierra"
+  }
 }

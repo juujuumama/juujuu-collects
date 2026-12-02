@@ -6,9 +6,9 @@ that makes four months in a row of 1/1 sales there, after almost three years wit
 "N2 modda board": """🏛️ i've accepted a seat on the board of @moddadotorg | museum of diasporan digital art, as founder of ITAN west african artistry.
 
 @h0piummm has championed Black artists for years, and it's an honor to contribute. thank you for trusting me + for everything you're building 🖤""",
-"N3 marfa art blocks": """🌎 my work was included in two separate curations at marfa art blocks: @moddadotorg's opening exhibition, and a separate show curated by @aventurine_eth featuring system agents""",
+"N3 marfa art blocks": """🌎 my work was included in two separate curations at marfa art blocks: e dey sweet in @moddadotorg's opening exhibition, proof of culture, and system agents in a separate show curated by @aventurine_eth""",
 "N4 tokyo": """🇯🇵 got photos back of my work exhibited at the second AI psychosis summit in tokyo""",
-"N5 philly": """📸 got an incredible photo of my piece algorithmic bloom back from the root to rise event in philly""",
+"N5 philly": """📸 got an incredible photo of my piece algorithmic bloom back from the root 2 fruit festival in philly""",
 "N6 webbie social": """🌀 my art was featured in @webbiesocialapp's beyond the algorithm exhibition on @objktcom, and all 3 editions of pruning for the algo were collected. thank you to everyone who collected! 🫶🏽
 
 harvesting likes, the 1/1 from the same show, is still available ↓""",

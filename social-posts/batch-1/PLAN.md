@@ -283,7 +283,7 @@ i'm keeping some of that. posting less, making more.
 ```
 
 ### X8 · vow to remember (opens Dec 15)
-Drop: https://drop.art/bm/3kGhJuFfZ2xwLVOqtqJMU7 (30 works). **Price confirmed by Sierra: 20 tez on Dec 15. Allowlist mints early on Dec 14 at 25 tez; people get on it through a Google form: https://forms.gle/Rusn3Au5fFsRLi9r5** Thread: first post = text + drop cover image (`https://assets.drop.art/3kGhJuFfZ2xwLVOqtqJMU7-bafybeiazgl5a7bvozrzwdve27elrbqbzqb4ftnwerwkr7im72uknlrvfqa.png`), reply = form link + drop link. Bluesky: same thread, "@dropdotart" → "drop.art".
+Drop: https://drop.art/bm/3kGhJuFfZ2xwLVOqtqJMU7 (30 works). **Price confirmed by Sierra: 20 tez on Dec 15. Allowlist mints early on Dec 14 at 15 tez; people get on it through a Google form: https://forms.gle/Rusn3Au5fFsRLi9r5** Thread: first post = text + drop cover image (`https://assets.drop.art/3kGhJuFfZ2xwLVOqtqJMU7-bafybeiazgl5a7bvozrzwdve27elrbqbzqb4ftnwerwkr7im72uknlrvfqa.png`), reply = form link + drop link. Bluesky: same thread, "@dropdotart" → "drop.art".
 ```
 ᴠᴏᴡ ᴛᴏ ʀᴇᴍᴇᴍʙᴇʀ
 
@@ -292,7 +292,7 @@ Drop: https://drop.art/bm/3kGhJuFfZ2xwLVOqtqJMU7 (30 works). **Price confirmed b
 a series about memory, motherhood, and choosing to be fully present.
 
 blind reveal · 20 tez each
-allowlist mints early on dec 14 · 25 tez ↓
+allowlist mints early on dec 14 · 15 tez ↓
 ```
 Reply:
 ```
@@ -308,7 +308,7 @@ All threads: first post = text + drop cover, reply = link(s). Bluesky: "@dropdot
 ```
 last call for the ᴠᴏᴡ ᴛᴏ ʀᴇᴍᴇᴍʙᴇʀ allowlist 💟
 
-allowlist mints early on dec 14 (25 tez), the day before it opens to everyone on @dropdotart (20 tez).
+allowlist mints early on dec 14 (15 tez), the day before it opens to everyone on @dropdotart (20 tez).
 
 form ↓
 ```
@@ -318,7 +318,7 @@ Reply: `https://forms.gle/Rusn3Au5fFsRLi9r5`
 ```
 ᴠᴏᴡ ᴛᴏ ʀᴇᴍᴇᴍʙᴇʀ allowlist minting is open now on @dropdotart 💟
 
-if you're on the list, you can mint today at 25 tez, before it opens to everyone tomorrow ↓
+if you're on the list, you can mint today at 15 tez, before it opens to everyone tomorrow ↓
 ```
 Reply: `https://drop.art/bm/3kGhJuFfZ2xwLVOqtqJMU7`
 

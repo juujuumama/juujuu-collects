@@ -236,7 +236,7 @@ About 2 a day. Two more posts are **by hand** and not in Buffer: the comeback (W
 | X7 | Sun Dec 6, 3pm | cookie village, title only | ig7-cookie-village.jpg |
 | X8 | Mon Dec 7, 11am | vow to remember announcement | link post (see below) |
 | X9 | Mon Dec 7, 4pm | for my head, title only | ig8-for-my-head.jpg |
-| X10 | Tue Dec 8, 10am | Tezos Tuesday: COZY | social-posts/tezos-tuesday/tt-2026-12-08-cozy.jpg |
+| X10 | Tue Dec 15, 1pm (moved from Dec 8) | Tezos Tuesday: COZY | social-posts/tezos-tuesday/tt-2026-12-08-cozy.jpg |
 
 Reuse the Instagram alt text for the art images. Alt text for the X10 card: "Tezos Tuesday open call card on cream paper: 'tezos tuesday', 'open call', and the theme 'COZY' in large blue letters, beside taped torn prints of cookie village and warm toes."
 
@@ -350,7 +350,7 @@ The draft is in Sierra's plan doc under "Tools" (title: "everything i built whil
 ---
 
 ## Next batch (Dec 9+), not drafted yet
-- Tezos Tuesday COZY recap (Thu Dec 10): "thank you to everyone who shared work for this #tezostuesday 💟 [#] replies, and i collected [#] artworks about cozy from them…"
+- Tezos Tuesday COZY recap (Thu Dec 17, moved from Dec 10): "thank you to everyone who shared work for this #tezostuesday 💟 [#] replies, and i collected [#] artworks about cozy from them…"
 - News posts, one each: MoDDA board seat; SuperRare 1/1 to justin (curated by aventurina for Marfa Art Blocks; 3rd consecutive month of 1/1 sales there); Marfa Art Blocks (two curations); algorithmic bloom photo from Philly (confirm event name: Root 2 Fruit vs "root to rise"); AI Psychosis Summit photos, Tokyo; webbie social "beyond the algorithm" on objkt.
 - Tool demo posts: juujuuSCRAP, juujuuMOSH, juujuuXXL print tip, juujuuSCRIBBLE.
 - vow to remember launch reminder on Dec 15; the house i became allowlist (free mint on Transient Labs in December; need the form link).

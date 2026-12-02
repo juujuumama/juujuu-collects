@@ -280,7 +280,7 @@ i'm keeping some of that. posting less, making more.
 ```
 
 ### X8 · vow to remember (opens Dec 15)
-Drop: https://drop.art/bm/3kGhJuFfZ2xwLVOqtqJMU7 (30 works). ⚠️ **Price:** Sierra said 20 tez, but the page shows 15 tez. **Confirm with her before scheduling.** Bluesky link-card thumbnail: `https://assets.drop.art/3kGhJuFfZ2xwLVOqtqJMU7-bafybeiazgl5a7bvozrzwdve27elrbqbzqb4ftnwerwkr7im72uknlrvfqa.png`
+Drop: https://drop.art/bm/3kGhJuFfZ2xwLVOqtqJMU7 (30 works). **Price confirmed by Sierra: 20 tez on Dec 15. Allowlist mints early on Dec 14 at 25 tez; people get on it through a Google form (link still needed).** Thread: first post = text + drop cover image (`https://assets.drop.art/3kGhJuFfZ2xwLVOqtqJMU7-bafybeiazgl5a7bvozrzwdve27elrbqbzqb4ftnwerwkr7im72uknlrvfqa.png`), reply = form link + drop link. Bluesky: same thread, "@dropdotart" → "drop.art".
 ```
 ᴠᴏᴡ ᴛᴏ ʀᴇᴍᴇᴍʙᴇʀ
 
@@ -289,8 +289,13 @@ Drop: https://drop.art/bm/3kGhJuFfZ2xwLVOqtqJMU7 (30 works). ⚠️ **Price:** S
 a series about memory, motherhood, and choosing to be fully present.
 
 blind reveal · 20 tez each
+allowlist mints early on dec 14 · 25 tez ↓
+```
+Reply:
+```
+allowlist form (for early minting dec 14): [form link]
 
-https://drop.art/bm/3kGhJuFfZ2xwLVOqtqJMU7
+drop: https://drop.art/bm/3kGhJuFfZ2xwLVOqtqJMU7
 ```
 
 ### X10 · Tezos Tuesday (COZY)

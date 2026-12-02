@@ -10,7 +10,7 @@ Same posts on both channels unless noted. "thread" = first post is text + image,
 |---|---|---|
 | Wed Dec 2 | 10am comeback (Buffer, once Sierra says go) | 3pm X1 holiday spirit |
 | Thu Dec 3 | X8 💟 vow to remember announcement + allowlist form, thread | N1 superrare sales |
-| Fri Dec 4 | N2 modda board · *(Bluesky 10am: site + tools, thread)* | X3 violin |
+| Fri Dec 4 | N2 modda board · *(X 10am: article by hand · Bluesky 10am: site + tools, thread)* | X3 violin |
 | Sat Dec 5 | 🔒 red heat (drafted) | N3 marfa art blocks |
 | Sun Dec 6 | N4 tokyo | X6 text post |
 | Mon Dec 7 | X2 forever becoming 🟢 thread (recheck count) | N5 philly |
@@ -29,7 +29,7 @@ Same posts on both channels unless noted. "thread" = first post is text + image,
 | Sun Dec 20 | A8 safe neighborhood 🟢 thread | A9 hidden gem 🟢 thread |
 | Tue Dec 23 | 🔒 verdant | |
 
-The X article ("everything i built while i was offline") was posted by hand on Dec 1. A2 harvesting likes is folded into N6.
+The X article ("everything i built while i was offline") is posted by hand on X, suggested Fri Dec 4 at 10am. No scheduled post links to it. A2 harvesting likes is folded into N6.
 
 ## Instagram (11am daily)
 | date | post | who |

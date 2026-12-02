@@ -2,6 +2,7 @@
 
   python3 kit.py next                 # number of the next set still to be drafted
   python3 kit.py render <no> [cache]  # render cards/<theme>.jpg + captions for one set
+  python3 kit.py payload <no> <commit_sha> <alt_text_file>   # buffer create_post args (x + bluesky)
   python3 kit.py drafted <no> <x_post_id> <bluesky_post_id>  # log drafts + posted works
 
 render picks a template from the works' colours (unless the set names one with "template"),
@@ -60,13 +61,17 @@ def resolved(w, platform):
     if platform in o: return o[platform]
     return w.get("x") if platform == "x" else w.get("bsky")
 
+def plain(name):
+    import unicodedata
+    return unicodedata.normalize("NFKC", name).lower()          # 𝔳𝔦𝔫𝔱𝔞𝔤𝔢 → vintage
+
 def handle_x(w):
     h = resolved(w, "x")
-    return f"@{h.lower()}" if h else w["artist"].lower()     # no handle: plain username, no tag
+    return f"@{h.lower()}" if h else plain(w["artist"])      # no handle: plain username, no tag
 
 def handle_bsky(w):
     h = resolved(w, "bluesky")
-    return f"@{h.lower()}" if h else w["artist"].lower()
+    return f"@{h.lower()}" if h else plain(w["artist"])
 
 HEADER = "juujuu collects: a selection of artworks from my vault 🔒"
 REPLY = f"see my full collection → {VAULT}"
@@ -121,8 +126,26 @@ def mark_drafted(no, x_id, bsky_id):
                            "drafted": datetime.date.today().isoformat()}
     json.dump(led, open(lp, "w"), indent=1, ensure_ascii=False)
 
+CHANNELS = {"x": ("6b0dd2028541f09ecbfb87ed", "twitter"), "bluesky": ("6b0dd2f78541f09ecbfb8ff8", "bluesky")}
+
+def payload(no, sha, alt):
+    """exact create_post arguments for both channels: a 2-post thread, card on post 1,
+    vault link in the reply, saved as a draft. the image url is pinned to commit `sha`."""
+    sets = load_sets(); s = next(x for x in sets if x["no"] == no)
+    url = f"https://raw.githubusercontent.com/juujuumama/juujuu-collects/{sha}/cards/{slug(s)}.jpg"
+    asset = [{"image": {"url": url, "metadata": {"altText": alt}}}]
+    out = {}
+    for plat, (cid, meta_key) in CHANNELS.items():
+        text = caption(s, plat)
+        out[plat] = {"channelId": cid, "schedulingType": "automatic", "saveToDraft": True,
+                     "text": text, "assets": asset,
+                     "metadata": {meta_key: {"thread": [{"text": text, "assets": asset}, {"text": REPLY}]}}}
+    print(json.dumps(out, ensure_ascii=False, indent=1))
+
 if __name__ == "__main__":
     cmd = sys.argv[1]
+    if cmd == "payload":
+        payload(int(sys.argv[2]), sys.argv[3], open(sys.argv[4]).read().strip()); sys.exit()
     if cmd == "next":
         print(next((s["no"] for s in load_sets() if s.get("status", "planned") == "planned"), "none"))
     elif cmd == "drafted":

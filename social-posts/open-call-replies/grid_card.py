@@ -1,15 +1,17 @@
 """reply image: works in rows, each with a title + price caption (for calls that ask for prices).
 usage: python3 grid_card.py <out.jpg> "<footer right>" <layout> <img>::<title>::<price> ...
 layout = works per row, e.g. 22 (2x2) or 31 (three on top, one below).
-works are shown whole (no crop); every row spans the same width, shrunk to fit the square."""
+works are shown whole (no crop); every row spans the same width, shrunk to fit the canvas.
+canvas is 1800x1800 unless CARD_SIZE is set, e.g. CARD_SIZE=2400x1350 for one wide row."""
 import sys, os
 from PIL import Image, ImageDraw
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
 from templates import F, grain, shadow_paste
 
-W, H = 1800, 1800
+W, H = map(int, os.environ.get("CARD_SIZE", "1800x1800").split("x"))
 INK, PINK = (28, 24, 22), (212, 70, 128)
-GAP, ROW_W, CAP, ROWGAP, FOOT = 36, 1520, 104, 30, 150
+GAP, CAP, ROWGAP, FOOT = 36, 104, 30, 150
+ROW_W = W - 280
 
 def main(out, footer, layout, items):
     c = grain((W, H), (241, 233, 216), 9, seed=3).convert("RGBA")

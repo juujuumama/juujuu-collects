@@ -1,4 +1,4 @@
-"""image for replying to a tezos tuesday guest-collector post with sierra's own available works.
+"""image for replying to other people's open calls (e.g. a tezos tuesday guest collector) with sierra's own available works.
 usage: python3 reply_card.py <out.jpg> <left> <mid_top> <mid_bottom> <right>
 left/right: portrait works, shown whole. mid column: a landscape over a portrait, shown whole.
 no cropping, so every work reads as itself at thumbnail size."""

@@ -280,7 +280,7 @@ i'm keeping some of that. posting less, making more.
 ```
 
 ### X8 · vow to remember (opens Dec 15)
-Drop: https://drop.art/bm/3kGhJuFfZ2xwLVOqtqJMU7 (30 works). **Price confirmed by Sierra: 20 tez on Dec 15. Allowlist mints early on Dec 14 at 25 tez; people get on it through a Google form (link still needed).** Thread: first post = text + drop cover image (`https://assets.drop.art/3kGhJuFfZ2xwLVOqtqJMU7-bafybeiazgl5a7bvozrzwdve27elrbqbzqb4ftnwerwkr7im72uknlrvfqa.png`), reply = form link + drop link. Bluesky: same thread, "@dropdotart" → "drop.art".
+Drop: https://drop.art/bm/3kGhJuFfZ2xwLVOqtqJMU7 (30 works). **Price confirmed by Sierra: 20 tez on Dec 15. Allowlist mints early on Dec 14 at 25 tez; people get on it through a Google form: https://forms.gle/Rusn3Au5fFsRLi9r5** Thread: first post = text + drop cover image (`https://assets.drop.art/3kGhJuFfZ2xwLVOqtqJMU7-bafybeiazgl5a7bvozrzwdve27elrbqbzqb4ftnwerwkr7im72uknlrvfqa.png`), reply = form link + drop link. Bluesky: same thread, "@dropdotart" → "drop.art".
 ```
 ᴠᴏᴡ ᴛᴏ ʀᴇᴍᴇᴍʙᴇʀ
 
@@ -293,10 +293,41 @@ allowlist mints early on dec 14 · 25 tez ↓
 ```
 Reply:
 ```
-allowlist form (for early minting dec 14): [form link]
+allowlist form (for early minting dec 14): https://forms.gle/Rusn3Au5fFsRLi9r5
 
 drop: https://drop.art/bm/3kGhJuFfZ2xwLVOqtqJMU7
 ```
+
+### vow to remember lead-up (V2–V4)
+All threads: first post = text + drop cover, reply = link(s). Bluesky: "@dropdotart" → "drop.art".
+
+**V2 · allowlist last call (Fri Dec 11)**
+```
+last call for the ᴠᴏᴡ ᴛᴏ ʀᴇᴍᴇᴍʙᴇʀ allowlist 🤍
+
+allowlist mints early on dec 14 (25 tez), the day before it opens to everyone on @dropdotart (20 tez).
+
+form ↓
+```
+Reply: `https://forms.gle/Rusn3Au5fFsRLi9r5`
+
+**V3 · allowlist minting open (Mon Dec 14)**
+```
+ᴠᴏᴡ ᴛᴏ ʀᴇᴍᴇᴍʙᴇʀ allowlist minting is open now on @dropdotart 🤍
+
+if you're on the list, you can mint today at 25 tez, before it opens to everyone tomorrow ↓
+```
+Reply: `https://drop.art/bm/3kGhJuFfZ2xwLVOqtqJMU7`
+
+**V4 · launch (Tue Dec 15)**
+```
+ᴠᴏᴡ ᴛᴏ ʀᴇᴍᴇᴍʙᴇʀ is open on @dropdotart 🤍
+
+30 unique works about memory, motherhood, and choosing to be fully present.
+
+blind reveal · 20 tez ↓
+```
+Reply: `https://drop.art/bm/3kGhJuFfZ2xwLVOqtqJMU7`
 
 ### X10 · Tezos Tuesday (COZY)
 278 characters, so it fits Bluesky. The card generator is `social-posts/tezos-tuesday/tt_card.py`: run `python3 tt_card.py <theme> <out.jpg> <art1> [art2]`.

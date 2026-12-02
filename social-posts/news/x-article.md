@@ -8,7 +8,7 @@ while i was away from social media, i spent a lot of my quiet time building: a n
 
 i was tired of jumping across a bunch of platforms to use all the tools i needed, and a lot of them were paywalled, so the subscriptions and credits kept adding up.
 
-once i got proficient with claude code after building my site, i realized i could use it to build my own suite of tools, tailored to my art style and my specific needs, to replace the generic ones i'd found. i could preset them with my own preferences in mind and create more efficient ways of making my art.
+once i got proficient with claude code by @claudeai after building my site, i realized i could use it to build my own suite of tools, tailored to my art style and my specific needs, to replace the generic ones i'd found. i could preset them with my own preferences in mind and create more efficient ways of making my art.
 
 ## juujuumama.art
 
@@ -28,7 +28,7 @@ my overpaint table. before this, i used infinite painter, but i was limited to a
 
 ### juujuuSCRAP
 
-my digital collage table. before this, i was using canva, but i could never get anything that felt like my art. so i built in a search that pulls images from the public domain, plus filters that turn scraps into styles i've used in past artworks: halftone, riso, photocopy and torn-paper edges.
+my digital collage table. before this, i was using @canva, but i could never get anything that felt like my art. so i built in a search that pulls images from the public domain, plus filters that turn scraps into styles i've used in past artworks: halftone, riso, photocopy and torn-paper edges.
 
 *[images: screenshots/tool-juujuuscrap.jpg, screenshots/made-with-juujuuscrap.jpg]*
 
@@ -52,12 +52,14 @@ my generative collage table. i describe a collection, or show it pictures, and i
 
 ## my models on titles
 
-i train my own models on @titlesxyz because it's one of the few AI platforms that credits and compensates artists when people create with models trained on their work. all four are public, and more than 4,000 images have been made with them so far.
+i've been training my own models on @titlesxyz for the last couple of years, and they've become an important tool in my art process and workflow. titles is one of the few AI platforms that credits and compensates artists when people create with models trained on their work. all four of my models are public, and more than 4,000 images have been made with them so far.
 
 - **P(AI)NTED**: my moody, AI-assisted digital oil paintings (may 2024)
 - **JuuJuuCollage**: my signature collage style, layered with gemstones, crystals and sacred symbolism (may 2024)
 - **cut from elsewhere**: trained only on my physical hand-cut collages from 2024–2026 (may 2026)
 - **neon dreamscape**: trained on works from the series i made in the months after my son was born (september 2026)
+
+so grateful to the @titlesxyz team, especially @dvsch and @sorenwrenn, for helping me develop my custom models and push this part of my practice forward.
 
 ## try them
 

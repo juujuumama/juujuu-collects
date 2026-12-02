@@ -22,7 +22,7 @@ they're all free to use on my site, and everything runs right in your browser, s
 
 ### juujuuSCRIBBLE
 
-my overpaint table. before this, i used infinite painter, but i was limited to an app on my phone, painting with my finger. now i can work on desktop and auto-select areas to fill with uniform asemic writing. it also records a time-lapse of every mark.
+my overpaint table. before this, i used @InfinitePaintr, but i was limited to an app on my phone, painting with my finger. now i can work on desktop and auto-select areas to fill with uniform asemic writing. it also records a time-lapse of every mark.
 
 *[images: screenshots/tool-juujuuscribble.jpg, screenshots/made-with-juujuuscribble.jpg]*
 

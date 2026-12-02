@@ -232,6 +232,22 @@ a heart-shaped hole is what's left when love goes unreturned: the space where so
 #overpaint #digitalpainting #processvideo #newmedia #aiart
 ```
 
+### IG16 · the gift (Thu Dec 17, Buffer · scheduled)
+File: `batch-2/ig16-the-gift.jpg`. Caption as scheduled in Buffer.
+
+### IG17 · red rings (Fri Dec 18, Buffer · schedule once an IG slot opens)
+File: `batch-2/ig17-red-rings.jpg` (traditional collage, re-saved clean, no AI metadata).
+alt: Hand-cut and torn paper collage: the profile of a man with braided hair in a cream suit, with a close-up of a woman's eyes and glossy lips pasted over his face and a small cut-out figure with long blonde hair at his jaw, set against torn grids of red ring images and a yellow and gray strip.
+```
+red rings ✂️ (2026)
+
+two faces, one braided profile, and walls of red rings torn from the page and pieced back together.
+
+hand-cut + torn paper collage
+
+#analogcollage #handcutcollage #papercollage #collageart #collageartist
+```
+
 ---
 
 ## X + Bluesky: 10 posts in Buffer (Wed Dec 2 – Tue Dec 8)

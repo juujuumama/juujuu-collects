@@ -9,11 +9,11 @@ Same posts on both channels unless noted. "thread" = first post is text + image,
 | date | 11am | 4pm |
 |---|---|---|
 | Wed Dec 2 | 10am comeback (by hand) | 3pm X1 holiday spirit |
-| Thu Dec 3 | X2 forever becoming 🟢 thread | N1 superrare sales |
+| Thu Dec 3 | X8 🤍 vow to remember announcement + allowlist form, thread | N1 superrare sales |
 | Fri Dec 4 | N2 modda board · *(Bluesky 10am: site + tools, thread)* | X3 violin |
 | Sat Dec 5 | 🔒 red heat (drafted) | N3 marfa art blocks |
 | Sun Dec 6 | N4 tokyo | X6 text post |
-| Mon Dec 7 | X8 🤍 vow to remember announcement, thread | N5 philly |
+| Mon Dec 7 | X2 forever becoming 🟢 thread (recheck count) | N5 philly |
 | Tue Dec 8 | 10am X10 tezos tuesday: COZY | N6 webbie social 🟢 thread |
 | Wed Dec 9 | 🔒 blue hour (drafted) | X4 merriment |
 | Thu Dec 10 | tezos tuesday recap (to draft) | N7 nygilia |

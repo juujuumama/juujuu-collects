@@ -49,3 +49,4 @@ The X article ("everything i built while i was offline") is posted by hand on X,
 | Mon Dec 14 | IG13 add another | Buffer |
 | Tue Dec 15 | IG14 knock knock | Buffer |
 | Wed Dec 16 | IG15 heart-shaped hole (reel, infinite painter time-lapse) | Sierra |
+| Thu Dec 17 | IG16 the gift (gen art) | Buffer |

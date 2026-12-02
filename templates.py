@@ -13,14 +13,22 @@ INTER = "/usr/share/fonts/opentype/inter"
 W, H = 2400, 1500
 VAULT = "thevault.art/c/juujuumama"
 
+NOTO = {"normal": [f"noto-serif-{s}-400-normal.woff2" for s in ("latin", "latin-ext", "vietnamese")],
+        "italic": [f"noto-serif-{s}-400-italic.woff2" for s in ("latin", "latin-ext", "vietnamese")]}
+CHAINS = {  # first font holding a glyph wins; Noto covers Yoruba / Vietnamese / accented letters
+    "serif":   ["instrument-serif-latin-400-normal.woff2", "instrument-serif-latin-ext-400-normal.woff2"] + NOTO["normal"],
+    "serif-i": ["instrument-serif-latin-400-italic.woff2", "instrument-serif-latin-ext-400-italic.woff2"] + NOTO["italic"],
+    "type":    ["courier-prime-latin-400-normal.woff2", "courier-prime-latin-ext-400-normal.woff2"] + NOTO["normal"],
+    "type-b":  ["courier-prime-latin-700-normal.woff2", "courier-prime-latin-ext-700-normal.woff2"] + NOTO["normal"],
+    "type-i":  ["courier-prime-latin-400-italic.woff2", "courier-prime-latin-ext-400-italic.woff2"] + NOTO["italic"],
+}
+
 def F(name, size):
-    path = {"serif": f"{FONTS}/instrument-serif-latin-400-normal.woff2",
-            "serif-i": f"{FONTS}/instrument-serif-latin-400-italic.woff2",
-            "type": f"{FONTS}/courier-prime-latin-400-normal.woff2",
-            "type-b": f"{FONTS}/courier-prime-latin-700-normal.woff2",
-            "type-i": f"{FONTS}/courier-prime-latin-400-italic.woff2",
-            "inter": f"{INTER}/Inter-Medium.otf"}[name]
-    return ImageFont.truetype(path, size)
+    if name == "inter": return ImageFont.truetype(f"{INTER}/Inter-Medium.otf", size)
+    fonts = [ImageFont.truetype(os.path.join(FONTS, f), size) for f in CHAINS[name]
+             if os.path.exists(os.path.join(FONTS, f))]
+    fonts[0].chain = fonts
+    return fonts[0]
 
 # ---------- texture helpers ----------
 def grain(size, base, amount=10, seed=0, blur=0.6):
@@ -118,6 +126,58 @@ def tape(w, h, rng, color=(214, 196, 158), alpha=135):
     t.putalpha(a)
     return t
 
+import unicodedata
+
+def _has(f, cluster):
+    nd = getattr(f, "_nd", None)
+    if nd is None: nd = f._nd = f.getmask("\uffff").getbbox()
+    base = cluster[0]
+    return f.getmask(base).getbbox() not in (None, nd) or not base.strip()
+
+def runs(text, f):
+    """split text into (font, string) runs: each grapheme (base + combining marks) goes to the
+    first font in f.chain that has its base glyph; graphemes no font has (emoji) are dropped."""
+    chain = getattr(f, "chain", [f])
+    text = unicodedata.normalize("NFC", re.sub(r"\s+", " ", text).strip())
+    clusters = []
+    for c in text:
+        if clusters and unicodedata.combining(c): clusters[-1] += c
+        else: clusters.append(c)
+    out = []
+    def add(cl):
+        font = next((g for g in chain if _has(g, cl)), None)
+        if font is None:
+            plain = unicodedata.normalize("NFKC", cl)          # 𝔳𝔦𝔫𝔱 → vint, ⓢ → s
+            if plain != cl:
+                for c in plain: add(c)
+            return
+        if out and out[-1][0] is font: out[-1][1] += cl
+        else: out.append([font, cl])
+    for cl in clusters: add(cl)
+    while out and not out[0][1].strip(): out.pop(0)
+    if out: out[0][1] = out[0][1].lstrip(); out[-1][1] = out[-1][1].rstrip()
+    return [r for r in out if r[1]]
+
+def rich_len(d, rs):
+    return sum(d.textlength(t, font=g) for g, t in rs)
+
+def rich(d, xy, text, f, fill, maxw=None, anchor_baseline=False):
+    """draw text with per-glyph font fallback, truncating with an ellipsis to fit maxw."""
+    rs = runs(text, f)
+    if maxw and rich_len(d, rs) > maxw:
+        ell = d.textlength("…", font=f)
+        while rs and rich_len(d, rs) + ell > maxw:
+            rs[-1][1] = rs[-1][1][:-1]
+            if not rs[-1][1]: rs.pop()
+        if rs: rs[-1][1] = rs[-1][1].rstrip()
+        rs.append([f, "…"])
+    x, y = xy
+    asc = f.getmetrics()[0]
+    for g, t in rs:
+        d.text((x, y + asc), t, font=g, fill=fill, anchor="ls")   # shared baseline across fonts
+        x += d.textlength(t, font=g)
+    return x
+
 def fit(draw, text, f, maxw):
     if draw.textlength(text, font=f) <= maxw: return text
     while text and draw.textlength(text + "…", font=f) > maxw: text = text[:-1]
@@ -129,8 +189,8 @@ def clean(text, f):
     return re.sub(r"\s+", " ", out).strip()
 
 def label(d, x, y, w, art_name, title, chain, ink, dim, f_a, f_t, f_c, gap=(44, 40)):
-    d.text((x, y), fit(d, clean(art_name, f_a), f_a, w), font=f_a, fill=ink)
-    d.text((x, y + gap[0]), fit(d, clean(title, f_t), f_t, w), font=f_t, fill=ink)
+    rich(d, (x, y), art_name, f_a, ink, w)
+    rich(d, (x, y + gap[0]), title, f_t, ink, w)
     d.text((x, y + gap[0] + gap[1]), chain.lower(), font=f_c, fill=dim)
 
 # ---------- templates ----------

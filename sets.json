@@ -225,5 +225,995 @@
   ],
   "why": "stripped back to black and white: water, line and stone, each holding one quiet gesture.",
   "today": "black & white"
+ },
+ {
+  "no": 6,
+  "theme": "verdant",
+  "today": "verdant",
+  "why": "",
+  "status": "planned",
+  "works": [
+   {
+    "src": "evm_0xbc1742e1d5b2ad885827f19b6035ac8db6817d99_1.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeicx32ujkxro6gnads4d4xjvnl7xqsocy6bf5hxhbipcwkg2u57an4.jpg",
+    "title": "Wasted",
+    "title_onchain": "Wasted",
+    "artist": "SisantheNFTS",
+    "x": "Sisanthegrea8",
+    "chain": "base",
+    "token": "evm:0xbc1742e1d5b2ad885827f19b6035ac8db6817d99:1",
+    "vault": "https://thevault.art/c/juujuumama/artists/0x285ec6935f",
+    "focus_x": 0.5
+   },
+   {
+    "src": "evm_0x495f947276749ce646f68ac8c248420045cb7b5e_81206186983862000497204086738344874688082542266048598877679917505547893473281.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/88c6c74bc4c671b9f41ce2c7dad9dba840499273be7729fa69d5f742a0a739f0.png",
+    "title": "Sweet Zombie - AKA Deadfellaz Betty",
+    "title_onchain": "Sweet Zombie - AKA Deadfellaz Betty",
+    "artist": "Ouvra",
+    "x": "ouvra",
+    "chain": "ethereum",
+    "token": "evm:0x495f947276749ce646f68ac8c248420045cb7b5e:81206186983862000497204086738344874688082542266048598877679917505547893473281",
+    "vault": "https://thevault.art/c/juujuumama/artists/0xb38912b258",
+    "focus_x": 0.5
+   },
+   {
+    "src": "tezos_kt1fbivjej9q17pekpaojezvcp48bbfgwjix_26.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeicpybnikzf4hwiib22chhfc5pzos74ukfviut2izkj7ezgx43aszm.jpg",
+    "title": "AISHA | RGZG",
+    "title_onchain": "AISHA | RGZG",
+    "artist": "RGZG",
+    "x": "ramongazhang",
+    "chain": "tezos",
+    "token": "tezos:kt1fbivjej9q17pekpaojezvcp48bbfgwjix:26",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz1zr7uwkfzf",
+    "focus_x": 0.5
+   }
+  ]
+ },
+ {
+  "no": 7,
+  "theme": "red room",
+  "today": "red room",
+  "why": "",
+  "status": "planned",
+  "works": [
+   {
+    "src": "evm_0x1de94eeff00c9a7c32fc3e8f87cfa4a48ddb1461_4.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeigpnt2vst4dq35vkq3ycvmocgzz6qxjtyvxl27kp2tasqgdi3y7oq.png",
+    "title": "Red dey here like ataro",
+    "title_onchain": "Red dey here like ataro",
+    "artist": "Segunadewale",
+    "x": "SegunAdewale_",
+    "chain": "zora",
+    "token": "evm:0x1de94eeff00c9a7c32fc3e8f87cfa4a48ddb1461:4",
+    "vault": "https://thevault.art/c/juujuumama/artists/0x2fc329a642",
+    "focus_x": 0.5
+   },
+   {
+    "src": "tezos_kt1gbdkwv58un5wxoh7ppzan9snlloicpgdw_4.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeiebouvtnf4vj644rblluhvefhe72ddzohwuubkqwzh66dxfzrcl54.jpg",
+    "title": "SMOKE ROSE",
+    "title_onchain": "SMOKE ROSE",
+    "artist": "Loveart",
+    "x": null,
+    "chain": "tezos",
+    "token": "tezos:kt1gbdkwv58un5wxoh7ppzan9snlloicpgdw:4",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz1lt6esm5dr",
+    "focus_x": 0.5
+   },
+   {
+    "src": "tezos_kt1smf5frqe9timuvxkfuuktntv3uqljhqvf_27.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeiagj3dpt3pwvo2vngodc7drljcylibqcqjqqws6uylk46njt66p4a.png",
+    "title": "Performance management",
+    "title_onchain": "Performance management",
+    "artist": "Kika Nicolela",
+    "x": null,
+    "chain": "tezos",
+    "token": "tezos:kt1smf5frqe9timuvxkfuuktntv3uqljhqvf:27",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz1bqha5q2o9",
+    "focus_x": 0.5
+   }
+  ]
+ },
+ {
+  "no": 8,
+  "theme": "deep water",
+  "today": "deep water",
+  "why": "",
+  "status": "planned",
+  "works": [
+   {
+    "src": "evm_0x299f9c8b8dc9fd59eb1d181d0bb589ef673d50e0_19.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/929ff161e19cb26e9deb92b539966697f64172d2d860475e617d29e1ae807c06.avif",
+    "title": "Serenity ripple",
+    "title_onchain": "Serenity ripple",
+    "artist": "Acesafe",
+    "x": null,
+    "chain": "base",
+    "token": "evm:0x299f9c8b8dc9fd59eb1d181d0bb589ef673d50e0:19",
+    "vault": "https://thevault.art/c/juujuumama/artists/0xd0e370d498",
+    "focus_x": 0.5
+   },
+   {
+    "src": "evm_0x946803ed62b1eeb0356549ccb42f428d424318ba_82.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/632c474f6f9ba81b2efd9904d9a14c532bf2922841a7e2cba416a075805c3867.avif",
+    "title": "IMG 0013: Friday the 13th",
+    "title_onchain": "IMG 0013: Friday the 13th",
+    "artist": "Cosmic_Utopia",
+    "x": null,
+    "chain": "base",
+    "token": "evm:0x946803ed62b1eeb0356549ccb42f428d424318ba:82",
+    "vault": "https://thevault.art/c/juujuumama/artists/0x9df62d650d",
+    "focus_x": 0.5
+   },
+   {
+    "src": "evm_0x774af410e8053c9f733620fe71bfcddf754f8609_1.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/7e1309afb5f93e04b33ec4eb1957c067e7a64a3fafa971bbbf6ef7848e25120f.jpg",
+    "title": "Black Raven",
+    "title_onchain": "Black Raven",
+    "artist": "LuigiStranieri",
+    "x": "klunk22",
+    "chain": "base",
+    "token": "evm:0x774af410e8053c9f733620fe71bfcddf754f8609:1",
+    "vault": "https://thevault.art/c/juujuumama/artists/0xd49e55b807",
+    "focus_x": 0.5
+   }
+  ]
+ },
+ {
+  "no": 9,
+  "theme": "amber",
+  "today": "amber",
+  "why": "",
+  "status": "planned",
+  "works": [
+   {
+    "src": "evm_0xe1c3e1eecf71928389a174ef7e11afe13612bd15_6.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/a04b2db1f4c5b21549d374ede7e536a647cf5d9afb109d530008846fae463b0d.avif",
+    "title": "ADESEWA",
+    "title_onchain": "ADESEWA",
+    "artist": "Ladejisolamide",
+    "x": null,
+    "chain": "base",
+    "token": "evm:0xe1c3e1eecf71928389a174ef7e11afe13612bd15:6",
+    "vault": "https://thevault.art/c/juujuumama/artists/0xb9b3b8a931",
+    "focus_x": 0.5
+   },
+   {
+    "src": "tezos_kt1mdqg2ka8duzyjhbnifbw2hezxy9axxzsu_1.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeifsf3uceqnhe5sbvp66u2qu7i2yzui6dnn36wityrp2oq3cvtm2wy.gif",
+    "title": "Anima Mundi: Thresholds [Teaser Edition]",
+    "title_onchain": "Anima Mundi: Thresholds [Teaser Edition]",
+    "artist": "J. Franziska",
+    "x": null,
+    "chain": "tezos",
+    "token": "tezos:kt1mdqg2ka8duzyjhbnifbw2hezxy9axxzsu:1",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz1mwhkk3hj1",
+    "focus_x": 0.5
+   },
+   {
+    "src": "evm_0x1b33b5fdbe9f62785b8c035eefc2b1f423b7a4d8_11.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeiajktcjt5z5nqwtrwyf2sklmgjttje7if3dsjuumtekjcd5cfqxzu.png",
+    "title": "As the Universe, So the Soul",
+    "title_onchain": "As the Universe, So the Soul",
+    "artist": "EVO",
+    "x": "madeincuracao",
+    "chain": "base",
+    "token": "evm:0x1b33b5fdbe9f62785b8c035eefc2b1f423b7a4d8:11",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz1ejdkmod2f",
+    "focus_x": 0.5
+   }
+  ]
+ },
+ {
+  "no": 10,
+  "theme": "ultraviolet",
+  "today": "ultraviolet",
+  "why": "",
+  "status": "planned",
+  "works": [
+   {
+    "src": "evm_0xcf06e70dcb40a38b25c0a8c62a6cea789f968743_5.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/37eae2927a3d5f6f0dc54e944f8dde4c2262967fd4f35598b3e894f2ec3a6bee.png",
+    "title": "Pills and prescriptions  #5",
+    "title_onchain": "Pills and prescriptions  #5",
+    "artist": "Mayowa-editions",
+    "x": null,
+    "chain": "base",
+    "token": "evm:0xcf06e70dcb40a38b25c0a8c62a6cea789f968743:5",
+    "vault": "https://thevault.art/c/juujuumama/artists/0xd188008a05",
+    "focus_x": 0.5
+   },
+   {
+    "src": "tezos_kt1xmtd6krestpxujz4x7th6jtnktrczzpj7_10.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeiagyehaqb4ffc2q2dq22wkoc6faaznxmr2oo2ignpvs4ipe6egdtq.jpg",
+    "title": "The Long Neck of Ndebele",
+    "title_onchain": "The Long Neck of Ndebele",
+    "artist": "mobOXx",
+    "x": null,
+    "chain": "tezos",
+    "token": "tezos:kt1xmtd6krestpxujz4x7th6jtnktrczzpj7:10",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz1elfvz27g5",
+    "focus_x": 0.5
+   },
+   {
+    "src": "evm_0xb4e4b61c1151644457bba8e9e4046434accc73cb_3.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/659cd53641f46229b364114f51d38cedb984be9c8603147aae8031d759f9f4c0.jpg",
+    "title": "If I Were a Rainbow",
+    "title_onchain": "If I Were a Rainbow",
+    "artist": "BlueCockatoo",
+    "x": null,
+    "chain": "base",
+    "token": "evm:0xb4e4b61c1151644457bba8e9e4046434accc73cb:3",
+    "vault": "https://thevault.art/c/juujuumama/artists/0x7cc7bd1f59",
+    "focus_x": 0.5
+   }
+  ]
+ },
+ {
+  "no": 11,
+  "theme": "faded photograph",
+  "today": "faded photograph",
+  "why": "",
+  "status": "planned",
+  "works": [
+   {
+    "src": "evm_0x43cb846703a1bb32c9ff4a3b5ccfc3944b37537c_203.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/41a3e29c381bfe366b1e2cc6eaa9b5dc0dfd7d317d790cae809427bc8d181665.avif",
+    "title": "Angels and demons",
+    "title_onchain": "Angels and demons",
+    "artist": "OhHungryArtist",
+    "x": null,
+    "chain": "base",
+    "token": "evm:0x43cb846703a1bb32c9ff4a3b5ccfc3944b37537c:203",
+    "vault": "https://thevault.art/c/juujuumama/artists/0xa7625e30eb",
+    "focus_x": 0.5
+   },
+   {
+    "src": "evm_0xe8dbbbbcf3da19a2668193df3546c1a7f61792db_50875.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/0763317c56bf8420d20a02a415a1667ae4e68cd9cf988bd5789ef480c9ae2271.png",
+    "title": "Time Travel #59",
+    "title_onchain": "Time Travel #59",
+    "artist": "a1111ac011d0",
+    "x": null,
+    "chain": "base",
+    "token": "evm:0xe8dbbbbcf3da19a2668193df3546c1a7f61792db:50875",
+    "vault": "https://thevault.art/c/juujuumama/artists/0xc6c5ee2c54",
+    "focus_x": 0.5
+   },
+   {
+    "src": "evm_0xdb13dd63af705de286ad237734fb602ba3d7e464_3.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeifxyw6zx7pudinxehxbjb5vpjz4toayja4tmeccgfuzf7ov7gccii.jpg",
+    "title": "What the Ground Remembers",
+    "title_onchain": "What the Ground Remembers",
+    "artist": "Michelle Thompson",
+    "x": "mich_tom",
+    "chain": "ethereum",
+    "token": "evm:0xdb13dd63af705de286ad237734fb602ba3d7e464:3",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz1czjzumhkt",
+    "focus_x": 0.5
+   }
+  ]
+ },
+ {
+  "no": 12,
+  "theme": "in bloom",
+  "today": "in bloom",
+  "why": "",
+  "status": "planned",
+  "works": [
+   {
+    "src": "evm_0xdc1039ee43e89cb75e4525b47229695f388354bc_1.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeihzqdri25opnohvh26et63jgiymxbspmbpxi5xp5xoagu4zkzg7ya.png",
+    "title": "echoes of bloom (wip)",
+    "title_onchain": "echoes of bloom (wip)",
+    "artist": "kcdilla",
+    "x": null,
+    "chain": "base",
+    "token": "evm:0xdc1039ee43e89cb75e4525b47229695f388354bc:1",
+    "vault": "https://thevault.art/c/juujuumama/artists/0x269d89631b",
+    "focus_x": 0.5
+   },
+   {
+    "src": "tezos_kt1xqn7zbnymmgetd93fnqm3fim4jc9pk353_3.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeic6s5q2q4tjnjetaxxp27oapsozvxgosfuclpuogxkk4yk4dvdpva.jpg",
+    "title": "Eden's Edge",
+    "title_onchain": "Eden's Edge",
+    "artist": "Campu5",
+    "x": "Campu52",
+    "chain": "tezos",
+    "token": "tezos:kt1xqn7zbnymmgetd93fnqm3fim4jc9pk353:3",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz2nxfnmozbm",
+    "focus_x": 0.5
+   },
+   {
+    "src": "evm_0xa328d8b0e2e6b8c5f6d7cf755ed077e9dc1c1b23_1.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeihqxuzqj35rilbly5lelhczptb5uugzgr2ctzupdnquqf2a6zpft4.png",
+    "title": "Beauty",
+    "title_onchain": "Beauty",
+    "artist": "Masha Kozhdan",
+    "x": null,
+    "chain": "base",
+    "token": "evm:0xa328d8b0e2e6b8c5f6d7cf755ed077e9dc1c1b23:1",
+    "vault": "https://thevault.art/c/juujuumama/artists/masha_kozhdan",
+    "focus_x": 0.5
+   }
+  ]
+ },
+ {
+  "no": 13,
+  "theme": "cobalt",
+  "today": "cobalt",
+  "why": "",
+  "status": "planned",
+  "works": [
+   {
+    "src": "evm_0x287f4f94a152bd1bb4576e2329b5563be9a78944_26.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/38d4c028e69a7974b40bfff79bac992e91d969c74f6a13c873a3f70e68f400dc.avif",
+    "title": "Portrait of Sierra",
+    "title_onchain": "Portrait of Sierra",
+    "artist": "Fame_Identityy",
+    "x": null,
+    "chain": "ethereum",
+    "token": "evm:0x287f4f94a152bd1bb4576e2329b5563be9a78944:26",
+    "vault": "https://thevault.art/c/juujuumama/artists/0x2774701a0c",
+    "focus_x": 0.5
+   },
+   {
+    "src": "tezos_kt1w3xcqhn5trqp46uywennyqv9w2tvxjuag_12.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeihsqd4x7mdmae7limzo5gizmz3csr2iqcqesd6b7mcfb5flosqpsu.png",
+    "title": "Madness",
+    "title_onchain": "Madness",
+    "artist": "Slavyana",
+    "x": "Slavyana_tez",
+    "chain": "tezos",
+    "token": "tezos:kt1w3xcqhn5trqp46uywennyqv9w2tvxjuag:12",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz1q7kglmnmx",
+    "focus_x": 0.5
+   },
+   {
+    "src": "tezos_kt1upr1cjgqypcdeuhryxdexmqywpwn5rjxf_4.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeif6ox3kcz5afq6xqp75nu6766l5bpx2o3tq6elekqwc3pmbuliw4a.png",
+    "title": "Wild at heart",
+    "title_onchain": "Wild at heart",
+    "artist": "elnaz555",
+    "x": null,
+    "chain": "tezos",
+    "token": "tezos:kt1upr1cjgqypcdeuhryxdexmqywpwn5rjxf:4",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz1syghzmgdh",
+    "focus_x": 0.5
+   }
+  ]
+ },
+ {
+  "no": 14,
+  "theme": "after dark",
+  "today": "after dark",
+  "why": "",
+  "status": "planned",
+  "works": [
+   {
+    "src": "evm_0xd2a74f1854f3e7a64b57eef8f1ab3011e7cc2300_2.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/59d58cce3c0454a8f210afcc9cd1608ad6e172082d15aba60bcab297763038e5.avif",
+    "title": "Eṣọ ilẹkẹ",
+    "title_onchain": "Eṣọ ilẹkẹ",
+    "artist": "Desola Lasisi",
+    "x": "desolalasisi",
+    "chain": "base",
+    "token": "evm:0xd2a74f1854f3e7a64b57eef8f1ab3011e7cc2300:2",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz1f1fx4i94a",
+    "focus_x": 0.5
+   },
+   {
+    "src": "evm_0xe9363e4c8b39d2fd35a64ac8d8f108b08d235d3a_70.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeigyurihwewiiseobumjtjnfgkm6mqju3e4zp5jw6aw7cokwwdfpba.png",
+    "title": "Solarium",
+    "title_onchain": "Solarium",
+    "artist": "doopiidoo",
+    "x": "doopiidoop",
+    "chain": "base",
+    "token": "evm:0xe9363e4c8b39d2fd35a64ac8d8f108b08d235d3a:70",
+    "vault": "https://thevault.art/c/juujuumama/artists/0xe25c561d67",
+    "focus_x": 0.5
+   },
+   {
+    "src": "tezos_kt1l3ankxu59nq1emsm2n7fcpsjy1hzdzy1v_2.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeigwtmsmy3kcx73wy5np3laknexkdiuvztr4535rxkucb52gcyn6yy.jpg",
+    "title": "Sweet in the middle",
+    "title_onchain": "Sweet in the middle",
+    "artist": "Mariuscarl",
+    "x": "mariuscarl1",
+    "chain": "tezos",
+    "token": "tezos:kt1l3ankxu59nq1emsm2n7fcpsjy1hzdzy1v:2",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz1exnw3qbck",
+    "focus_x": 0.5
+   }
+  ]
+ },
+ {
+  "no": 15,
+  "theme": "rose quartz",
+  "today": "rose quartz",
+  "why": "",
+  "status": "planned",
+  "works": [
+   {
+    "src": "evm_0xcd15767d5a6de8e243003f5cfa31a89db1df5b13_1.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeic4zi5yvodanwwd5gefwcz3ucvwaakxxsypsxpkh4u5aeolkd2hue.jpg",
+    "title": "{ trust + follow }",
+    "title_onchain": "{ trust + follow }",
+    "artist": "MissMojo",
+    "x": "MissMojoArt",
+    "chain": "zora",
+    "token": "evm:0xcd15767d5a6de8e243003f5cfa31a89db1df5b13:1",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz1hufiohefq",
+    "focus_x": 0.5
+   },
+   {
+    "src": "tezos_kt1nofj5zrjsudkusqsbypdhu8m1goeh1hcs_10.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeiaafll5vvwqjbksfilnm24mh574oyvkbvnhqej4v2tfbd5r7tifs4.jpg",
+    "title": "Seraphine",
+    "title_onchain": "Seraphine",
+    "artist": "Karima",
+    "x": null,
+    "chain": "tezos",
+    "token": "tezos:kt1nofj5zrjsudkusqsbypdhu8m1goeh1hcs:10",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz1muoq7tvsv",
+    "focus_x": 0.5
+   },
+   {
+    "src": "evm_0xf956bccf677646033a89845be30e90501973fb2e_139.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/16c0b7b7830f26cafae02320ac5fb828ff407979c56514c9dfdb995c2f505ffc.jpg",
+    "title": "A brand new beginning",
+    "title_onchain": "A brand new beginning",
+    "artist": "Marleenw",
+    "x": null,
+    "chain": "ethereum",
+    "token": "evm:0xf956bccf677646033a89845be30e90501973fb2e:139",
+    "vault": "https://thevault.art/c/juujuumama/artists/0xcc71dac21c",
+    "focus_x": 0.5
+   }
+  ]
+ },
+ {
+  "no": 16,
+  "theme": "fieldwork",
+  "today": "fieldwork",
+  "why": "",
+  "status": "planned",
+  "works": [
+   {
+    "src": "tezos_kt1jc3mlzkmy31vfmr88dtrjv9kmpvh6affw_37.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeid6pqrghb7cr4vu6ggf2xdaufvmrei7n3zdj75eqsthm73fj6wgq4.jpg",
+    "title": "Where I Belong",
+    "title_onchain": "Where I Belong",
+    "artist": "Fariba.FP",
+    "x": "FpFariba7373",
+    "chain": "tezos",
+    "token": "tezos:kt1jc3mlzkmy31vfmr88dtrjv9kmpvh6affw:37",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz1lco1escwu",
+    "focus_x": 0.5
+   },
+   {
+    "src": "evm_0xf62fade88ac60428d92a670dea3d2b967171e5e0_39017.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/7b7ca63b76337268b27f3c02937ec8b9d85f3ca2bd38968aa545662584a6fe6a.jpg",
+    "title": "unbothered. moisturized. happy.",
+    "title_onchain": "unbothered. moisturized. happy.",
+    "artist": "philbirt",
+    "x": null,
+    "chain": "base",
+    "token": "evm:0xf62fade88ac60428d92a670dea3d2b967171e5e0:39017",
+    "vault": "https://thevault.art/c/juujuumama/artists/0xafbcc39f47",
+    "focus_x": 0.5
+   },
+   {
+    "src": "evm_0x3d58183a935b47177aca95197774f49ad438cc09_2.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeibgurh6656jchlhflmgv5sawfhwdgv2tjyvtcskn3fud2pfxxdt7a.jpg",
+    "title": "Obìnrin Àgbẹ̀ (Woman of the Forest Paths) 1",
+    "title_onchain": "Obìnrin Àgbẹ̀ (Woman of the Forest Paths) 1",
+    "artist": "Macnuel_Demi",
+    "x": "macnueldemi",
+    "chain": "zora",
+    "token": "evm:0x3d58183a935b47177aca95197774f49ad438cc09:2",
+    "vault": "https://thevault.art/c/juujuumama/artists/0x71a02224c6",
+    "focus_x": 0.5
+   }
+  ]
+ },
+ {
+  "no": 17,
+  "theme": "golden silhouettes",
+  "today": "golden silhouettes",
+  "why": "",
+  "status": "planned",
+  "works": [
+   {
+    "src": "tezos_kt1qftoyr8fwjubxqy5s6ji4ycfswwa7pjdn_2.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeibwxtdnw2agjiab33hqvkvkvucpa4hpemlj4d5zeyx3t7wvsgtpxi.jpg",
+    "title": "Dinner Time",
+    "title_onchain": "Dinner Time",
+    "artist": "cansu_erbas",
+    "x": "cnserbas",
+    "chain": "tezos",
+    "token": "tezos:kt1qftoyr8fwjubxqy5s6ji4ycfswwa7pjdn:2",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz1n718sswq8",
+    "focus_x": 0.5
+   },
+   {
+    "src": "evm_0xd222a3cfff1d9cfae17fa4bfdcc4b7f95bbaac49_2.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeigh67ercdekx3nr5egqkbfn6howuxku73fog4qxtl4ljmwczrb52q.jpg",
+    "title": "HOME",
+    "title_onchain": "HOME",
+    "artist": "MicahgiftPhotos_Visualcreative",
+    "x": null,
+    "chain": "zora",
+    "token": "evm:0xd222a3cfff1d9cfae17fa4bfdcc4b7f95bbaac49:2",
+    "vault": "https://thevault.art/c/juujuumama/artists/0xa34ad0ab76",
+    "focus_x": 0.5
+   },
+   {
+    "src": "evm_0x2d9a11c864780ed266b2d894317a553bd62e371f_1.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/35679866412220bd27743db94ae73b57a70b973326f655a4a241d8609947c120.jpg",
+    "title": "Token #1",
+    "title_onchain": "Token #1",
+    "artist": "Emmages",
+    "x": "_emmages",
+    "chain": "base",
+    "token": "evm:0x2d9a11c864780ed266b2d894317a553bd62e371f:1",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz28yxlvkevs",
+    "focus_x": 0.5
+   }
+  ]
+ },
+ {
+  "no": 18,
+  "theme": "into the blue",
+  "today": "into the blue",
+  "why": "",
+  "status": "planned",
+  "works": [
+   {
+    "src": "evm_0x5468d7c49c298c0ec95c5fce3a1969b79077750f_37.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/551d532bc9ffc9d02b059742a0066a3c393e2714b84ea5f98c8da5e7841d3723.gif",
+    "title": "Painted into a corner",
+    "title_onchain": "Painted into a corner",
+    "artist": "Shilly Preston",
+    "x": "shillypreston",
+    "chain": "base",
+    "token": "evm:0x5468d7c49c298c0ec95c5fce3a1969b79077750f:37",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz1smehs93ol",
+    "focus_x": 0.5
+   },
+   {
+    "src": "evm_0x975b9d6194aa8cc843ecd8477becc1a2002ce561_5.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/1db92ae845ef74f1afa9717171becae1e4a98649bad3f6fc9219568d52181806.avif",
+    "title": "Patience",
+    "title_onchain": "Patience",
+    "artist": "TobinFrost",
+    "x": null,
+    "chain": "base",
+    "token": "evm:0x975b9d6194aa8cc843ecd8477becc1a2002ce561:5",
+    "vault": "https://thevault.art/c/juujuumama/artists/0x35aea9aee3",
+    "focus_x": 0.5
+   },
+   {
+    "src": "evm_0xfad8188ded7fba73280572cb49423e1f246adbdc_1.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeie42l47lfhen3kbhaycfco6vo3aouoteel5zz5e5qle3qmxsx4d6y.png",
+    "title": "Drowning In Blue",
+    "title_onchain": "Drowning In Blue",
+    "artist": "Khadee-Ize",
+    "x": "Khadee_ize",
+    "chain": "zora",
+    "token": "evm:0xfad8188ded7fba73280572cb49423e1f246adbdc:1",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz1y1iu9abb4",
+    "focus_x": 0.5
+   }
+  ]
+ },
+ {
+  "no": 19,
+  "theme": "paper & memory",
+  "today": "paper & memory",
+  "why": "",
+  "status": "planned",
+  "works": [
+   {
+    "src": "tezos_kt1xacf6gkjfnkg3qmpfn6gep53momvjkj1e_17898.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeihxnckflj3caajlli7bi5vh3lnwgxouekwzgb4ugjhdy6ksuiaroa.png",
+    "title": "Teardrop",
+    "title_onchain": "Teardrop",
+    "artist": "Catherines_eyes",
+    "x": "Catherines_eyes",
+    "chain": "tezos",
+    "token": "tezos:kt1xacf6gkjfnkg3qmpfn6gep53momvjkj1e:17898",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz1mubcrnd3d",
+    "focus_x": 0.5
+   },
+   {
+    "src": "tezos_kt1r41niuu8hvlsnn89jsozvbcdf6wegahbt_36.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeicerxaqd77zkl7ri5se3himiqhpydcjxtkkvevemxogngiildmeuy.png",
+    "title": "Spring’s Steeped Archive",
+    "title_onchain": "Spring’s Steeped Archive",
+    "artist": "SRChappell",
+    "x": "SRChappell",
+    "chain": "tezos",
+    "token": "tezos:kt1r41niuu8hvlsnn89jsozvbcdf6wegahbt:36",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz1fjdv69hhy",
+    "focus_x": 0.5
+   },
+   {
+    "src": "evm_0x0fcafd3ff1f6d2503e942a97ca865787710abd40_2.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/abea77bd59c09dffb5070451a9fbeecc2a4088242379adbca6f1d5cc8f115ad7.avif",
+    "title": "Waiting.",
+    "title_onchain": "Waiting.",
+    "artist": "sadwonderer",
+    "x": "sad_wonderer",
+    "chain": "base",
+    "token": "evm:0x0fcafd3ff1f6d2503e942a97ca865787710abd40:2",
+    "vault": "https://thevault.art/c/juujuumama/artists/0x88d6e01cef",
+    "focus_x": 0.5
+   }
+  ]
+ },
+ {
+  "no": 20,
+  "theme": "seeing red",
+  "today": "seeing red",
+  "why": "",
+  "status": "planned",
+  "works": [
+   {
+    "src": "evm_0x6df8a8215df52b0618b43e1d46f0e5a93eae6b6c_2.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/fa2bc13ced3802a4a6e43ad6607e55518755480b76e0c44a9e285118249a8f02.png",
+    "title": "RED SMOKE",
+    "title_onchain": "RED SMOKE",
+    "artist": "semilorestef",
+    "x": "semil0re",
+    "chain": "ethereum",
+    "token": "evm:0x6df8a8215df52b0618b43e1d46f0e5a93eae6b6c:2",
+    "vault": "https://thevault.art/c/juujuumama/artists/0xf429ba62f4",
+    "focus_x": 0.5
+   },
+   {
+    "src": "tezos_kt1bge71puzobl7lu5af9w2dm89tojq9m5du_8.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeia24a37fwig36xu7dgdds75wv57s3dibehzqmji2dxt47dgtcqgcu.jpg",
+    "title": "'I've put a spell on you'",
+    "title_onchain": "'I've put a spell on you'",
+    "artist": "Dea",
+    "x": null,
+    "chain": "tezos",
+    "token": "tezos:kt1bge71puzobl7lu5af9w2dm89tojq9m5du:8",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz1alhzt72bb",
+    "focus_x": 0.5
+   },
+   {
+    "src": "evm_0x47863e30518d55697a5039704eed92823d8252ec_1.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/38e84dec324a6142a0fe85dc550b1e796e283c24c09f06a6b77d210e89f98f8c.avif",
+    "title": "edit ↑",
+    "title_onchain": "edit ↑",
+    "artist": "edit_",
+    "x": "edit_pasha",
+    "chain": "base",
+    "token": "evm:0x47863e30518d55697a5039704eed92823d8252ec:1",
+    "vault": "https://thevault.art/c/juujuumama/artists/0xb70399fc37",
+    "focus_x": 0.5
+   }
+  ]
+ },
+ {
+  "no": 21,
+  "theme": "soft focus",
+  "today": "soft focus",
+  "why": "",
+  "status": "planned",
+  "works": [
+   {
+    "src": "evm_0x495f947276749ce646f68ac8c248420045cb7b5e_65745160622521424184990380889354372068414519267722149775419287533716550713345.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/65a96d8364f8b2e0a7eb3685db9da5ca9241a388e8f3fc0c2358d79fea8874eb.jpg",
+    "title": "Celebration Balloon",
+    "title_onchain": "Celebration Balloon",
+    "artist": "AlexisNFT",
+    "x": null,
+    "chain": "ethereum",
+    "token": "evm:0x495f947276749ce646f68ac8c248420045cb7b5e:65745160622521424184990380889354372068414519267722149775419287533716550713345",
+    "vault": "https://thevault.art/c/juujuumama/artists/0x915a713597",
+    "focus_x": 0.5
+   },
+   {
+    "src": "evm_0xcf48afa71a83baf7677baaaef98ebc7163242437_1.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/a606cca1f3dd2135e69f7e62e5787baef2967fce9cdd690cf143fa55a7586ea9.png",
+    "title": "WAW x Vittoria",
+    "title_onchain": "WAW x Vittoria",
+    "artist": "WomenandWeapons",
+    "x": "WomenandWeapons",
+    "chain": "ethereum",
+    "token": "evm:0xcf48afa71a83baf7677baaaef98ebc7163242437:1",
+    "vault": "https://thevault.art/c/juujuumama/artists/0xd119024665",
+    "focus_x": 0.5
+   },
+   {
+    "src": "evm_0x9fa62af126406151a21e95798ff721ba31277490_18.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/4b0efac5bae9aab80b02611a16c2b187fa4118e64deb1e8a18912b86f7b94ff9.avif",
+    "title": "easing into the end of the week",
+    "title_onchain": "easing into the end of the week",
+    "artist": "rosejackson",
+    "x": null,
+    "chain": "base",
+    "token": "evm:0x9fa62af126406151a21e95798ff721ba31277490:18",
+    "vault": "https://thevault.art/c/juujuumama/artists/0x8f9deac37f",
+    "focus_x": 0.5
+   }
+  ]
+ },
+ {
+  "no": 22,
+  "theme": "quiet silver",
+  "today": "quiet silver",
+  "why": "",
+  "status": "planned",
+  "works": [
+   {
+    "src": "tezos_kt1vpwthasim9a33gfqq3wfxqg6kjt8zsr4b_10.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeicr2z2orfp2e6blosfo64tpkbn27geba7z3ojdfok7mawjhowzkku.jpg",
+    "title": "\"Ella: African Essence\"",
+    "title_onchain": "\"Ella: African Essence\"",
+    "artist": "Niniola",
+    "x": "Niniola4u",
+    "chain": "tezos",
+    "token": "tezos:kt1vpwthasim9a33gfqq3wfxqg6kjt8zsr4b:10",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz1binwqsnce",
+    "focus_x": 0.5
+   },
+   {
+    "src": "evm_0xbe6900e9e2fa368ae81c2752b08c98973d856340_1.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/f54884a4328b98b082adddd02c57c1ca289cb39f75b739bd2d87c92653e57bf5.jpg",
+    "title": "Ada Crow",
+    "title_onchain": "Ada Crow",
+    "artist": "AdaCrow",
+    "x": "adacrow",
+    "chain": "base",
+    "token": "evm:0xbe6900e9e2fa368ae81c2752b08c98973d856340:1",
+    "vault": "https://thevault.art/c/juujuumama/artists/0x91cb1ff432",
+    "focus_x": 0.5
+   },
+   {
+    "src": "evm_0xba8a29ba998f28584029a4b69f804509e060ffa8_18.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/4f308f9ed25c566e55c6490b33b20d40e601181b649653d5371d5b7403b260e5.jpg",
+    "title": "Summer Doldrum Diary - part 18",
+    "title_onchain": "Summer Doldrum Diary - part 18",
+    "artist": "yedai.eth",
+    "x": null,
+    "chain": "base",
+    "token": "evm:0xba8a29ba998f28584029a4b69f804509e060ffa8:18",
+    "vault": "https://thevault.art/c/juujuumama/artists/0x3afb6fc18b",
+    "focus_x": 0.5
+   }
+  ]
+ },
+ {
+  "no": 23,
+  "theme": "gilded",
+  "today": "gilded",
+  "why": "",
+  "status": "planned",
+  "works": [
+   {
+    "src": "evm_0x91a95cce0ce2a44c94bb4b07e5f3ab9502b22af5_6.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/a98dc494b675ba09da9a713b07b0ebecc0645a16f79a815a0735403fbdad7920.avif",
+    "title": "Gigante da caverna",
+    "title_onchain": "Gigante da caverna",
+    "artist": "BEISSU",
+    "x": "0xBEISSU",
+    "chain": "base",
+    "token": "evm:0x91a95cce0ce2a44c94bb4b07e5f3ab9502b22af5:6",
+    "vault": "https://thevault.art/c/juujuumama/artists/0x3622e93e79",
+    "focus_x": 0.5
+   },
+   {
+    "src": "tezos_kt1rj6pbjhpwc3m5rw5s2nbmefwbuwbdxton_513013.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeih6stpsyvfwkyqfhdavpvbn2kghypnd2ibztsbq6hfzc6cp6zfpr4.jpg",
+    "title": "SUDAN",
+    "title_onchain": "SUDAN",
+    "artist": "BLACK COLLAGE",
+    "x": null,
+    "chain": "tezos",
+    "token": "tezos:kt1rj6pbjhpwc3m5rw5s2nbmefwbuwbdxton:513013",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz1vxpmoupsr",
+    "focus_x": 0.5
+   },
+   {
+    "src": "tezos_kt1wf81sw9z3pbgghcacv9t1wcyhx8yoodtf_9.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeic7gjwpwdpaooo772vtzcx5gta4i2otzi3ocp7soydtcfhg5rtzby.jpg",
+    "title": "IYIOMEN",
+    "title_onchain": "IYIOMEN",
+    "artist": "AFROMEDICI",
+    "x": null,
+    "chain": "tezos",
+    "token": "tezos:kt1wf81sw9z3pbgghcacv9t1wcyhx8yoodtf:9",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz1eugkv3lwv",
+    "focus_x": 0.5
+   }
+  ]
+ },
+ {
+  "no": 24,
+  "theme": "undertow",
+  "today": "undertow",
+  "why": "",
+  "status": "planned",
+  "works": [
+   {
+    "src": "evm_0xbf2416c86016e72b345545714231545b9f60aaf7_1.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeidsz746vlhz5l46o4k4v4svkh3q3clo2qd5f4ghbzkro55aofsjhe.jpg",
+    "title": "Gloom.",
+    "title_onchain": "Gloom.",
+    "artist": "Adaeze",
+    "x": "adaezeokaro",
+    "chain": "zora",
+    "token": "evm:0xbf2416c86016e72b345545714231545b9f60aaf7:1",
+    "vault": "https://thevault.art/c/juujuumama/artists/0x6654810e60",
+    "focus_x": 0.5
+   },
+   {
+    "src": "evm_0xcf960824bd1a7248477fe2ea5098724dd09cd9e0_133.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/a8bfe4ef542c8ed94b03dab9c628871f7719f1e02ef2eb2231f6668d151f011e.gif",
+    "title": "The final- Shoganai #20",
+    "title_onchain": "The final- Shoganai #20",
+    "artist": "CinthiaPonce",
+    "x": null,
+    "chain": "base",
+    "token": "evm:0xcf960824bd1a7248477fe2ea5098724dd09cd9e0:133",
+    "vault": "https://thevault.art/c/juujuumama/artists/0x7bd7fa9f51",
+    "focus_x": 0.5
+   },
+   {
+    "src": "evm_0x50754a7dcf804dde895dce3624d11810047be616_1.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeigcgvlp3xrzfbqqysyclcd4fcetyqevqclb4os4tielqqlkdbzlzi.gif",
+    "title": "Pixel Witch",
+    "title_onchain": "Pixel Witch",
+    "artist": "Pixel_dreamz",
+    "x": null,
+    "chain": "zora",
+    "token": "evm:0x50754a7dcf804dde895dce3624d11810047be616:1",
+    "vault": "https://thevault.art/c/juujuumama/artists/0x0bf2f8fe00",
+    "focus_x": 0.5
+   }
+  ]
+ },
+ {
+  "no": 25,
+  "theme": "lilac",
+  "today": "lilac",
+  "why": "",
+  "status": "planned",
+  "works": [
+   {
+    "src": "tezos_kt1hmnupyksryx9v5wmfmgjnqswms5fjkjyf_15.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeia2byafeicapynruaglmkyazo6bzho4yla4gwjlta34uu25doa63i.jpg",
+    "title": "Where Spring Forgot to End",
+    "title_onchain": "Where Spring Forgot to End",
+    "artist": "Sama Samanian",
+    "x": "sama_art_2",
+    "chain": "tezos",
+    "token": "tezos:kt1hmnupyksryx9v5wmfmgjnqswms5fjkjyf:15",
+    "vault": "https://thevault.art/c/juujuumama/artists/Sama",
+    "focus_x": 0.5
+   },
+   {
+    "src": "evm_0xc367a041aa831cabb6f7edda78a03e9d6795c429_4.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/a141cbef24feb59cf97c0b506b2853e08375ced228f3d7f97474625a78d24da4.jpg",
+    "title": "Flying",
+    "title_onchain": "Flying",
+    "artist": "rvlsky",
+    "x": null,
+    "chain": "base",
+    "token": "evm:0xc367a041aa831cabb6f7edda78a03e9d6795c429:4",
+    "vault": "https://thevault.art/c/juujuumama/artists/0x6d35862e43",
+    "focus_x": 0.5
+   },
+   {
+    "src": "evm_0xebc111718407349345bfaa2ab630b277441b9661_4.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/a20b3f417b3ea1eb576b26fa7cf7149f55f1960fe8cf9d35c0bd9ec035e6acf6.gif",
+    "title": "Sending My Love",
+    "title_onchain": "Sending My Love",
+    "artist": "lewisosb",
+    "x": "lewis_osb",
+    "chain": "base",
+    "token": "evm:0xebc111718407349345bfaa2ab630b277441b9661:4",
+    "vault": "https://thevault.art/c/juujuumama/artists/0xbf6f895ee1",
+    "focus_x": 0.5
+   }
+  ]
+ },
+ {
+  "no": 26,
+  "theme": "hot pink",
+  "today": "hot pink",
+  "why": "",
+  "status": "planned",
+  "works": [
+   {
+    "src": "evm_0x14b6dd574308f42623df1d116ed7635843650f68_1.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/e65053b8a4633f2958a3e9523671b8f0ab4a746fd8f351c169fb90417b64fb2f.png",
+    "title": "Yee-Haw",
+    "title_onchain": "Yee-Haw",
+    "artist": "SarahsCollection",
+    "x": null,
+    "chain": "base",
+    "token": "evm:0x14b6dd574308f42623df1d116ed7635843650f68:1",
+    "vault": "https://thevault.art/c/juujuumama/artists/0xae99d6de26",
+    "focus_x": 0.5
+   },
+   {
+    "src": "evm_0x3c5a71c1c2902a6820492e85fd2fe13f52751863_3.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/1ec7ef860e064f60d2ed19eace5f4e748d28c28f3759af97d60649bfb8064e84.avif",
+    "title": "Spiked Chain",
+    "title_onchain": "Spiked Chain",
+    "artist": "MoriYuzan",
+    "x": null,
+    "chain": "base",
+    "token": "evm:0x3c5a71c1c2902a6820492e85fd2fe13f52751863:3",
+    "vault": "https://thevault.art/c/juujuumama/artists/0x4ecdced738",
+    "focus_x": 0.5
+   },
+   {
+    "src": "tezos_kt1rj6pbjhpwc3m5rw5s2nbmefwbuwbdxton_825641.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeiaurelrea636kt6n6745jlfghglb6apwjfz5x7v3j5emjtlusjgia.gif",
+    "title": "Stay Fly",
+    "title_onchain": "Stay Fly",
+    "artist": "Tankuss",
+    "x": "TankussArt",
+    "chain": "tezos",
+    "token": "tezos:kt1rj6pbjhpwc3m5rw5s2nbmefwbuwbdxton:825641",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz1xfawytwrr",
+    "focus_x": 0.5
+   }
+  ]
+ },
+ {
+  "no": 27,
+  "theme": "monochrome night",
+  "today": "monochrome night",
+  "why": "",
+  "status": "planned",
+  "works": [
+   {
+    "src": "tezos_kt1jnixvyzhehkvkb35d2rmxvtnjs9td6wqs_0.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeie4ldfap7uaeajyqjuppahszg7l5fuizczmuzltsavf3rmvbzwr6u.jpg",
+    "title": "TOGETHER",
+    "title_onchain": "TOGETHER",
+    "artist": "thekairepius",
+    "x": null,
+    "chain": "tezos",
+    "token": "tezos:kt1jnixvyzhehkvkb35d2rmxvtnjs9td6wqs:0",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz2qnqrvmoqc",
+    "focus_x": 0.5
+   },
+   {
+    "src": "evm_0xea7ff5b7f07a57ebc9b86c27de73a2e8779874a5_3.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/e0891d457aebfba38785523f9ba96bd65e59569066f6cda1eef35558b563b1c6.avif",
+    "title": "The Horns of Pan",
+    "title_onchain": "The Horns of Pan",
+    "artist": "Minotaur_Man",
+    "x": null,
+    "chain": "ethereum",
+    "token": "evm:0xea7ff5b7f07a57ebc9b86c27de73a2e8779874a5:3",
+    "vault": "https://thevault.art/c/juujuumama/artists/0xf2b4a725e9",
+    "focus_x": 0.5
+   },
+   {
+    "src": "evm_0xff4ee5a119abb4c5a5c0b3c84fca1cf401f4e228_11.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeidj6vwakninaknkhlp3t3yhmbahyp5i6bbola7g6yuwwn5imvylk4.jpg",
+    "title": "veins, lines and patterns",
+    "title_onchain": "veins, lines and patterns",
+    "artist": "Remixitphotos",
+    "x": "remixitphotos",
+    "chain": "zora",
+    "token": "evm:0xff4ee5a119abb4c5a5c0b3c84fca1cf401f4e228:11",
+    "vault": "https://thevault.art/c/juujuumama/artists/0x71ba127ff0",
+    "focus_x": 0.5
+   }
+  ]
  }
 ]

@@ -16,5 +16,23 @@
   "title": "The view of Nature",
   "theme": "red heat",
   "drafted": "2026-11-30"
+ },
+ "evm:0x69167736f5f012331c154d475bc3a254b1f58d57:1": {
+  "artist": "Kubti",
+  "title": "I Am Human",
+  "theme": "blue hour",
+  "drafted": "2026-12-02"
+ },
+ "tezos:kt18zwn8n7ypg8wexanubfjup1iczijbdssm:5": {
+  "artist": "stulka",
+  "title": "Fragments of Being",
+  "theme": "blue hour",
+  "drafted": "2026-12-02"
+ },
+ "evm:0xf12e23091fc919cccda4009abdbe5950679b7c4c:23": {
+  "artist": "Dehiscence",
+  "title": "Daily Doodle 7.0",
+  "theme": "blue hour",
+  "drafted": "2026-12-02"
  }
 }

@@ -93,7 +93,12 @@
   ],
   "why": "blue as a place to stand: each figure turned toward something we can't quite see.",
   "today": "blue hour",
-  "template": "tape"
+  "template": "tape",
+  "status": "drafted",
+  "buffer": {
+   "x": "6b0f89825cc14d2c86bc4aeb",
+   "bluesky": "6b0f89865cc14d2c86bc4ba0"
+  }
  },
  {
   "no": 3,

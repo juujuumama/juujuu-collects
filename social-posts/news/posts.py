@@ -1,0 +1,28 @@
+# News posts (X + Bluesky). X text is the source; Bluesky swaps handles for plain names.
+X = {
+"N1 superrare sales": """💎 sold two 1/1s on @SuperRare while i was away: system agents to @justinaversano and overstimulation to @sjf_keef
+
+that makes four months in a row of 1/1 sales there, after almost three years without a single sale on the platform. thank you both 🖤""",
+"N2 modda board": """🏛️ i've accepted a seat on the board of @moddadotorg | museum of diasporan digital art, as founder of ITAN west african artistry.
+
+@h0piummm has championed Black artists for years, and it's an honor to contribute. thank you for trusting me + for everything you're building 🖤""",
+"N3 marfa art blocks": """🌎 my work was included in two separate curations at marfa art blocks: @moddadotorg's opening exhibition, and a separate show curated by @aventurine_eth featuring system agents""",
+"N4 tokyo": """🇯🇵 got photos back of my work exhibited at the second AI psychosis summit in tokyo""",
+"N5 philly": """📸 got an incredible photo of my piece algorithmic bloom back from the root to rise event in philly""",
+"N6 webbie social": """🌀 my art was featured in @webbiesocialapp's beyond the algorithm exhibition on @objktcom, and all 3 editions of pruning for the algo were collected. thank you to everyone who collected! 🫶🏽
+
+harvesting likes, the 1/1 from the same show, is still available ↓""",
+"N7 nygilia": """💬 met up with fellow artist @nygi_xxv after her starlight drop to catch up and chat about art before she went off to marfa""",
+"N9 open calls": """📨 applied to a bunch of open calls through @thehugart and @webbiesocialapp while i was offline 🤞🏽""",
+"N11 wrap-up": """so yeah, while i was away, i was taking care of my health, finding a home, making moves with my art, building new creative tools, and being reminded of the kindness of strangers 🥹""",
+}
+BSKY = {"@SuperRare":"superrare","@justinaversano":"justin aversano","@sjf_keef":"keef","@moddadotorg's":"MoDDA's",
+        "@moddadotorg":"MoDDA","@h0piummm":"sian","@aventurine_eth":"aventurine","@webbiesocialapp's":"webbie social's",
+        "@webbiesocialapp":"webbie social","@objktcom":"objkt","@nygi_xxv":"nygilia","@thehugart":"the hug"}
+def bsky(t):
+    for k in sorted(BSKY,key=len,reverse=True): t=t.replace(k,BSKY[k])
+    return t
+if __name__=="__main__":
+    for k,v in X.items():
+        b=bsky(v); assert '@' not in b, k
+        print(f"{k}: x {len(v)} · bluesky {len(b)}")

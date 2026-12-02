@@ -1,0 +1,320 @@
+# juujuumama: batch 1 social plan (Dec 2–15, 2026)
+
+Handoff brief: everything needed to finish scheduling in Buffer. Nothing has been scheduled yet.
+
+## Rules
+- All post copy is **lowercase** (titles included). Keep the line breaks exactly as written.
+- **Bluesky** gets the same posts as X, but **without @ tags**. Swap each handle for the plain name: @titlesxyz → titles.xyz, @midjourney → midjourney, @objktcom → objkt, @dropdotart → drop.art, @thepollinatorpk → the pollinator, @SuperRare → superrare, @transient_labs → transient labs. Bluesky's limit is 300 characters.
+- **Instagram** feed images must be between 4:5 and 1.91:1. The images below are already cropped or padded to fit.
+- Collages (traditional artwork) carry **no AI metadata**. They were re-saved clean. Don't set isAiGenerated on collage posts.
+- Reels are **posted by hand** in the Instagram app (Sierra adds music), so they're **not** loaded into Buffer.
+- Buffer free plan: **10 queued posts per channel**.
+- Default time is **11am ET** for Instagram. **Confirm the final days and times with Sierra before scheduling.** She was still deciding. Ask whether to save as drafts first.
+
+## Buffer
+- Account timezone: America/New_York
+- Organization: "My organization" `6b0dd1bdb879b4e4755db637`
+- Channels:
+  - X @juujuumama: `6b0dd2028541f09ecbfb87ed`
+  - Instagram juujuumama (business): `6b0dd2798541f09ecbfb8be4`
+  - Bluesky sierra: `6b0dd2f78541f09ecbfb8ff8`
+- Existing drafts: "juujuu collects: red heat" for X and for Bluesky. These go out **after** this batch. Check the X draft's tag `@luluixixix` against the alt text "luluxXX" before it goes out.
+
+## Image hosting
+Repo `juujuumama/juujuu-collects`, folder `social-posts/` (kept apart from the cards). Public URL pattern, pinned to commit `dc16bbb0c63c7eb3aa9ef2799854dde26d69e8ea`:
+
+`https://raw.githubusercontent.com/juujuumama/juujuu-collects/dc16bbb0c63c7eb3aa9ef2799854dde26d69e8ea/social-posts/batch-1/<file>`
+
+If you add or replace files, commit, push, and use the new commit SHA in the URLs.
+
+---
+
+## Instagram: 14-post rotation (reels by hand, 10 posts in Buffer)
+Grid rotation: gen art → collage → reel. Columns stay aligned: reels left, collages middle, gen art right.
+
+| # | Date | Type | Post | Who | File |
+|---|---|---|---|---|---|
+| IG1 | Wed Dec 2 | gen art | holiday spirit | Buffer | ig1-holiday-spirit.jpg |
+| IG2 | Thu Dec 3 | collage | violin | Buffer | ig2-violin.jpg |
+| IG3 | Fri Dec 4 | reel | fine ornaments time-lapse | Sierra | (her video) |
+| IG4 | Sat Dec 5 | gen art | merriment | Buffer | ig4-merriment.jpg |
+| IG5 | Sun Dec 6 | collage | black history | Buffer | ig5-black-history.jpg |
+| IG6 | Mon Dec 7 | reel | sky's the limit time-lapse | Sierra | (her video) |
+| IG7 | Tue Dec 8 | gen art | cookie village (landscape, posted uncropped) | Buffer | ig7-cookie-village.jpg |
+| IG8 | Wed Dec 9 | collage | for my head | Buffer | ig8-for-my-head.jpg |
+| IG9 | Thu Dec 10 | reel | warm toes (5s loop) | Sierra | (her video) |
+| IG10 | Fri Dec 11 | gen art | holy tree-nity | Buffer | ig10-holy-tree-nity.jpg |
+| IG11 | Sat Dec 12 | collage | bride (landscape, posted uncropped) | Buffer | ig11-bride.jpg |
+| IG12 | Sun Dec 13 | reel | most wonderful time time-lapse | Sierra | (her video) |
+| IG13 | Mon Dec 14 | gen art | add another | Buffer | ig13-add-another.jpg |
+| IG14 | Tue Dec 15 | collage | knock knock | Buffer | ig14-knock-knock.jpg |
+
+Buffer settings for each Instagram post: `metadata.instagram.type = "post"`, `shouldShareToFeed = true`, `schedulingType = "automatic"`, image `altText` required (given below).
+
+### IG1 · holiday spirit
+alt: Collage-style portrait of a Black woman whose hair rises into a Christmas tree hung with gemstone teardrops, under a gold star, a crescent sky, and a full moon, with mountains behind her and a gem-covered collar.
+```
+holiday spirit 🎄
+
+we put up the tree and decorated it last weekend, and for me that's always the first real signal that the holiday season is here ✨
+
+created with my JuuJuuCollage model on @titlesxyz, then edited in @midjourney
+
+#generativeart #digitalcollage #afrofuturism #newmedia #holidayart
+```
+
+### IG2 · violin
+alt: Hand-cut paper collage of a young Black man playing violin in front of a torn wall of colorful prescription-label scraps on a teal background.
+```
+violin ✂️
+
+made this one during the collage workshop i taught at @thepollinatorpk. there's something special about cutting and gluing alongside a room full of people, everyone working from the same pile of paper and ending up somewhere completely different.
+
+hand-cut + torn analog collage
+
+#analogcollage #handcutcollage #papercollage #collageart #collageartist
+```
+
+### IG3 · reel (Sierra posts) · fine ornaments
+```
+fine ornaments 💎
+
+created with my neon dreamscape model on @titlesxyz, then painted over with juujuuSCRIBBLE, a tool i built for adding asemic writing and childlike scribbles to base images ✍🏽
+
+it's free to try at juujuumama.art (link in bio)
+
+#generativeart #asemicwriting #newmedia #digitalart #mixedmedia
+```
+
+### IG4 · merriment
+alt: Moody photo-style portrait of a woman wearing a tall Christmas-tree headdress with glowing lights and red ornaments, lit in red and green.
+```
+merriment (2023) 🎄
+
+pulling this one out of the archive for the season. it's from my post-photography series, portraits that look like they were shot on a set that never existed.
+
+made with @midjourney v6 + magnific
+
+#midjourney #postphotography #aiart #newmedia #holidayart
+```
+
+### IG5 · black history
+alt: Small hand-cut collage of two carved black-and-white figures among slices of agate and red crystal, with the cut-out words "Black History".
+```
+black history ✂️
+
+a tiny one from my collage practice … two carved figures, slices of agate and crystal, and two words cut from an old magazine.
+
+3.5 x 2.5 inches • hand-cut collage, paper + adhesive
+
+#analogcollage #handcutcollage #minicollage #collageart #collageartist
+```
+
+### IG6 · reel (Sierra posts) · sky's the limit
+```
+sky's the limit ☁️ (2026)
+
+watching it come together … a base image made with @midjourney v8.2, then covered in asemic writing and scribbles with juujuuSCRIBBLE, a tool i built that records a time-lapse of every mark ✍🏽
+
+try it free at juujuumama.art (link in bio)
+
+#asemicwriting #generativeart #newmedia #digitalart #processvideo
+```
+
+### IG7 · cookie village
+alt: A row of pink, teal, and coral houses and trees that look like iced sugar cookies, lined up against an orange background.
+```
+cookie village 🍪 (2025)
+
+from my neon dreamscape series … a whole neighborhood baked, iced, and lined up like it's waiting for company.
+
+made with @midjourney v7
+
+#midjourney #neondreamscape #generativeart #newmedia #holidayart
+```
+
+### IG8 · for my head
+alt: Hand-cut collage of an ancient black vessel with a face, a green-tinted portrait of a girl, a window onto city buildings, colorful cubes, and piles of turquoise stones.
+```
+for my head ✂️ (2024)
+
+an ancient vessel, a quiet green portrait, a window onto the city, and piles of turquoise and crystal cut from old books and magazines.
+
+7 x 5 inches • hand-cut collage, paper + adhesive
+
+#analogcollage #handcutcollage #papercollage #collageart #collageartist
+```
+
+### IG9 · reel (Sierra posts) · warm toes
+Cover frame: all three stockings visible.
+```
+warm toes 🧦🔥 (2025)
+
+from my neon dreamscape series … stockings hung, fire going, the coziest part of the season on a loop.
+
+made with @midjourney v7
+
+#midjourney #neondreamscape #generativeart #animation #holidayart
+```
+
+### IG10 · holy tree-nity
+alt: Two figures in dark green and black, one wearing a tiered Christmas-tree headdress topped with a gold cross, against glowing green bokeh lights.
+```
+holy tree-nity 🎄 (2023)
+
+another one from the holiday archive … raw AI art made with @midjourney v6 + magnific, and minted on @objktcom back in december 2023.
+
+#RawAI #midjourney #aiart #newmedia #holidayart
+```
+
+### IG11 · bride
+alt: Paper collage pairing a black-and-white photo of braided hair with a torn vintage embroidery pattern of a bride and a small girl, on a blue and magenta ground.
+```
+bride ✂️ (2026)
+
+a black-and-white photo of braids torn alongside a vintage embroidery pattern of a bride … two kinds of handwork, side by side.
+
+hand-cut + torn paper collage
+
+#analogcollage #handcutcollage #papercollage #collageart #collageartist
+```
+
+### IG12 · reel (Sierra posts) · most wonderful time
+Link: https://titles.xyz/published/f3dd98db-42d2-49c3-bfaa-88da1f2b2fba
+```
+most wonderful time 🎁 (2026)
+
+when the gift is bigger than you are … made with my neon dreamscape model on @titlesxyz, then covered in asemic writing with juujuuSCRIBBLE ✍🏽
+
+published on @titlesxyz (link in bio)
+
+#asemicwriting #generativeart #newmedia #digitalart #holidayart
+```
+
+### IG13 · add another
+alt: Collage of a small Christmas tree covered in jewel-toned gemstones and ornaments, topped with a lavender crystal star, against blurred golden lights.
+```
+add another 💎 (2026)
+
+created in november with cut from elsewhere, my custom @titlesxyz model trained on my original analog collage artwork.
+
+every image it makes is built from traces of collages i've cut and glued by hand ✂️
+
+#genart #collageart #newmedia #digitalart #holidayart
+```
+
+### IG14 · knock knock
+alt: Hand-cut collage with the cut-out words "knock-knock", "who's there?", "My love" over waterfalls, a cathedral, swans, a hummingbird, tourmaline slices, and an open shell of pearls.
+```
+knock knock ✂️ (2024)
+
+knock-knock. who's there? my love.
+
+waterfalls, pearls, swans, and slices of tourmaline … a little love note built entirely from paper scraps.
+
+7 x 5 inches • hand-cut collage, paper + adhesive
+
+#analogcollage #handcutcollage #papercollage #collageart #collageartist
+```
+
+---
+
+## X + Bluesky: 10 posts in Buffer (Wed Dec 2 – Tue Dec 8)
+About 2 a day. Two more posts are **by hand** and not in Buffer: the comeback (Wed Dec 2, 10am) and the X article (Fri Dec 4, 10am).
+
+| # | Date / time | Post | Image |
+|---|---|---|---|
+| by hand | Wed Dec 2, 10am | comeback post (text below) | none |
+| X1 | Wed Dec 2, 3pm | holiday spirit, title only | ig1-holiday-spirit.jpg |
+| X2 | Thu Dec 3, 11am | forever becoming drop | link post (see below) |
+| X3 | Thu Dec 3, 4pm | violin, title only | ig2-violin.jpg |
+| by hand | Fri Dec 4, 10am | X article: site + tools | Sierra's screenshots |
+| X4 | Fri Dec 4, 4pm | merriment, title only | ig4-merriment.jpg |
+| X5 | Sat Dec 5, 12pm | black history, title only | ig5-black-history.jpg |
+| X6 | Sun Dec 6, 10am | text post | none |
+| X7 | Sun Dec 6, 3pm | cookie village, title only | ig7-cookie-village.jpg |
+| X8 | Mon Dec 7, 11am | vow to remember announcement | link post (see below) |
+| X9 | Mon Dec 7, 4pm | for my head, title only | ig8-for-my-head.jpg |
+| X10 | Tue Dec 8, 10am | Tezos Tuesday: COZY | social-posts/tezos-tuesday/tt-2026-12-08-cozy.jpg |
+
+Reuse the Instagram alt text for the art images. Alt text for the X10 card: "Tezos Tuesday open call card on cream paper: 'tezos tuesday', 'open call', and the theme 'COZY' in large blue letters, beside taped torn prints of cookie village and warm toes."
+
+### Comeback (by hand)
+```
+my digital detox served me well 🥹💗
+
+it's the most time i've spent off social media in nearly a year, and i cut my daily screen time by over 50%. honestly, i really needed it.
+
+i went offline to take care of my actual life for a minute … my health, finding a stable home, and a lot of quiet work on my art.
+
+i'm excited to reconnect with my art friends around the world, but i'm doing it in a way that feels good to me. thank you to everyone who checked in while i was away 💗🫶🏽
+
+more on what i got up to over the next couple weeks ↓
+```
+
+### Title-only art posts
+- X1: `𝚑𝚘𝚕𝚒𝚍𝚊𝚢 𝚜𝚙𝚒𝚛𝚒𝚝`
+- X3: `ᴠɪᴏʟɪɴ`
+- X4: `𝑚𝑒𝑟𝑟𝑖𝑚𝑒𝑛𝑡`
+- X5: `𝚋𝚕𝚊𝚌𝚔 𝚑𝚒𝚜𝚝𝚘𝚛𝚢`
+- X7: `𝓬𝓸𝓸𝓴𝓲𝓮 𝓿𝓲𝓵𝓵𝓪𝓰𝓮`
+- X9: `ｆｏｒ　ｍｙ　ｈｅａｄ`
+
+### X2 · forever becoming
+Drop: https://drop.art/bm/3QRDq01TgSFn8WhyRueNhC (12 works, 2 minted, 10 left as of Dec 1, 15 tez + 0.1 reveal fee). Post with no image so X builds the link card. For Bluesky, set `metadata.bluesky.linkAttachment` with url = the drop link and thumbnail = `https://assets.drop.art/3QRDq01TgSFn8WhyRueNhC-bafybeiajydvkcunzajhjet6fgmlirvlwr3tkxmwznvnqavvsnbq6v3f7wq.JPG`. Re-check the count before it posts.
+```
+𝑓𝑜𝑟𝑒𝑣𝑒𝑟 𝑏𝑒𝑐𝑜𝑚𝑖𝑛𝑔 🪆 still minting on @dropdotart
+
+10 of 12 unique works left · blind reveal ↓
+
+https://drop.art/bm/3QRDq01TgSFn8WhyRueNhC
+```
+
+### X6 · text
+```
+something i relearned while i was offline: the work doesn't need an audience to be real.
+
+i kept making without posting any of it, without checking how anything would perform. it felt a lot like how i made art as a kid.
+
+i'm keeping some of that. posting less, making more.
+```
+
+### X8 · vow to remember (opens Dec 15)
+Drop: https://drop.art/bm/3kGhJuFfZ2xwLVOqtqJMU7 (30 works). ⚠️ **Price:** Sierra said 20 tez, but the page shows 15 tez. **Confirm with her before scheduling.** Bluesky link-card thumbnail: `https://assets.drop.art/3kGhJuFfZ2xwLVOqtqJMU7-bafybeiazgl5a7bvozrzwdve27elrbqbzqb4ftnwerwkr7im72uknlrvfqa.png`
+```
+ᴠᴏᴡ ᴛᴏ ʀᴇᴍᴇᴍʙᴇʀ
+
+30 unique works opening dec 15 on @dropdotart 🤍
+
+a series about memory, motherhood, and choosing to be fully present.
+
+blind reveal · 20 tez each
+
+https://drop.art/bm/3kGhJuFfZ2xwLVOqtqJMU7
+```
+
+### X10 · Tezos Tuesday (COZY)
+278 characters, so it fits Bluesky. The card generator is `social-posts/tezos-tuesday/tt_card.py`: run `python3 tt_card.py <theme> <out.jpg> <art1> [art2]`.
+```
+happy #tezostuesday 💟
+
+this week's open call theme is "COZY" … show me art that feels like a warm blanket! fireplaces, soft lights, slow mornings, holiday comfort, whatever cozy looks like to you 🧦
+
+all mediums, styles, and artists are welcome!
+
+drop your @objktcom artwork below 👇🏽
+```
+
+### X article (Fri Dec 4, by hand)
+The draft is in Sierra's plan doc under "Tools" (title: "everything i built while i was offline"). It covers the site, the 4 tools (juujuuMOSH, juujuuSCRAP, juujuuXXL, juujuuSCRIBBLE), and the 4 Titles models. Its "why" section still needs her words. Shot list: home page wall, one project page, each tool in use, collect page.
+
+---
+
+## Next batch (Dec 9+), not drafted yet
+- Tezos Tuesday COZY recap (Thu Dec 10): "thank you to everyone who shared work for this #tezostuesday 💟 [#] replies, and i collected [#] artworks about cozy from them…"
+- News posts, one each: MoDDA board seat; SuperRare 1/1 to justin (curated by aventurina for Marfa Art Blocks; 3rd consecutive month of 1/1 sales there); Marfa Art Blocks (two curations); algorithmic bloom photo from Philly (confirm event name: Root 2 Fruit vs "root to rise"); AI Psychosis Summit photos, Tokyo; webbie social "beyond the algorithm" on objkt.
+- Tool demo posts: juujuuSCRAP, juujuuMOSH, juujuuXXL print tip, juujuuSCRIBBLE.
+- vow to remember launch reminder on Dec 15; the house i became allowlist (free mint on Transient Labs in December; need the form link).
+- Red heat drafts (already in Buffer).
+- **Still needed from Sierra:** X handles for justin, sian, aventurina, and MoDDA; the allowlist form link; final posting days/times; the vow to remember price.
+- **Sierra's to-do:** re-download the SCRIBBLE time-lapses at 15 or 30 seconds for music (IG3, IG6, IG12).

@@ -223,7 +223,7 @@ Time-lapse from Infinite Painter. Starts batch 2 (rotation continues: reel → g
 ```
 heart-shaped hole 🕳️ (2026)
 
-watching it come together … a @midjourney v8.2 base, painted over on my phone with my finger in infinite painter, back before i built juujuuSCRIBBLE ✍🏽
+watching it come together … a @midjourney v8.2 base, painted over on my phone with my finger in @infinite.painter, back before i built juujuuSCRIBBLE ✍🏽
 
 a heart-shaped hole is what's left when love goes unreturned: the space where something was given and never received.
 

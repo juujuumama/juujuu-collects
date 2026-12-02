@@ -218,6 +218,20 @@ waterfalls, pearls, swans, and slices of tourmaline … a little love note built
 #analogcollage #handcutcollage #papercollage #collageart #collageartist
 ```
 
+### IG15 · reel (Sierra posts, Wed Dec 16) · heart-shaped hole
+Time-lapse from Infinite Painter. Starts batch 2 (rotation continues: reel → gen art → collage). Pairs with the X/Bluesky for-sale post A5 (Dec 18).
+```
+heart-shaped hole 🕳️ (2026)
+
+watching it come together … a @midjourney v8.2 base, painted over on my phone with my finger in infinite painter, back before i built juujuuSCRIBBLE ✍🏽
+
+a heart-shaped hole is what's left when love goes unreturned: the space where something was given and never received.
+
+1/1 · still available on @superrare
+
+#overpaint #digitalpainting #processvideo #newmedia #aiart
+```
+
 ---
 
 ## X + Bluesky: 10 posts in Buffer (Wed Dec 2 – Tue Dec 8)

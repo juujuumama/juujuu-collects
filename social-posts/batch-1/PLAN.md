@@ -4,7 +4,7 @@ Handoff brief: everything needed to finish scheduling in Buffer. Nothing has bee
 
 ## Rules
 - All post copy is **lowercase** (titles included). Keep the line breaks exactly as written.
-- **The only heart emoji Sierra uses is 💟.** Never use any other heart (💗 🤍 🖤 ❤️ etc.).
+- **The only heart emoji Sierra uses is 💟.** Never use any other heart (💗 🤍 🖤 ❤️ etc.) or heart hands (🫶).
 - **Bluesky** gets the same posts as X, but **without @ tags**. Swap each handle for the plain name: @titlesxyz → titles.xyz, @midjourney → midjourney, @objktcom → objkt, @dropdotart → drop.art, @thepollinatorpk → the pollinator, @SuperRare → superrare, @transient_labs → transient labs. Bluesky's limit is 300 characters.
 - **Instagram** feed images must be between 4:5 and 1.91:1. The images below are already cropped or padded to fit.
 - Collages (traditional artwork) carry **no AI metadata**. They were re-saved clean. Don't set isAiGenerated on collage posts.
@@ -251,7 +251,7 @@ i went offline to take care of my actual life for a minute, and i got a lot done
 
 i have a ton of unread DMs, emails, and messages, and i'll get back to everyone individually as i have time 🙏🏽 right now i'm mostly focused on finding my way back onto my friends' and collectors' timelines, so if you see me pop up, say hi!
 
-thank you to everyone who checked in while i was away 💟🫶🏽
+thank you to everyone who checked in while i was away 💟
 ```
 Bluesky split: (1) first two paragraphs · (2) "i went offline … new creative tools." · (3) "i'll be sharing … ✨" + DMs sentence · (4) "right now i'm mostly focused … say hi!" + thank-you line.
 

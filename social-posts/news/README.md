@@ -5,7 +5,7 @@ Copy for each post is in `posts.py` (X text; run it to check lengths and see the
 | post | images |
 |---|---|
 | N1 superrare sales | n1-system-agents.jpg (justin), n1-overstimulation.jpg (keef) |
-| N2 modda board | none yet |
+| N2 modda board | n2-modda.jpg (advisory council card) |
 | N3 marfa art blocks | n3-e-dey-sweet.jpg (proof of culture, MoDDA), n1-system-agents.jpg (artist corner) |
 | N4 tokyo | n4-billboard.jpg, n4-crystal-republic-inside.jpg, n4-artists-projection.jpg, n4-venue-street.jpg (n4-on-screen-inside.jpg is a spare) |
 | N5 philly | n5-big-screen.jpg, n5-algorithmic-bloom.jpg |

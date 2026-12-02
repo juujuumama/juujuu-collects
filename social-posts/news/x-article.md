@@ -63,4 +63,4 @@ so grateful to the @titlesxyz team, especially @dvsch and @sorenwrenn, for helpi
 
 ## try them
 
-everything is free at juujuumama.art/tools. if you make something, tag me, i'd love to see it 🫶🏽
+everything is free at juujuumama.art/tools. if you make something, tag me, i'd love to see it

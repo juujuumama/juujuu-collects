@@ -4,8 +4,10 @@ Screenshots of juujuumama.art and its tools, taken Dec 2, 2026 (1440×900 at 2x,
 
 - `site-and-tools.jpg`: all six in one image (home, MOSH, SCRAP, SCRIBBLE, XXL, GEN), for the combined post
 - `site-home.jpg`: home page
-- `tool-juujuumosh.jpg`: harvesting likes, glitched with the "raining gems" roll
-- `tool-juujuuscrap.jpg`: hidden gem, mid "find everything"
+- `tool-juujuumosh.jpg`: Sierra's own MOSH piece (boy under glitched fireworks) loaded in, shown with "no fx"
+- `tool-juujuuscrap.jpg`: Sierra's own SCRAP collage (green mask, pink asemic writing) loaded in
 - `tool-juujuuscribble.jpg`: for your safety, with cursive asemic writing
 - `tool-juujuuxxl.jpg`: mountain, set to 4× at 300 dpi
 - `tool-juujuugen.jpg`: sample editions
+- `made-with-juujuumosh.gif`: the finished MOSH piece (768×430, 8 frames, 2.4 MB)
+- `made-with-juujuuscrap.jpg`: the finished SCRAP collage

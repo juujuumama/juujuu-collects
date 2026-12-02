@@ -4,6 +4,7 @@ Handoff brief: everything needed to finish scheduling in Buffer. Nothing has bee
 
 ## Rules
 - All post copy is **lowercase** (titles included). Keep the line breaks exactly as written.
+- **The only heart emoji Sierra uses is 💟.** Never use any other heart (💗 🤍 🖤 ❤️ etc.).
 - **Bluesky** gets the same posts as X, but **without @ tags**. Swap each handle for the plain name: @titlesxyz → titles.xyz, @midjourney → midjourney, @objktcom → objkt, @dropdotart → drop.art, @thepollinatorpk → the pollinator, @SuperRare → superrare, @transient_labs → transient labs. Bluesky's limit is 300 characters.
 - **Instagram** feed images must be between 4:5 and 1.91:1. The images below are already cropped or padded to fit.
 - Collages (traditional artwork) carry **no AI metadata**. They were re-saved clean. Don't set isAiGenerated on collage posts.
@@ -239,18 +240,20 @@ About 2 a day. Two more posts are **by hand** and not in Buffer: the comeback (W
 
 Reuse the Instagram alt text for the art images. Alt text for the X10 card: "Tezos Tuesday open call card on cream paper: 'tezos tuesday', 'open call', and the theme 'COZY' in large blue letters, beside taped torn prints of cookie village and warm toes."
 
-### Comeback (by hand)
+### Comeback (Wed Dec 2, 10am · schedule once Sierra says go)
+X: one long post (she has X Premium). Bluesky: 4-post thread, same words (300-character limit).
 ```
-my digital detox served me well 🥹💗
+my almost two month digital detox served me well 🥹💟
 
-it's the most time i've spent off social media in nearly a year, and i cut my daily screen time by over 50%. honestly, i really needed it.
+it's the most time i've spent off social media in nearly a year, and i cut my daily screen time by over 50% and i really needed it.
 
-i went offline to take care of my actual life for a minute … my health, finding a stable home, and a lot of quiet work on my art.
+i went offline to take care of my actual life for a minute, and i got a lot done while i was away. my art sold on several platforms, it was exhibited in a few different places, i rebuilt my website, and i built some new creative tools. i'll be sharing all about it in my posts over the next few weeks ✨
 
-i'm excited to reconnect with my art friends around the world, but i'm doing it in a way that feels good to me. thank you to everyone who checked in while i was away 💗🫶🏽
+i have a ton of unread DMs, emails, and messages, and i'll get back to everyone individually as i have time 🙏🏽 right now i'm mostly focused on finding my way back onto my friends' and collectors' timelines, so if you see me pop up, say hi!
 
-more on what i got up to over the next couple weeks ↓
+thank you to everyone who checked in while i was away 💟🫶🏽
 ```
+Bluesky split: (1) first two paragraphs · (2) "i went offline … new creative tools." · (3) "i'll be sharing … ✨" + DMs sentence · (4) "right now i'm mostly focused … say hi!" + thank-you line.
 
 ### Title-only art posts
 - X1: `𝚑𝚘𝚕𝚒𝚍𝚊𝚢 𝚜𝚙𝚒𝚛𝚒𝚝`
@@ -284,7 +287,7 @@ Drop: https://drop.art/bm/3kGhJuFfZ2xwLVOqtqJMU7 (30 works). **Price confirmed b
 ```
 ᴠᴏᴡ ᴛᴏ ʀᴇᴍᴇᴍʙᴇʀ
 
-30 unique works opening dec 15 on @dropdotart 🤍
+30 unique works opening dec 15 on @dropdotart 💟
 
 a series about memory, motherhood, and choosing to be fully present.
 
@@ -303,7 +306,7 @@ All threads: first post = text + drop cover, reply = link(s). Bluesky: "@dropdot
 
 **V2 · allowlist last call (Fri Dec 11)**
 ```
-last call for the ᴠᴏᴡ ᴛᴏ ʀᴇᴍᴇᴍʙᴇʀ allowlist 🤍
+last call for the ᴠᴏᴡ ᴛᴏ ʀᴇᴍᴇᴍʙᴇʀ allowlist 💟
 
 allowlist mints early on dec 14 (25 tez), the day before it opens to everyone on @dropdotart (20 tez).
 
@@ -313,7 +316,7 @@ Reply: `https://forms.gle/Rusn3Au5fFsRLi9r5`
 
 **V3 · allowlist minting open (Mon Dec 14)**
 ```
-ᴠᴏᴡ ᴛᴏ ʀᴇᴍᴇᴍʙᴇʀ allowlist minting is open now on @dropdotart 🤍
+ᴠᴏᴡ ᴛᴏ ʀᴇᴍᴇᴍʙᴇʀ allowlist minting is open now on @dropdotart 💟
 
 if you're on the list, you can mint today at 25 tez, before it opens to everyone tomorrow ↓
 ```
@@ -321,7 +324,7 @@ Reply: `https://drop.art/bm/3kGhJuFfZ2xwLVOqtqJMU7`
 
 **V4 · launch (Tue Dec 15)**
 ```
-ᴠᴏᴡ ᴛᴏ ʀᴇᴍᴇᴍʙᴇʀ is open on @dropdotart 🤍
+ᴠᴏᴡ ᴛᴏ ʀᴇᴍᴇᴍʙᴇʀ is open on @dropdotart 💟
 
 30 unique works about memory, motherhood, and choosing to be fully present.
 

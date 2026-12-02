@@ -4,12 +4,12 @@ Status: working draft. Nothing is scheduled in Buffer yet. The free plan holds 1
 
 ## X + Bluesky
 Same posts on both channels unless noted. "thread" = first post is text + image, reply carries the link.
-🔒 = juujuu collects (every 3–4 days) · 🟢 = for sale · 🤍 = vow to remember
+🔒 = juujuu collects (every 3–4 days) · 🟢 = for sale · 💟 = vow to remember
 
 | date | 11am | 4pm |
 |---|---|---|
-| Wed Dec 2 | 10am comeback (by hand) | 3pm X1 holiday spirit |
-| Thu Dec 3 | X8 🤍 vow to remember announcement + allowlist form, thread | N1 superrare sales |
+| Wed Dec 2 | 10am comeback (Buffer, once Sierra says go) | 3pm X1 holiday spirit |
+| Thu Dec 3 | X8 💟 vow to remember announcement + allowlist form, thread | N1 superrare sales |
 | Fri Dec 4 | N2 modda board · *(Bluesky 10am: site + tools, thread)* | X3 violin |
 | Sat Dec 5 | 🔒 red heat (drafted) | N3 marfa art blocks |
 | Sun Dec 6 | N4 tokyo | X6 text post |
@@ -17,11 +17,11 @@ Same posts on both channels unless noted. "thread" = first post is text + image,
 | Tue Dec 8 | 10am X10 tezos tuesday: COZY | N6 webbie social 🟢 thread |
 | Wed Dec 9 | 🔒 blue hour (drafted) | X4 merriment |
 | Thu Dec 10 | tezos tuesday recap (to draft) | N7 nygilia |
-| Fri Dec 11 | V2 🤍 allowlist last call, thread | X5 black history |
+| Fri Dec 11 | V2 💟 allowlist last call, thread | X5 black history |
 | Sat Dec 12 | 🔒 golden | N9 open calls |
 | Sun Dec 13 | A1 mountain 🟢 thread | N11 wrap-up |
-| Mon Dec 14 | V3 🤍 allowlist minting open, thread | A3 held in love 🟢 thread |
-| Tue Dec 15 | 10am V4 🤍 launch, thread | 1pm new tezos tuesday (to draft) |
+| Mon Dec 14 | V3 💟 allowlist minting open, thread | A3 held in love 🟢 thread |
+| Tue Dec 15 | 10am V4 💟 launch, thread | 1pm new tezos tuesday (to draft) |
 | Wed Dec 16 | 🔒 pink frequency | X7 cookie village |
 | Thu Dec 17 | A4 for your safety 🟢 thread | X9 for my head |
 | Fri Dec 18 | A5 heart-shaped hole 🟢 thread | A6 hand off // hands off 🟢 thread |

@@ -50,4 +50,5 @@ The X article ("everything i built while i was offline") is posted by hand on X,
 | Tue Dec 15 | IG14 knock knock | Buffer |
 | Wed Dec 16 | IG15 heart-shaped hole (reel, infinite painter time-lapse) | Sierra |
 | Thu Dec 17 | IG16 the gift (gen art) | Buffer |
-| Fri Dec 18 | IG17 red rings (collage) | Buffer (queued once a slot opens Dec 3) |
+| Fri Dec 18 | IG17 red rings (collage) | Buffer (scheduled) |
+| Sat Dec 19 | IG18 play time (reel, juujuuSCRIBBLE time-lapse) | Sierra |

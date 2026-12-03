@@ -248,6 +248,18 @@ hand-cut + torn paper collage
 #analogcollage #handcutcollage #papercollage #collageart #collageartist
 ```
 
+### IG18 · reel (Sierra posts, Sat Dec 19) · play time
+juujuuSCRIBBLE time-lapse (28 s, 1620×1080 landscape). Still for previews: `batch-2/ig18-play-time-still.jpg`.
+```
+play time 🚗 (2026)
+
+watching it come together … a base image made with my neon dreamscape model on @titlesxyz, colors inverted, then covered in asemic writing with juujuuSCRIBBLE ✍🏽
+
+try it free at juujuumama.art (link in bio)
+
+#asemicwriting #generativeart #newmedia #digitalart #processvideo
+```
+
 ---
 
 ## X + Bluesky: 10 posts in Buffer (Wed Dec 2 – Tue Dec 8)

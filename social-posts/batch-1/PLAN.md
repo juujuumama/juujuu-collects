@@ -249,7 +249,7 @@ hand-cut + torn paper collage
 ```
 
 ### IG18 · reel (Sierra posts, Sat Dec 19) · play time
-juujuuSCRIBBLE time-lapse (28 s, 1620×1080 landscape). Still for previews: `batch-2/ig18-play-time-still.jpg`.
+Sierra edits this reel herself (music, vertical crop). juujuuSCRIBBLE time-lapse (28 s, 1620×1080 landscape). Still for previews: `batch-2/ig18-play-time-still.jpg`.
 ```
 play time 🚗 (2026)
 
@@ -258,6 +258,19 @@ watching it come together … a base image made with my neon dreamscape model on
 try it free at juujuumama.art (link in bio)
 
 #asemicwriting #generativeart #newmedia #digitalart #processvideo
+```
+
+### IG19 · all is bright (Sun Dec 20, 11am, Buffer)
+File: `batch-2/ig19-all-is-bright.jpg` (original 9:16, cropped to 4:5 for the feed: baby + lower tree).
+alt: Neon pink and blue halftone image of a baby lying on their tummy, looking up in wonder at a tall Christmas tree hung with glowing ornaments, with framed pictures on the wall behind.
+```
+all is bright 🎄 (2025)
+
+from my neon dreamscape series … looking up at the tree like it's the brightest thing in the whole world.
+
+made with @midjourney v7
+
+#midjourney #neondreamscape #generativeart #newmedia #holidayart
 ```
 
 ---

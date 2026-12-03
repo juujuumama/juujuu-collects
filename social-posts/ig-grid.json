@@ -1,0 +1,24 @@
+{
+  "note": "Instagram posts in posting order. Add each new IG post here (image path is relative to social-posts/). type: reel | gen | collage. Reels are posted by Sierra by hand.",
+  "posts": [
+    {"n": 1, "date": "2026-12-02", "title": "holiday spirit", "type": "gen", "image": "batch-1/ig1-holiday-spirit.jpg"},
+    {"n": 2, "date": "2026-12-03", "title": "violin", "type": "collage", "image": "batch-1/ig2-violin.jpg"},
+    {"n": 3, "date": "2026-12-04", "title": "fine ornaments", "type": "reel", "image": "previews/ig3-fine-ornaments.jpg"},
+    {"n": 4, "date": "2026-12-05", "title": "merriment", "type": "gen", "image": "batch-1/ig4-merriment.jpg"},
+    {"n": 5, "date": "2026-12-06", "title": "black history", "type": "collage", "image": "batch-1/ig5-black-history.jpg"},
+    {"n": 6, "date": "2026-12-07", "title": "sky's the limit", "type": "reel", "image": "previews/ig6-skys-the-limit.jpg"},
+    {"n": 7, "date": "2026-12-08", "title": "cookie village", "type": "gen", "image": "batch-1/ig7-cookie-village.jpg"},
+    {"n": 8, "date": "2026-12-09", "title": "for my head", "type": "collage", "image": "batch-1/ig8-for-my-head.jpg"},
+    {"n": 9, "date": "2026-12-10", "title": "warm toes", "type": "reel", "image": "previews/ig9-warm-toes.jpg"},
+    {"n": 10, "date": "2026-12-11", "title": "holy tree-nity", "type": "gen", "image": "batch-1/ig10-holy-tree-nity.jpg"},
+    {"n": 11, "date": "2026-12-12", "title": "bride", "type": "collage", "image": "batch-1/ig11-bride.jpg"},
+    {"n": 12, "date": "2026-12-13", "title": "most wonderful time", "type": "reel", "image": "previews/ig12-most-wonderful-time.jpg"},
+    {"n": 13, "date": "2026-12-14", "title": "add another", "type": "gen", "image": "batch-1/ig13-add-another.jpg"},
+    {"n": 14, "date": "2026-12-15", "title": "knock knock", "type": "collage", "image": "batch-1/ig14-knock-knock.jpg"},
+    {"n": 15, "date": "2026-12-16", "title": "heart-shaped hole", "type": "reel", "image": "for-sale/a5-heart-shaped-hole.jpg"},
+    {"n": 16, "date": "2026-12-17", "title": "the gift", "type": "gen", "image": "batch-2/ig16-the-gift.jpg"},
+    {"n": 17, "date": "2026-12-18", "title": "red rings", "type": "collage", "image": "batch-2/ig17-red-rings.jpg"},
+    {"n": 18, "date": "2026-12-19", "title": "play time", "type": "reel", "image": "batch-2/ig18-play-time-still.jpg"},
+    {"n": 19, "date": "2026-12-20", "title": "all is bright", "type": "gen", "image": "batch-2/ig19-all-is-bright.jpg"}
+  ]
+}

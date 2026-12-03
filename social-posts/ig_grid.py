@@ -18,7 +18,9 @@ def main(out, today=None):
     today = today or (datetime.datetime.utcnow() - datetime.timedelta(hours=5)).date().isoformat()
     posts = json.load(open(os.path.join(HERE, "ig-grid.json")))["posts"]
     posts = sorted(posts, key=lambda p: p["n"], reverse=True)
-    order = posts + ["last", None, None]
+    order = posts + ["last"]
+    while len(order) % 3:
+        order.append(None)
     rows = [order[i:i + 3] for i in range(0, len(order), 3)]
     P = Image.new("RGB", (3 * W + 2 * G + 48, 120 + len(rows) * (H + G) + 24), "white")
     d = ImageDraw.Draw(P)

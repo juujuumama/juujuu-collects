@@ -7,7 +7,7 @@ that makes four months in a row of 1/1 sales there, after almost three years wit
 
 @h0piummm has championed Black artists for years, and it's an honor to contribute. thank you for trusting me + for everything you're building 💟""",
 "N3 marfa art blocks": """🌎 my work was included in two separate curations at @artblocks_io marfa: \"e dey sweet\" (2023) in @moddadotorg's opening exhibition, proof of culture, and \"system agents\" (2026) in a separate show curated by @aventurine_eth""",
-"N4 tokyo": """🇯🇵 got photos back of my work exhibited at the second AI psychosis summit in tokyo, including a billboard in shibuya 🥹""",
+"N4 tokyo": """🇯🇵 got photos back of my work exhibited at the second AI psychosis summit (@aipsummit) in tokyo, including a billboard in shibuya 🥹""",
 "N5 philly": """📸 got an incredible photo of my piece algorithmic bloom back from the root 2 fruit festival in philly""",
 "N6 webbie social": """🌀 my art was featured in @webbiesocialapp's beyond the algorithm exhibition on @objktcom, and all 3 editions of "pruning for the algo" (2026) were collected. thank you to everyone who collected!
 
@@ -28,7 +28,7 @@ it meant so much to meet justin and @ViktoriaNagibi1 in person and thank them fo
 }
 BSKY = {"@SuperRare":"superrare","@justinaversano":"justin aversano","@sjf_keef":"keef","@moddadotorg's":"MoDDA's",
         "@moddadotorg":"MoDDA","@h0piummm":"sian","@aventurine_eth":"aventurine","@webbiesocialapp's":"webbie social's",
-        "@webbiesocialapp":"webbie social","@objktcom":"objkt","@nygi_xxv":"nygilia","@thehugart":"the hug","@artblocks_io marfa":"art blocks marfa","@justinaversano's":"justin aversano's","@ViktoriaNagibi1":"viktoria","@fndzionaversano":"fondazione aversano","@artblocks_io":"art blocks"}
+        "@webbiesocialapp":"webbie social","@objktcom":"objkt","@nygi_xxv":"nygilia","@thehugart":"the hug"," (@aipsummit)":"","@artblocks_io marfa":"art blocks marfa","@justinaversano's":"justin aversano's","@ViktoriaNagibi1":"viktoria","@fndzionaversano":"fondazione aversano","@artblocks_io":"art blocks"}
 def bsky(t):
     for k in sorted(BSKY,key=len,reverse=True): t=t.replace(k,BSKY[k])
     return t

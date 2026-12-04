@@ -4,6 +4,7 @@ Handoff brief: everything needed to finish scheduling in Buffer. Nothing has bee
 
 ## Rules
 - All post copy is **lowercase** (titles included). Keep the line breaks exactly as written.
+- **Artwork titles in X/Bluesky copy go in quotes with the year** (e.g. "system agents" (2026)) for every new post from Dec 3 on. Already-scheduled posts stay as they are. For-sale posts: `"title" (year) · edition · price · still available on …`.
 - **The only heart emoji Sierra uses is 💟.** Never use any other heart (💗 🤍 🖤 ❤️ etc.) or heart hands (🫶).
 - **Bluesky** gets the same posts as X, but **without @ tags**. Swap each handle for the plain name: @titlesxyz → titles.xyz, @midjourney → midjourney, @objktcom → objkt, @dropdotart → drop.art, @thepollinatorpk → the pollinator, @SuperRare → superrare, @transient_labs → transient labs. Bluesky's limit is 300 characters.
 - **Instagram** feed images must be between 4:5 and 1.91:1. The images below are already cropped or padded to fit.

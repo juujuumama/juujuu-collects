@@ -6,19 +6,19 @@ that makes four months in a row of 1/1 sales there, after almost three years wit
 "N2 modda board": """🏛️ i've accepted a seat on the advisory council of @moddadotorg, as founder and curator of ÌTÀN: west african artistry.
 
 @h0piummm has championed Black artists for years, and it's an honor to contribute. thank you for trusting me + for everything you're building 💟""",
-"N3 marfa art blocks": """🌎 my work was included in two separate curations at marfa @artblocks_io: e dey sweet in @moddadotorg's opening exhibition, proof of culture, and system agents in a separate show curated by @aventurine_eth""",
+"N3 marfa art blocks": """🌎 my work was included in two separate curations at @artblocks_io marfa: \"e dey sweet\" (2023) in @moddadotorg's opening exhibition, proof of culture, and \"system agents\" (2026) in a separate show curated by @aventurine_eth""",
 "N4 tokyo": """🇯🇵 got photos back of my work exhibited at the second AI psychosis summit in tokyo, including a billboard in shibuya 🥹""",
 "N5 philly": """📸 got an incredible photo of my piece algorithmic bloom back from the root 2 fruit festival in philly""",
-"N6 webbie social": """🌀 my art was featured in @webbiesocialapp's beyond the algorithm exhibition on @objktcom, and all 3 editions of pruning for the algo were collected. thank you to everyone who collected!
+"N6 webbie social": """🌀 my art was featured in @webbiesocialapp's beyond the algorithm exhibition on @objktcom, and all 3 editions of "pruning for the algo" (2026) were collected. thank you to everyone who collected!
 
-harvesting likes, the 1/1 from the same show, is still available ↓""",
+"harvesting likes" (2026), the 1/1 from the same show, is still available ↓""",
 "N7 nygilia": """💬 met up with fellow artist @nygi_xxv after her starlight drop to catch up and chat about art before she went off to marfa""",
 "N9 open calls": """📨 applied to a bunch of open calls through @thehugart and @webbiesocialapp while i was offline 🤞🏽""",
 "N11 wrap-up": """so yeah, while i was away, i was taking care of my health, finding a home, making moves with my art, building new creative tools, and being reminded of the kindness of strangers 🥹""",
 }
 BSKY = {"@SuperRare":"superrare","@justinaversano":"justin aversano","@sjf_keef":"keef","@moddadotorg's":"MoDDA's",
         "@moddadotorg":"MoDDA","@h0piummm":"sian","@aventurine_eth":"aventurine","@webbiesocialapp's":"webbie social's",
-        "@webbiesocialapp":"webbie social","@objktcom":"objkt","@nygi_xxv":"nygilia","@thehugart":"the hug","@artblocks_io":"art blocks"}
+        "@webbiesocialapp":"webbie social","@objktcom":"objkt","@nygi_xxv":"nygilia","@thehugart":"the hug","@artblocks_io marfa":"art blocks marfa","@artblocks_io":"art blocks"}
 def bsky(t):
     for k in sorted(BSKY,key=len,reverse=True): t=t.replace(k,BSKY[k])
     return t

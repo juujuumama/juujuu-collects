@@ -10,8 +10,8 @@ Bluesky mirrors X exactly: same posts, same times (Sierra, Dec 4). The Bluesky-o
 |---|---|---|
 | Wed Dec 2 | 10am comeback (Buffer, once Sierra says go) | 3pm X1 holiday spirit |
 | Thu Dec 3 | X8 💟 vow to remember: **Sierra's own draft in Buffer — she edits (new MP4) and schedules it herself; never touch or reschedule it** | N1 superrare sales |
-| Fri Dec 4 | 9am N2 modda board · *(X 10am: article by hand)* | 1pm X3 violin |
-| Sat Dec 5 | 🔒 red heat (drafted) | N3 marfa art blocks · 7pm N12 keef sale |
+| Fri Dec 4 | 9am N2 modda board · *(X 10am: article by hand)* | 1pm X3 violin · 5pm 🔒 red heat |
+| Sat Dec 5 | | 4pm N3 marfa art blocks · 7pm N12 keef sale |
 | Sun Dec 6 | N4 tokyo | N13 justin exhibition thread (replaced X6, which Sierra cut) |
 | Mon Dec 7 | X2 forever becoming 🟢 thread (recheck count) | N5 philly |
 | Tue Dec 8 | A1 mountain 🟢 thread | N6 webbie social 🟢 thread |

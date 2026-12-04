@@ -10,9 +10,9 @@ Same posts on both channels unless noted. "thread" = first post is text + image,
 |---|---|---|
 | Wed Dec 2 | 10am comeback (Buffer, once Sierra says go) | 3pm X1 holiday spirit |
 | Thu Dec 3 | X8 💟 vow to remember: **Sierra's own draft in Buffer — she edits (new MP4) and schedules it herself; never touch or reschedule it** | N1 superrare sales |
-| Fri Dec 4 | N2 modda board · *(X 10am: article by hand · Bluesky 10am: site + tools, thread)* | X3 violin |
+| Fri Dec 4 | N2 modda board · *(6pm: N12 keef sale, X + Bluesky)* · *(X 10am: article by hand · Bluesky 10am: site + tools, thread)* | X3 violin |
 | Sat Dec 5 | 🔒 red heat (drafted) | N3 marfa art blocks |
-| Sun Dec 6 | N4 tokyo | X6 text post |
+| Sun Dec 6 | N4 tokyo | N13 justin exhibition thread (replaced X6, which Sierra cut) |
 | Mon Dec 7 | X2 forever becoming 🟢 thread (recheck count) | N5 philly |
 | Tue Dec 8 | A1 mountain 🟢 thread | N6 webbie social 🟢 thread |
 | Wed Dec 9 | 🔒 blue hour (drafted) | X4 merriment |

@@ -14,11 +14,21 @@ that makes four months in a row of 1/1 sales there, after almost three years wit
 "harvesting likes" (2026), the 1/1 from the same show, is still available ↓""",
 "N7 nygilia": """💬 met up with fellow artist @nygi_xxv after her starlight drop to catch up and chat about art before she went off to marfa""",
 "N9 open calls": """📨 applied to a bunch of open calls through @thehugart and @webbiesocialapp while i was offline 🤞🏽""",
+"N12 keef sale (beast)": """💎 "the beast wears my face" (2026) is now in the collection of @sjf_keef on @SuperRare
+
+so grateful for keef's continued patronage of my work across blockchains and marketplaces this year 💟""",
+"N13 justin exhibition": """went to the opening day of @justinaversano's "moments of the unknown" in nyc 🥹
+
+a massive body of work spread across several floors of an entire building. i was lucky to be part of a small group he walked through floor by floor, sharing the theme and what inspired it.
+
+my favorite touches: QR codes that played music alongside the work, and one that turned your selfie into the style of the exhibition 📸
+
+it meant so much to meet justin and @ViktoriaNagibi1 in person and thank them for adding my work to the @fndzionaversano collection 💟""",
 "N11 wrap-up": """so yeah, while i was away, i was taking care of my health, finding a home, making moves with my art, building new creative tools, and being reminded of the kindness of strangers 🥹""",
 }
 BSKY = {"@SuperRare":"superrare","@justinaversano":"justin aversano","@sjf_keef":"keef","@moddadotorg's":"MoDDA's",
         "@moddadotorg":"MoDDA","@h0piummm":"sian","@aventurine_eth":"aventurine","@webbiesocialapp's":"webbie social's",
-        "@webbiesocialapp":"webbie social","@objktcom":"objkt","@nygi_xxv":"nygilia","@thehugart":"the hug","@artblocks_io marfa":"art blocks marfa","@artblocks_io":"art blocks"}
+        "@webbiesocialapp":"webbie social","@objktcom":"objkt","@nygi_xxv":"nygilia","@thehugart":"the hug","@artblocks_io marfa":"art blocks marfa","@justinaversano's":"justin aversano's","@ViktoriaNagibi1":"viktoria","@fndzionaversano":"fondazione aversano","@artblocks_io":"art blocks"}
 def bsky(t):
     for k in sorted(BSKY,key=len,reverse=True): t=t.replace(k,BSKY[k])
     return t

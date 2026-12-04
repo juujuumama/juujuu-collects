@@ -73,7 +73,7 @@ def handle_bsky(w):
     h = resolved(w, "bluesky")
     return f"@{h.lower()}" if h else plain(w["artist"])
 
-HEADER = "juujuu collects: a selection of artworks from my vault 🔒"
+HEADER = "juujuu collects: a selection from my vault of over 4,000 artworks collected onchain 🔒"
 REPLY = f"see my full collection → {VAULT}"
 
 def caption(s, platform):

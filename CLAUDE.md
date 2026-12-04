@@ -27,7 +27,7 @@ edits it; always `git pull` before committing so that work is never overwritten.
 ## Post format (kit.py builds it — do not hand-edit text)
 Post 1 (with card):
 ```
-juujuu collects: a selection of artworks from my vault 🔒
+juujuu collects: a selection from my vault of over 4,000 artworks collected onchain 🔒
 
 today's theme: <theme>
 

@@ -1,0 +1,13 @@
+# Sierra's social to-do list
+
+The 8:12am morning reminder reads this file and includes open items. Check items off (or ask Claude to) when done.
+
+## Open
+- [ ] **Instagram reel: exhibitions + sales recap.** Summit photos from Tokyo, other live exhibition photos (Philly / Root 2 Fruit, Marfa / Art Blocks, Moments of the Unknown NYC) and the works that sold (SuperRare: system agents, overstimulation, the beast wears my face). Sierra edits it with music. Suggested slot: IG21, Tue Dec 22 (the next reel in the rotation). Images to pull from: `news/images/`.
+- [ ] **Article link** for the X12 share post (Sat Dec 12), once the X article is live.
+- [ ] **COZY recap numbers** (replies + works collected) by Thu Dec 17.
+- [ ] **IG20 collage** for Mon Dec 21.
+- [ ] Re-download SCRIBBLE time-lapses at 15/30 s for music (sky's the limit, most wonderful time).
+
+## Done
+- [x] Fine ornaments reel (Dec 4)

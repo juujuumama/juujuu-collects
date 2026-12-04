@@ -19,9 +19,9 @@ that makes four months in a row of 1/1 sales there, after almost three years wit
 so grateful for keef's continued patronage of my work across blockchains and marketplaces this year 💟""",
 "N13 justin exhibition": """went to the opening day of @justinaversano's "moments of the unknown" in nyc 🥹
 
-a massive body of work spread across several floors of an entire building. i was lucky to be part of a small group he walked through floor by floor, sharing the theme and what inspired it.
+a year spent documenting humanity across all seven continents, spread across several floors of an entire building. i was lucky to be part of a small group he walked through floor by floor, sharing the theme and what inspired it.
 
-my favorite touches: QR codes that played music alongside the work, and one that turned your selfie into the style of the exhibition 📸
+my favorite touches: QR codes that played music alongside the work, and one that turned your selfie into the style of the exhibition 📸 (mine's the first photo)
 
 it meant so much to meet justin and @ViktoriaNagibi1 in person and thank them for adding my work to the @fndzionaversano collection 💟""",
 "N11 wrap-up": """so yeah, while i was away, i was taking care of my health, finding a home, making moves with my art, building new creative tools, and being reminded of the kindness of strangers 🥹""",

@@ -5,6 +5,7 @@ Handoff brief: everything needed to finish scheduling in Buffer. Nothing has bee
 ## Rules
 - All post copy is **lowercase** (titles included). Keep the line breaks exactly as written.
 - **Artwork titles in X/Bluesky copy go in quotes with the year** (e.g. "system agents" (2026)) for every new post from Dec 3 on. Already-scheduled posts stay as they are. For-sale posts: `"title" (year) · edition · price · still available on …`.
+- **Bluesky mirrors X:** same posts at the same times, with @handles swapped for plain names. No Bluesky-only posts.
 - **No reply threads unless needed:** only for a link (X/Bluesky: link goes in the reply) or when Bluesky's 300-character limit forces a split. Extra photos/videos don't get their own replies; pick the best 4.
 - **The only heart emoji Sierra uses is 💟.** Never use any other heart (💗 🤍 🖤 ❤️ etc.) or heart hands (🫶).
 - **Bluesky** gets the same posts as X, but **without @ tags**. Swap each handle for the plain name: @titlesxyz → titles.xyz, @midjourney → midjourney, @objktcom → objkt, @dropdotart → drop.art, @thepollinatorpk → the pollinator, @SuperRare → superrare, @transient_labs → transient labs. Bluesky's limit is 300 characters.

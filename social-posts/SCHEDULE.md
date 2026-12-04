@@ -3,14 +3,14 @@
 Status: working draft. Nothing is scheduled in Buffer yet. The free plan holds 10 queued posts per channel, so drafts go in waves.
 
 ## X + Bluesky
-Same posts on both channels unless noted. "thread" = first post is text + image, reply carries the link.
+Bluesky mirrors X exactly: same posts, same times (Sierra, Dec 4). The Bluesky-only site + tools post is saved for later. "thread" = first post is text + image, reply carries the link.
 🔒 = juujuu collects (every 3–4 days) · 🟢 = for sale · 💟 = vow to remember
 
 | date | 11am | 4pm |
 |---|---|---|
 | Wed Dec 2 | 10am comeback (Buffer, once Sierra says go) | 3pm X1 holiday spirit |
 | Thu Dec 3 | X8 💟 vow to remember: **Sierra's own draft in Buffer — she edits (new MP4) and schedules it herself; never touch or reschedule it** | N1 superrare sales |
-| Fri Dec 4 | N2 modda board · *(6pm: N12 keef sale, X + Bluesky)* · *(X 10am: article by hand · Bluesky 10am: site + tools, thread)* | X3 violin |
+| Fri Dec 4 | 9am N2 modda board · *(X 10am: article by hand)* | 1pm X3 violin · 6pm N12 keef sale |
 | Sat Dec 5 | 🔒 red heat (drafted) | N3 marfa art blocks |
 | Sun Dec 6 | N4 tokyo | N13 justin exhibition thread (replaced X6, which Sierra cut) |
 | Mon Dec 7 | X2 forever becoming 🟢 thread (recheck count) | N5 philly |

@@ -14,8 +14,8 @@ Bluesky mirrors X exactly: same posts, same times (Sierra, Dec 4). The Bluesky-o
 | Sat Dec 5 | 11am N3 marfa art blocks | 5pm N12 keef sale |
 | Sun Dec 6 | N4 tokyo | N13 justin exhibition thread (replaced X6, which Sierra cut) |
 | Mon Dec 7 | X2 forever becoming 🟢 thread (recheck count) | N5 philly |
-| Tue Dec 8 | A1 mountain 🟢 thread | N6 webbie social 🟢 thread |
-| Wed Dec 9 | 🔒 blue hour (drafted) | X4 merriment |
+| Tue Dec 8 | A1 mountain 🟢 thread | N6 webbie social 🟢 thread (Buffer) |
+| Wed Dec 9 | 🔒 blue hour (Buffer) | X4 merriment (Buffer) |
 | Thu Dec 10 | A4 for your safety 🟢 thread | N7 nygilia |
 | Fri Dec 11 | V2 💟 allowlist last call, thread | X5 black history |
 | Sat Dec 12 | N9 open calls | X12 article share, thread (X only) |

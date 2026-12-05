@@ -1,5 +1,5 @@
 #Tezvent day 5: chain (closes Sun Dec 6, 23:59 UTC)
-attach: works/deep-waka.png (alt pick: works/i-voted-election-sticker.jpg)
+attach: works/adorn.jpg (chosen); earlier options deep-waka.png (alt pick: works/i-voted-election-sticker.jpg)
 
 pick 1:
 #Tezvent day 5: chain ⛓️
@@ -18,3 +18,12 @@ pick 2:
 objkt.com/tokens/KT1MpitsyWrctxSa1YkZ7VUMMYwEMbpnW94d/10
 
 alt: A glitched collage of a faceless dark figure in profile, wearing an "I chose my master" sticker where its face should be, against torn green, pink and slate panels streaked with sparkles.
+
+chosen (visible chains):
+#Tezvent day 5: chain ⛓️
+
+"Adorn": two people linked arm in arm, layered in gold chains. connection you can wear
+
+objkt.com/tokens/KT1FBiQdZcsK1t13uS3pS8eWpo6YDg6n1sWB/4
+
+alt: A young couple pose close together, his arm draped around her shoulders. Both are dripping in layered gold chains, pearls and jeweled necklaces, in front of a wall of hanging crystals.

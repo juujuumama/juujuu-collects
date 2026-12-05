@@ -1,5 +1,5 @@
 #Tezvent day 5: chain (closes Sun Dec 6, 23:59 UTC)
-attach: works/deep-waka.jpg (alt pick: works/i-voted-election-sticker.jpg)
+attach: works/deep-waka.png (alt pick: works/i-voted-election-sticker.jpg)
 
 pick 1:
 #Tezvent day 5: chain ⛓️

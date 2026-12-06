@@ -16,7 +16,7 @@ Bluesky mirrors X exactly: same posts, same times (Sierra, Dec 4). The Bluesky-o
 | Mon Dec 7 | X2 forever becoming 🟢 thread (recheck count) | N5 philly |
 | Tue Dec 8 | A1 mountain 🟢 thread | N6 webbie social 🟢 thread (Buffer) |
 | Wed Dec 9 | 🔒 blue hour (Buffer) | X4 merriment (Buffer) |
-| Thu Dec 10 | A4 for your safety 🟢 thread | N7 nygilia |
+| Thu Dec 10 | A4 for your safety 🟢 thread (Buffer) | N7 nygilia (Buffer) |
 | Fri Dec 11 | V2 💟 allowlist last call, thread | X5 black history |
 | Sat Dec 12 | N9 open calls | X12 article share, thread (X only) |
 | Sun Dec 13 | 🔒 golden | N11 wrap-up |
@@ -52,4 +52,4 @@ The X article ("everything i built while i was offline") is posted by hand on X,
 | Thu Dec 17 | IG16 the gift (gen art) | Buffer |
 | Fri Dec 18 | IG17 red rings (collage) | Buffer (scheduled) |
 | Sat Dec 19 | IG18 play time (reel, juujuuSCRIBBLE time-lapse) | Sierra |
-| Sun Dec 20 | IG19 all is bright (gen art) | Buffer (schedule when an IG slot opens) |
+| Sun Dec 20 | IG19 all is bright (gen art) | Buffer (scheduled) |

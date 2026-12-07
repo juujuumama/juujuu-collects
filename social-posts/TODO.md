@@ -8,7 +8,8 @@ The 8:12am morning reminder reads this file and includes open items. Check items
 - [ ] **Article link** for the X12 share post (Sat Dec 12), once the X article is live.
 - [ ] **COZY recap numbers** (replies + works collected) by Thu Dec 17.
 - [ ] **IG20 collage** for Mon Dec 21.
-- [ ] Re-download SCRIBBLE time-lapses at 15/30 s for music (sky's the limit, most wonderful time).
+- [ ] Re-download SCRIBBLE time-lapse at 15/30 s for music: most wonderful time (reel Sun Dec 13).
 
 ## Done
 - [x] Fine ornaments reel (Dec 4)
+- [x] Sky's the limit reel (Dec 7)

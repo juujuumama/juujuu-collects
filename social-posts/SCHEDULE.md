@@ -17,7 +17,7 @@ Bluesky mirrors X exactly: same posts, same times (Sierra, Dec 4). The Bluesky-o
 | Tue Dec 8 | A1 mountain 🟢 thread | N6 webbie social 🟢 thread (Buffer) |
 | Wed Dec 9 | 🔒 blue hour (Buffer) | X4 merriment (Buffer) |
 | Thu Dec 10 | A4 for your safety 🟢 thread (Buffer) | N7 nygilia (Buffer) |
-| Fri Dec 11 | V2 💟 allowlist last call, thread | X5 black history |
+| Fri Dec 11 | V2 💟 allowlist last call, thread (Buffer) | X5 black history (Buffer) |
 | Sat Dec 12 | N9 open calls | X12 article share, thread (X only) |
 | Sun Dec 13 | 🔒 golden | N11 wrap-up |
 | Mon Dec 14 | V3 💟 allowlist minting open, thread | A3 held in love 🟢 thread |

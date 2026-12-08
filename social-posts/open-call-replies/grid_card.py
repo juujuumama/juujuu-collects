@@ -13,7 +13,7 @@ INK, PINK = (28, 24, 22), (212, 70, 128)
 GAP, CAP, ROWGAP, FOOT = 36, 104, 30, 150
 ROW_W = W - 280
 
-SYM = "Ξ☆"  # glyphs the card fonts lack; drawn with DejaVu Sans Mono
+SYM = "☆"  # glyphs the card fonts lack; drawn with DejaVu Sans Mono (ꜩ and Ξ are spelled out as tez / eth)
 
 def text(d, xy, s, font, fill, bold=False):
     """draw s, swapping in DejaVu for SYM characters."""
@@ -52,7 +52,7 @@ def main(out, footer, layout, items):
                          offset=(6, 10), blur=12, opacity=0.35)
             d = ImageDraw.Draw(c)
             text(d, (x, y + h + 18), title, ft, INK, bold=True)
-            text(d, (x, y + h + 58), price.replace("ꜩ", " tez"), fp, PINK)
+            text(d, (x, y + h + 58), price.replace("ꜩ", " tez").replace("Ξ", " eth"), fp, PINK)
             x += w + GAP
         y += h + CAP + ROWGAP
     fy = H - FOOT + 10

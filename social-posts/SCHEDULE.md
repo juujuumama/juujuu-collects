@@ -41,7 +41,7 @@ The X article ("everything i built while i was offline") is posted by hand on X,
 | Sun Dec 6 | IG5 black history | Buffer |
 | Mon Dec 7 | IG6 sky's the limit (reel) | Sierra |
 | Tue Dec 8 | IG7 cookie village | Buffer |
-| Wed Dec 9 | IG8 for my head | Buffer |
+| Wed Dec 9 | IG8 for my head (6pm, time test) | Buffer |
 | Thu Dec 10 | IG9 warm toes (reel) | Sierra |
 | Fri Dec 11 | IG10 holy tree-nity | Buffer |
 | Sat Dec 12 | IG11 bride | Buffer |

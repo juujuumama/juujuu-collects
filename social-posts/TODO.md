@@ -9,6 +9,7 @@ The 8:12am morning reminder reads this file and includes open items. Check items
 - [ ] **COZY recap numbers** (replies + works collected) by Thu Dec 17.
 - [ ] **IG20 collage** for Mon Dec 21.
 - [ ] Re-download SCRIBBLE time-lapse at 15/30 s for music: most wonderful time (reel Sun Dec 13).
+- [ ] **Canvas prints on Instagram.** Post "n is for nap" and "k is for kiss" (mockup + art carousel, same captions + hashtags) in free IG spots after the planned grid (after Dec 21). Images in social-posts/canvas/.
 - [ ] **Best posting times check (~Mon Dec 21).** Ask Claude to pull X, Bluesky and Instagram post metrics from Buffer and compare 11am vs 4pm/5pm posts (and the Tue Dec 8 test at 10:30am + 4:30pm; for IG, 11am vs any evening tests), then adjust the time slots.
 
 ## Done

@@ -16,11 +16,11 @@ Bluesky mirrors X exactly: same posts, same times (Sierra, Dec 4). The Bluesky-o
 | Mon Dec 7 | X2 forever becoming 🟢 thread (recheck count) | N5 philly |
 | Tue Dec 8 | 10:30am A1 mountain 🟢 thread (time test) | 4:30pm N6 webbie social 🟢 thread (Buffer, time test) |
 | Wed Dec 9 | 🔒 blue hour (Buffer) | X4 merriment (Buffer) |
-| Thu Dec 10 | A4 for your safety 🟢 thread (Buffer) | N7 nygilia (Buffer) |
+| Thu Dec 10 | A4 for your safety 🟢 thread (Buffer) | N7 nygilia (Buffer) + 7pm C2 "k is for kiss" canvas 🟢 (third post; drafts in Buffer X 6b17b223eec48920d0f872be / Bsky 6b17b225ee2d0d488221288b, schedule when a slot frees) |
 | Fri Dec 11 | V2 💟 allowlist last call, thread (Buffer) | X5 black history (Buffer) |
 | Sat Dec 12 | N9 open calls (Buffer) | X12 article share, thread (X only) — needs article link |
 | Sun Dec 13 | 🔒 golden (Buffer) | N11 wrap-up |
-| Mon Dec 14 | V3 💟 allowlist minting open, thread | A3 held in love 🟢 thread |
+| Mon Dec 14 | V3 💟 allowlist minting open, thread | C1 "n is for nap" canvas 🟢 (drafts in Buffer X 6b17b229ee2d0d4882212d06 / Bsky 6b17b22d94f7f1d40f7f1593; schedule these, don't create new) — replaces A3 held in love (dropped by Sierra) |
 | Tue Dec 15 | 10am V4 💟 launch, thread | 1pm X10 tezos tuesday: COZY |
 | Wed Dec 16 | 🔒 pink frequency | X7 cookie village |
 | Thu Dec 17 | tezos tuesday COZY recap (to draft) | X9 for my head |

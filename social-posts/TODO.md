@@ -5,7 +5,6 @@ The 8:12am morning reminder reads this file and includes open items. Check items
 ## Open
 - [ ] **LinkedIn: MoDDA advisory council post.** Draft is in `news/linkedin-modda.md`; tag Sian Morson and MoDDA, use the advisory council card image.
 - [ ] **Instagram reel: exhibitions + sales recap.** Summit photos from Tokyo, other live exhibition photos (Philly / Root 2 Fruit, Marfa / Art Blocks, Moments of the Unknown NYC) and the works that sold (SuperRare: system agents, overstimulation, the beast wears my face). Sierra edits it with music. Suggested slot: IG21, Tue Dec 22 (the next reel in the rotation). Images to pull from: `news/images/`.
-- [ ] **Article link** for the X12 share post (Sat Dec 12), once the X article is live.
 - [ ] **COZY recap numbers** (replies + works collected) by Thu Dec 17.
 - [ ] **IG20 collage** for Mon Dec 21.
 - [ ] Re-download SCRIBBLE time-lapse at 15/30 s for music: most wonderful time (reel Sun Dec 13).
@@ -13,5 +12,6 @@ The 8:12am morning reminder reads this file and includes open items. Check items
 - [ ] **Best posting times check (~Mon Dec 21).** Ask Claude to pull X, Bluesky and Instagram post metrics from Buffer and compare 11am vs 4pm/5pm posts (and the Tue Dec 8 test at 10:30am + 4:30pm; for IG, 11am vs any evening tests), then adjust the time slots.
 
 ## Done
+- [x] X article posted (Dec 8): https://x.com/juujuumama/status/2130299018496405927
 - [x] Fine ornaments reel (Dec 4)
 - [x] Sky's the limit reel (Dec 7)

@@ -411,6 +411,8 @@ a new portfolio site, five free creative tools made for my own practice, and the
 ```
 Reply: `[article link]`
 
+Article is live (Dec 8): https://x.com/juujuumama/status/2130299018496405927, title "Tools I built to make my art my way". Plan: quote-post it instead of a screenshot + link reply (new copy pending Sierra's OK).
+
 ### X article (Fri Dec 4, by hand)
 The draft is in Sierra's plan doc under "Tools" (title: "everything i built while i was offline"). It covers the site, the 4 tools (juujuuMOSH, juujuuSCRAP, juujuuXXL, juujuuSCRIBBLE), and the 4 Titles models. Its "why" section still needs her words. Shot list: home page wall, one project page, each tool in use, collect page.
 

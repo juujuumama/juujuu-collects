@@ -13,9 +13,9 @@ that makes four months in a row of 1/1 sales there, after almost three years wit
 thank you @tyspectives and @organicstonez for another incredible opportunity 💟""",
 "N6 webbie social": """🌀 my art was featured in @webbiesocialapp's beyond the algorithm exhibition on @objktcom, and in a special edition of @WeArePixlyne magazine
 
-all 3 editions of "pruning for the algo" (2026) were collected. thank you to everyone who collected!
+all 3 editions of "pruning for the algo" (left) were collected. thank you to everyone who collected!
 
-"harvesting likes" (2026), the 1/1 from the same show, is still available ↓""",
+"harvesting likes" (right), the 1/1 from the same show, is still available ↓""",
 "N7 nygilia": """💬 met up with fellow artist @nygi_xxv after her starlight drop to catch up and chat about art before she went off to marfa""",
 "N9 open calls": """📨 applied to a bunch of open calls through @thehugart and @webbiesocialapp while i was offline 🤞🏽""",
 "N12 keef sale (beast)": """💎 "the beast wears my face" (2026) is now in the collection of @sjf_keef on @SuperRare

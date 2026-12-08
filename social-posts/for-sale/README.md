@@ -23,7 +23,7 @@ Notes:
 - Posts show the year only (Sierra's call): juju man was made in august 2026 and minted in october.
 
 ## alt text
-- **mountain:** Hand-cut collage of mountain photos, slices of crystal and mineral, old book pages, and a soda can, with the cut-out words "to rise above".
+- **mountain:** Digital collage of mountain photos, slices of crystal and mineral, old book pages, and a soda can, with the cut-out words "to rise above".
 - **harvesting likes:** A girl with long braids in a pink dress picks glowing pink heart-shaped like icons from a field of flowers, filling a basket.
 - **held in love:** Soft painterly portrait of a mother with curly hair holding her sleeping baby close against her cheek, in front of teal curtains.
 - **for your safety:** A row of suburban houses in pink and blue, with surveillance cameras on every lamppost watching an adult and two children walk down the sidewalk.

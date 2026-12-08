@@ -143,7 +143,12 @@
   ],
   "why": "yellow as tenderness: flowers, a gold halo, a body wrapped in light.",
   "today": "golden",
-  "template": "band"
+  "template": "band",
+  "status": "drafted",
+  "buffer": {
+   "x": "6b17604e2422a2713a08b28c",
+   "bluesky": "6b176065ca111b1e871a5c03"
+  }
  },
  {
   "no": 4,

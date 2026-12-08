@@ -13,7 +13,7 @@ that makes four months in a row of 1/1 sales there, after almost three years wit
 thank you @tyspectives and @organicstonez for another incredible opportunity 💟""",
 "N6 webbie social": """🌀 my art was featured in @webbiesocialapp's beyond the algorithm exhibition on @objktcom, and in a special edition of @WeArePixlyne magazine
 
-all 3 editions of "pruning for the algo" (left) were collected. thank you @artmonochrome2, @chazwesley99 and the @webbiesocialapp team!
+all 3 editions of "pruning for the algo" (left) were collected. thank you @artmonochrome2, @chazwesley99 and the webbie team!
 
 "harvesting likes" (right), the 1/1 from the same show, is still available ↓""",
 "N7 nygilia": """💬 met up with fellow artist @nygi_xxv after her starlight drop to catch up and chat about art before she went off to marfa""",

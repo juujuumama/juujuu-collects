@@ -11,7 +11,9 @@ that makes four months in a row of 1/1 sales there, after almost three years wit
 "N5 philly": """📸 got an incredible photo of my piece \"algorithmic bloom\" (2026) back from the root 2 fruit festival in philly, curated by @4bidden4ruit4
 
 thank you @tyspectives and @organicstonez for another incredible opportunity 💟""",
-"N6 webbie social": """🌀 my art was featured in @webbiesocialapp's beyond the algorithm exhibition on @objktcom, and all 3 editions of "pruning for the algo" (2026) were collected. thank you to everyone who collected!
+"N6 webbie social": """🌀 my art was featured in @webbiesocialapp's beyond the algorithm exhibition on @objktcom, and in a special edition of @WeArePixlyne magazine
+
+all 3 editions of "pruning for the algo" (2026) were collected. thank you to everyone who collected!
 
 "harvesting likes" (2026), the 1/1 from the same show, is still available ↓""",
 "N7 nygilia": """💬 met up with fellow artist @nygi_xxv after her starlight drop to catch up and chat about art before she went off to marfa""",
@@ -30,7 +32,7 @@ it meant so much to meet justin and @ViktoriaNagibi1 in person and thank them fo
 }
 BSKY = {"@SuperRare":"superrare","@justinaversano":"justin aversano","@sjf_keef":"keef","@moddadotorg's":"MoDDA's",
         "@moddadotorg":"MoDDA","@h0piummm":"sian","@aventurine_eth":"aventurine","@webbiesocialapp's":"webbie social's",
-        "@webbiesocialapp":"webbie social","@objktcom":"objkt","@nygi_xxv":"nygilia","@thehugart":"the hug"," (@aipsummit)":"","@4bidden4ruit4":"forbidden fruit","@tyspectives":"tyspectives","@organicstonez":"organicstonez","@artblocks_io marfa":"art blocks marfa","@justinaversano's":"justin aversano's","@ViktoriaNagibi1":"viktoria","@fndzionaversano":"fondazione aversano","@artblocks_io":"art blocks"}
+        "@webbiesocialapp":"webbie social","@WeArePixlyne":"pixlyne","@objktcom":"objkt","@nygi_xxv":"nygilia","@thehugart":"the hug"," (@aipsummit)":"","@4bidden4ruit4":"forbidden fruit","@tyspectives":"tyspectives","@organicstonez":"organicstonez","@artblocks_io marfa":"art blocks marfa","@justinaversano's":"justin aversano's","@ViktoriaNagibi1":"viktoria","@fndzionaversano":"fondazione aversano","@artblocks_io":"art blocks"}
 def bsky(t):
     for k in sorted(BSKY,key=len,reverse=True): t=t.replace(k,BSKY[k])
     return t

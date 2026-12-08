@@ -9,7 +9,7 @@ The 8:12am morning reminder reads this file and includes open items. Check items
 - [ ] **COZY recap numbers** (replies + works collected) by Thu Dec 17.
 - [ ] **IG20 collage** for Mon Dec 21.
 - [ ] Re-download SCRIBBLE time-lapse at 15/30 s for music: most wonderful time (reel Sun Dec 13).
-- [ ] **Best posting times check (~Mon Dec 21).** Ask Claude to pull X (and Bluesky) post metrics from Buffer and compare 11am vs 4pm/5pm posts, then adjust the time slots.
+- [ ] **Best posting times check (~Mon Dec 21).** Ask Claude to pull X (and Bluesky) post metrics from Buffer and compare 11am vs 4pm/5pm posts (and the Tue Dec 8 test at 10:30am + 4:30pm), then adjust the time slots.
 
 ## Done
 - [x] Fine ornaments reel (Dec 4)

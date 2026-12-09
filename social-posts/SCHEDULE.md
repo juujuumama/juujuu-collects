@@ -15,8 +15,8 @@ Bluesky mirrors X exactly: same posts, same times (Sierra, Dec 4). The Bluesky-o
 | Sun Dec 6 | N4 tokyo | N13 justin exhibition thread (replaced X6, which Sierra cut) |
 | Mon Dec 7 | X2 forever becoming 🟢 thread (recheck count) | N5 philly |
 | Tue Dec 8 | 10:30am A1 mountain 🟢 thread (time test) | 4:30pm N6 webbie social 🟢 thread (Buffer, time test) |
-| Wed Dec 9 | 🔒 blue hour (Buffer) | X4 merriment (Buffer) |
-| Thu Dec 10 | A4 for your safety 🟢 thread (Buffer) | N7 nygilia (Buffer) |
+| Wed Dec 9 | 🔒 blue hour (Buffer) | — (merriment moved to Thu 7pm; Sierra posted grandma tribute on X by hand, 2:52pm) |
+| Thu Dec 10 | A4 for your safety 🟢 thread (Buffer) | N7 nygilia (Buffer) + 7pm X4 merriment (Buffer, moved from Dec 9) |
 | Fri Dec 11 | V2 💟 allowlist last call, thread (Buffer) | X5 black history (Buffer) |
 | Sat Dec 12 | C2 "k is for kiss" canvas 🟢 (Buffer) — replaces N9 open calls (dropped by Sierra) | X7 cookie village (moved up from Dec 16) (Buffer) |
 | Sun Dec 13 | 🔒 golden (Buffer) | N11 wrap-up (Buffer) |

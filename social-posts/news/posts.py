@@ -37,7 +37,7 @@ i'm so grateful for this technology, for my community, and for everyone who love
 }
 BSKY = {"@SuperRare":"superrare","@justinaversano":"justin aversano","@sjf_keef":"keef","@moddadotorg's":"MoDDA's",
         "@moddadotorg":"MoDDA","@h0piummm":"sian","@aventurine_eth":"aventurine","@webbiesocialapp's":"webbie social's",
-        "@webbiesocialapp":"webbie social","@WeArePixlyne":"pixlyne","@objktcom":"objkt","@nygi_xxv":"nygilia","@thehugart":"the hug"," (@aipsummit)":"","@4bidden4ruit4":"forbidden fruit","@tyspectives":"tyspectives","@organicstonez":"organicstonez","@artblocks_io marfa":"art blocks marfa","@justinaversano's":"justin aversano's","@ViktoriaNagibi1":"viktoria","@fndzionaversano":"fondazione aversano","@artblocks_io":"art blocks"}
+        "@webbiesocialapp":"webbie social","@WeArePixlyne":"pixlyne","@objktcom":"objkt","@nygi_xxv":"nygilia","@thehugart":"the hug"," (@aipsummit)":"","@4bidden4ruit4":"forbidden fruit","@tyspectives":"tyspectives","@organicstonez":"organicstonez","@artblocks_io marfa":"art blocks marfa","@justinaversano's":"justin aversano's","@ViktoriaNagibi1":"viktoria","@fndzionaversano":"fondazione aversano","@artblocks_io":"art blocks","@artmonochrome2":"artmonochrome2","@chazwesley99":"chazwesley99"}
 def bsky(t):
     for k in sorted(BSKY,key=len,reverse=True): t=t.replace(k,BSKY[k])
     return t

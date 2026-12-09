@@ -27,6 +27,7 @@ Bluesky mirrors X exactly: same posts, same times (Sierra, Dec 4). The Bluesky-o
 | Fri Dec 18 | A5 heart-shaped hole 🟢 thread | A6 hand off // hands off 🟢 thread |
 | Sat Dec 19 | 🔒 black & white | A7 juju man 🟢 thread |
 | Sun Dec 20 | A8 safe neighborhood 🟢 thread | A9 hidden gem 🟢 thread |
+| Mon Dec 21 | N14 sales stats thank-you (image: news/images/n14-sales-stats.jpg; drafts in Buffer, schedule them) | |
 | Tue Dec 23 | 🔒 verdant | |
 
 The X article ("everything i built while i was offline") is posted by hand on X, suggested Fri Dec 4 at 10am. No scheduled post links to it. A2 harvesting likes is folded into N6.

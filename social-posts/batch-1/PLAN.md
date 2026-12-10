@@ -468,3 +468,15 @@ Drafts X 6b19fe3b8cbf86efa75f069f / Bsky 6b19fe43a0eb7bdcb7f63657 → schedule T
 - Wed Dec 23 4pm: "𝕞𝕠𝕤𝕥 𝕨𝕠𝕟𝕕𝕖𝕣𝕗𝕦𝕝 𝕥𝕚𝕞𝕖" (2026) 🎁
 - Thu Dec 24 11am: "𝓽𝓱𝓮 𝓰𝓲𝓯𝓽" (2026) 🎄
 Second line on each: on view now in the "artists holiday" exhibition by @moments_agency_ (Bluesky: moments. gallery)
+
+### IG23 · hearts and crystals (Thu Dec 24, Buffer · scheduled 6b1a06a86abdeab52f562b03)
+File: `batch-2/ig23-hearts-and-crystals.jpg` (padded to 4:5).
+```
+hearts and crystals ✂️ (2026)
+
+glossy red hearts, shards of crystal, and pink and blue scraps … all torn by hand and scattered across the page.
+
+hand-cut + torn paper collage
+
+#analogcollage #handcutcollage #papercollage #collageart #collageartist
+```

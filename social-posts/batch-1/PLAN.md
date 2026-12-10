@@ -456,8 +456,6 @@ reach 🎄 (2026)
 
 stretching for the highest branch … watch it come together: generated with my custom neon dreamscape model on @titlesxyz, then painted over with juujuuSCRIBBLE, a tool i built for adding writing and scribbles to my images ✍🏽
 
-published on @titlesxyz (link in bio)
-
 #asemicwriting #neondreamscape #generativeart #timelapse #holidayart
 ```
 

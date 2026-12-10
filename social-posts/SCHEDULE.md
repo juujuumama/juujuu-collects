@@ -20,7 +20,7 @@ Bluesky mirrors X exactly: same posts, same times (Sierra, Dec 4). The Bluesky-o
 | Fri Dec 11 | V2 💟 allowlist last call, thread (Buffer) | X5 black history (Buffer) + 7pm artists holiday exhibition video (Buffer, moved from Dec 10) |
 | Sat Dec 12 | C2 "k is for kiss" canvas 🟢 (Buffer) — replaces N9 open calls (dropped by Sierra) | X7 cookie village (moved up from Dec 16) (Buffer) |
 | Sun Dec 13 | 🔒 golden (Buffer) | A4 for your safety 🟢 thread (Buffer, moved from Dec 10; N11 wrap-up dropped by Sierra) |
-| Mon Dec 14 | V3 💟 allowlist minting open, thread (Buffer) | playroom post 🖼️ "starboy" + basquiat "untitled (dinosaur)" (Sierra approved; drafts in Buffer X 6b1aaccdba910e99380eb7dd / Bsky 6b1aaccfc25757311ffcfec5; schedule these at 4pm, don't create new) |
+| Mon Dec 14 | V3 💟 allowlist minting open, thread (Buffer) | playroom post 🖼️ "starboy" + basquiat "untitled (dinosaur)" (Sierra approved; Buffer, 4pm, X 6b1aaccdba910e99380eb7dd / Bsky 6b1aaccfc25757311ffcfec5) |
 | Tue Dec 15 | 10am V4 💟 launch, thread | 1pm X10 tezos tuesday: COZY |
 | Wed Dec 16 | 🔒 pink frequency | X12 article quote post (X only; Bluesky has no 4pm post) |
 | Thu Dec 17 | tezos tuesday COZY recap (to draft) | X9 for my head |

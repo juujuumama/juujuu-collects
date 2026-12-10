@@ -16,7 +16,7 @@ Bluesky mirrors X exactly: same posts, same times (Sierra, Dec 4). The Bluesky-o
 | Mon Dec 7 | X2 forever becoming 🟢 thread (recheck count) | N5 philly |
 | Tue Dec 8 | 10:30am A1 mountain 🟢 thread (time test) | 4:30pm N6 webbie social 🟢 thread (Buffer, time test) |
 | Wed Dec 9 | 🔒 blue hour (Buffer) | — (merriment moved to Thu 7pm; Sierra posted grandma tribute on X by hand, 2:52pm) |
-| Thu Dec 10 | 11am N7 nygilia (Buffer, moved from 4pm; A4 moved to Dec 13 4pm) | 5pm A10 firm mattress (drafts X 6b1aaa2b10743a008f03018e / Bsky 6b1aaa2f10743a008f0301a4; schedule after 11am frees a slot) |
+| Thu Dec 10 | 11am "a saint for me" (somber swap after grandma post; Buffer X 6b1ab2c1ba910e9938107d58 / Bsky 6b1ab2c3ba910e993810807d, link in reply) | 5pm A10 firm mattress (drafts X 6b1aaa2b10743a008f03018e / Bsky 6b1aaa2f10743a008f0301a4; schedule after 11am frees a slot) |
 | Fri Dec 11 | V2 💟 allowlist last call, thread (Buffer) | X5 black history (Buffer) + 7pm artists holiday exhibition video (Buffer, moved from Dec 10) |
 | Sat Dec 12 | C2 "k is for kiss" canvas 🟢 (Buffer) — replaces N9 open calls (dropped by Sierra) | X7 cookie village (moved up from Dec 16) (Buffer) |
 | Sun Dec 13 | 🔒 golden (Buffer) | A4 for your safety 🟢 thread (Buffer, moved from Dec 10; N11 wrap-up dropped by Sierra) |
@@ -28,9 +28,9 @@ Bluesky mirrors X exactly: same posts, same times (Sierra, Dec 4). The Bluesky-o
 | Sat Dec 19 | 🔒 black & white | A7 juju man 🟢 thread |
 | Sun Dec 20 | A8 safe neighborhood 🟢 thread | A9 hidden gem 🟢 thread |
 | Mon Dec 21 | N14 sales stats thank-you (image: news/images/n14-sales-stats.jpg; drafts in Buffer X 6b18b53e6c8b830c75e98b82 / Bsky 6b18b54703621d5071578651 (Bsky is a 2-post thread); schedule these, don't create new) | X4 merriment (Buffer, moved from Dec 10 7pm) |
-| Tue Dec 22 | fine ornaments (exhibition work; drafts X 6b19ff458a8bf77e52d26de0 / Bsky 6b19ff478a8bf77e52d26de1; schedule these, don't create new) | 4pm C1 "n is for nap" canvas 🟢 (moved from Dec 14 for the playroom post; drafts in Buffer X 6b17b229ee2d0d4882212d06 / Bsky 6b17b22d94f7f1d40f7f1593; schedule these, don't create new) |
+| Tue Dec 22 | fine ornaments (exhibition work; drafts X 6b19ff458a8bf77e52d26de0 / Bsky 6b19ff478a8bf77e52d26de1; schedule these, don't create new) | 4pm N7 nygilia (moved from Dec 10; drafts in Buffer X 6b155e6f1c202fc1dc8bdf69 / Bsky 6b155e776f7991d6c54ad7bc; schedule these, don't create new) |
 | Wed Dec 23 | 🔒 verdant | most wonderful time (exhibition work; drafts X 6b19ff498cbf86efa75f4de2 / Bsky 6b19ff4ccd9f69c76fc308cb; schedule these, don't create new) |
-| Thu Dec 24 | the gift (exhibition work; drafts X 6b19ff4e8cbf86efa75f4dec / Bsky 6b19ff50cea6b783f0d3d021; schedule these, don't create new) | |
+| Thu Dec 24 | the gift (exhibition work; drafts X 6b19ff4e8cbf86efa75f4dec / Bsky 6b19ff50cea6b783f0d3d021; schedule these, don't create new) | 4pm C1 "n is for nap" canvas 🟢 (moved from Dec 14, then Dec 22; drafts in Buffer X 6b17b229ee2d0d4882212d06 / Bsky 6b17b22d94f7f1d40f7f1593; schedule these, don't create new) |
 
 The X article ("everything i built while i was offline") is posted by hand on X, suggested Fri Dec 4 at 10am. No scheduled post links to it. A2 harvesting likes is folded into N6.
 

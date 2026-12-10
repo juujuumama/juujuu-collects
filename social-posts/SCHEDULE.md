@@ -46,7 +46,7 @@ The X article ("everything i built while i was offline") is posted by hand on X,
 | Tue Dec 8 | IG7 cookie village | Buffer |
 | Wed Dec 9 | IG8 for my head (6pm, time test) | Buffer |
 | Thu Dec 10 | tribute to grandma (reel, juujuuSCRIBBLE time-lapse) — replaces IG9 warm toes (moved to Dec 22) | Sierra |
-| Fri Dec 11 | IG10 holy tree-nity | Buffer |
+| Fri Dec 11 | IG10 all is bright (moved from Dec 20; swapped with holy tree-nity) | Buffer (scheduled) |
 | Sat Dec 12 | IG11 bride | Buffer |
 | Sun Dec 13 | IG12 most wonderful time (reel) | Sierra |
 | Mon Dec 14 | IG13 add another | Buffer |
@@ -55,6 +55,9 @@ The X article ("everything i built while i was offline") is posted by hand on X,
 | Thu Dec 17 | IG16 the gift (gen art) | Buffer |
 | Fri Dec 18 | IG17 red rings (collage) | Buffer (scheduled) |
 | Sat Dec 19 | IG18 play time (reel, juujuuSCRIBBLE time-lapse) | Sierra |
-| Sun Dec 20 | IG19 all is bright (gen art) | Buffer (scheduled) |
+| Sun Dec 20 | IG19 little tree (gen art, midjourney v9 + juujuuSCRIBBLE) | Buffer (scheduled) |
 | Mon Dec 21 | IG20 support your little one (collage) | Buffer |
 | Tue Dec 22 | IG21 reach (reel) — replaces warm toes (no reel spot left before Christmas; date TBD) | Sierra |
+| Wed Dec 23 | IG22 holy tree-nity (gen art, moved from Dec 11) | Buffer (scheduled) |
+| Thu Dec 24 | IG23 what lies ahead (painting, acrylic on canvas, 2024) — caption awaiting approval | Buffer |
+| Fri Dec 25 | IG24 reel: MUST show Sierra's art in Philly or Tokyo (exhibitions recap) | Sierra |

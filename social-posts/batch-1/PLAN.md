@@ -46,7 +46,7 @@ Grid rotation: gen art → collage → reel. Columns stay aligned: reels left, c
 | IG6 | Mon Dec 7 | reel | sky's the limit time-lapse | Sierra | (her video) |
 | IG7 | Tue Dec 8 | gen art | cookie village (landscape, posted uncropped) | Buffer | ig7-cookie-village.jpg |
 | IG8 | Wed Dec 9 | collage | for my head | Buffer | ig8-for-my-head.jpg |
-| IG9 | Tue Dec 22 (moved; now IG21) | reel | warm toes (5s loop) | Sierra | (her video) |
+| IG9 | date TBD (moved off Dec 10, then Dec 22) | reel | warm toes (5s loop) | Sierra | (her video) |
 | IG10 | Fri Dec 11 | gen art | holy tree-nity | Buffer | ig10-holy-tree-nity.jpg |
 | IG11 | Sat Dec 12 | collage | bride (landscape, posted uncropped) | Buffer | ig11-bride.jpg |
 | IG12 | Sun Dec 13 | reel | most wonderful time time-lapse | Sierra | (her video) |

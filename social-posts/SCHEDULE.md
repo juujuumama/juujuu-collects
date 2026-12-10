@@ -55,4 +55,4 @@ The X article ("everything i built while i was offline") is posted by hand on X,
 | Sat Dec 19 | IG18 play time (reel, juujuuSCRIBBLE time-lapse) | Sierra |
 | Sun Dec 20 | IG19 all is bright (gen art) | Buffer (scheduled) |
 | Mon Dec 21 | IG20 support your little one (collage) | Buffer |
-| Tue Dec 22 | IG21 warm toes (reel, moved from Dec 10) | Sierra |
+| Tue Dec 22 | IG21 the gift (reel, time-lapse of making it) — replaces warm toes (no reel spot left before Christmas; date TBD) | Sierra |

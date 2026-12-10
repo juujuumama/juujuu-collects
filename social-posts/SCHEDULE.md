@@ -59,5 +59,5 @@ The X article ("everything i built while i was offline") is posted by hand on X,
 | Mon Dec 21 | IG20 support your little one (collage) | Buffer |
 | Tue Dec 22 | IG21 reach (reel) — replaces warm toes (no reel spot left before Christmas; date TBD) | Sierra |
 | Wed Dec 23 | IG22 holy tree-nity (gen art, moved from Dec 11) | Buffer (scheduled) |
-| Thu Dec 24 | IG23 what lies ahead (painting, acrylic on canvas, 2024) — caption awaiting approval | Buffer |
+| Thu Dec 24 | IG23 hearts and crystals (collage, 2026) — caption awaiting approval | Buffer |
 | Fri Dec 25 | IG24 reel: MUST show Sierra's art in Philly or Tokyo (exhibitions recap) | Sierra |

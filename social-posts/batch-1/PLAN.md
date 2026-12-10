@@ -437,7 +437,7 @@ The draft is in Sierra's plan doc under "Tools" (title: "everything i built whil
 File: `batch-2/ig20-support-your-little-one.jpg` (Sierra's photo, padded with white to 4:5, metadata stripped).
 alt: Torn paper collage: a mother and young daughter face each other, their faces covered by hand-painted red and strawberry cut-outs with smiling faces, set into a bright painted sunrise over purple hills. Baby footprints, a yellow pencil, a green and yellow pineapple shape and a black and white printed strip surround them, with the cut-out words "support your little one".
 ```
-support your little one ✂️ (YEAR?)
+support your little one ✂️ (2026)
 
 tiny footprints, a sunrise, and two strawberry smiles … a little reminder, pieced together from torn paper.
 

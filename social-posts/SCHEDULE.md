@@ -43,7 +43,7 @@ The X article ("everything i built while i was offline") is posted by hand on X,
 | Mon Dec 7 | IG6 sky's the limit (reel) | Sierra |
 | Tue Dec 8 | IG7 cookie village | Buffer |
 | Wed Dec 9 | IG8 for my head (6pm, time test) | Buffer |
-| Thu Dec 10 | tribute to grandma (reel, juujuuSCRIBBLE time-lapse) — replaces IG9 warm toes (moved, date TBD) | Sierra |
+| Thu Dec 10 | tribute to grandma (reel, juujuuSCRIBBLE time-lapse) — replaces IG9 warm toes (moved to Dec 22) | Sierra |
 | Fri Dec 11 | IG10 holy tree-nity | Buffer |
 | Sat Dec 12 | IG11 bride | Buffer |
 | Sun Dec 13 | IG12 most wonderful time (reel) | Sierra |
@@ -54,3 +54,5 @@ The X article ("everything i built while i was offline") is posted by hand on X,
 | Fri Dec 18 | IG17 red rings (collage) | Buffer (scheduled) |
 | Sat Dec 19 | IG18 play time (reel, juujuuSCRIBBLE time-lapse) | Sierra |
 | Sun Dec 20 | IG19 all is bright (gen art) | Buffer (scheduled) |
+| Mon Dec 21 | IG20 collage (needed from Sierra) | Buffer |
+| Tue Dec 22 | IG21 warm toes (reel, moved from Dec 10) | Sierra |

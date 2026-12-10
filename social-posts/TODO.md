@@ -4,8 +4,9 @@ The 8:12am morning reminder reads this file and includes open items. Check items
 
 ## Open
 - [ ] **LinkedIn: MoDDA advisory council post.** Draft is in `news/linkedin-modda.md`; tag Sian Morson and MoDDA, use the advisory council card image.
-- [ ] **⚠️ NEXT REEL (IG24, Fri Dec 25) must show your art in Philly or Tokyo.** (Sierra asked not to let her forget.)
-- [ ] **Instagram reel: exhibitions + sales recap.** Summit photos from Tokyo, other live exhibition photos (Philly / Root 2 Fruit, Marfa / Art Blocks, Moments of the Unknown NYC) and the works that sold (SuperRare: system agents, overstimulation, the beast wears my face). Sierra edits it with music. Suggested slot: IG24, Fri Dec 25 (next reel after warm toes on Dec 22). Images to pull from: `news/images/`.
+- [ ] **Christmas Day reel (IG24, Fri Dec 25):** pick a christmasy reel.
+- [ ] **⚠️ Exhibition reels start Mon Dec 28 (IG27): show your art in Philly or Tokyo.** Then Thu Dec 31 (IG30) another exhibition reel. (Sierra asked not to let her forget.)
+- [ ] **Instagram reel: exhibitions + sales recap.** Summit photos from Tokyo, other live exhibition photos (Philly / Root 2 Fruit, Marfa / Art Blocks, Moments of the Unknown NYC) and the works that sold (SuperRare: system agents, overstimulation, the beast wears my face). Sierra edits it with music. Slots: IG27 Mon Dec 28 and IG30 Thu Dec 31. Images to pull from: `news/images/`.
 - [ ] **COZY recap numbers** (replies + works collected) by Thu Dec 17.
 - [ ] **IG20 collage** for Mon Dec 21.
 - [ ] Re-download SCRIBBLE time-lapse at 15/30 s for music: most wonderful time (reel Sun Dec 13).

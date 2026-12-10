@@ -60,4 +60,6 @@ The X article ("everything i built while i was offline") is posted by hand on X,
 | Tue Dec 22 | IG21 reach (reel) — replaces warm toes (no reel spot left before Christmas; date TBD) | Sierra |
 | Wed Dec 23 | IG22 holy tree-nity (gen art, moved from Dec 11) | Buffer (scheduled) |
 | Thu Dec 24 | IG23 hearts and crystals (collage, 2026) — caption awaiting approval | Buffer |
-| Fri Dec 25 | IG24 reel: MUST show Sierra's art in Philly or Tokyo (exhibitions recap) | Sierra |
+| Fri Dec 25 | IG24 christmasy reel (Sierra picking one) | Sierra |
+| Mon Dec 28 | IG27 reel: exhibition — MUST show Sierra's art in Philly or Tokyo | Sierra |
+| Thu Dec 31 | IG30 reel: exhibition (more shows) | Sierra |

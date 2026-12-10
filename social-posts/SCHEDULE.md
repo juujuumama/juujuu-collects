@@ -54,5 +54,5 @@ The X article ("everything i built while i was offline") is posted by hand on X,
 | Fri Dec 18 | IG17 red rings (collage) | Buffer (scheduled) |
 | Sat Dec 19 | IG18 play time (reel, juujuuSCRIBBLE time-lapse) | Sierra |
 | Sun Dec 20 | IG19 all is bright (gen art) | Buffer (scheduled) |
-| Mon Dec 21 | IG20 collage (needed from Sierra) | Buffer |
+| Mon Dec 21 | IG20 support your little one (collage) | Buffer |
 | Tue Dec 22 | IG21 warm toes (reel, moved from Dec 10) | Sierra |

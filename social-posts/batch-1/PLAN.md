@@ -432,3 +432,16 @@ The draft is in Sierra's plan doc under "Tools" (title: "everything i built whil
 - Red heat drafts (already in Buffer).
 - **Still needed from Sierra:** X handles for justin, sian, aventurina, and MoDDA; the allowlist form link; final posting days/times; the vow to remember price.
 - **Sierra's to-do:** re-download the SCRIBBLE time-lapses at 15 or 30 seconds for music (IG3, IG6, IG12).
+
+### IG20 · support your little one (Mon Dec 21, Buffer · DRAFT, awaiting Sierra's approval)
+File: `batch-2/ig20-support-your-little-one.jpg` (Sierra's photo, padded with white to 4:5, metadata stripped).
+alt: Torn paper collage: a mother and young daughter face each other, their faces covered by hand-painted red and strawberry cut-outs with smiling faces, set into a bright painted sunrise over purple hills. Baby footprints, a yellow pencil, a green and yellow pineapple shape and a black and white printed strip surround them, with the cut-out words "support your little one".
+```
+support your little one ✂️ (YEAR?)
+
+tiny footprints, a sunrise, and two strawberry smiles … a little reminder, pieced together from torn paper.
+
+hand-cut + torn paper collage
+
+#analogcollage #handcutcollage #papercollage #collageart #collageartist
+```

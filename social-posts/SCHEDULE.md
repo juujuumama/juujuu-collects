@@ -16,10 +16,10 @@ Bluesky mirrors X exactly: same posts, same times (Sierra, Dec 4). The Bluesky-o
 | Mon Dec 7 | X2 forever becoming 🟢 thread (recheck count) | N5 philly |
 | Tue Dec 8 | 10:30am A1 mountain 🟢 thread (time test) | 4:30pm N6 webbie social 🟢 thread (Buffer, time test) |
 | Wed Dec 9 | 🔒 blue hour (Buffer) | — (merriment moved to Thu 7pm; Sierra posted grandma tribute on X by hand, 2:52pm) |
-| Thu Dec 10 | A4 for your safety 🟢 thread (Buffer) | N7 nygilia (Buffer) + 7pm artists holiday exhibition video (drafts X 6b19fe3b8cbf86efa75f069f / Bsky 6b19fe43a0eb7bdcb7f63657; schedule after 11am frees a slot) |
+| Thu Dec 10 | A4 for your safety 🟢 thread (Buffer) | N7 nygilia (Buffer) + 7pm artists holiday exhibition video (Buffer) |
 | Fri Dec 11 | V2 💟 allowlist last call, thread (Buffer) | X5 black history (Buffer) |
 | Sat Dec 12 | C2 "k is for kiss" canvas 🟢 (Buffer) — replaces N9 open calls (dropped by Sierra) | X7 cookie village (moved up from Dec 16) (Buffer) |
-| Sun Dec 13 | 🔒 golden (Buffer) | N11 wrap-up (Buffer) |
+| Sun Dec 13 | 🔒 golden (Buffer) | — (N11 wrap-up dropped by Sierra) |
 | Mon Dec 14 | V3 💟 allowlist minting open, thread (Buffer) | C1 "n is for nap" canvas 🟢 (drafts in Buffer X 6b17b229ee2d0d4882212d06 / Bsky 6b17b22d94f7f1d40f7f1593; schedule these, don't create new) — replaces A3 held in love (dropped by Sierra) |
 | Tue Dec 15 | 10am V4 💟 launch, thread | 1pm X10 tezos tuesday: COZY |
 | Wed Dec 16 | 🔒 pink frequency | X12 article quote post (X only; Bluesky has no 4pm post) |

@@ -16,7 +16,7 @@ Bluesky mirrors X exactly: same posts, same times (Sierra, Dec 4). The Bluesky-o
 | Mon Dec 7 | X2 forever becoming 🟢 thread (recheck count) | N5 philly |
 | Tue Dec 8 | 10:30am A1 mountain 🟢 thread (time test) | 4:30pm N6 webbie social 🟢 thread (Buffer, time test) |
 | Wed Dec 9 | 🔒 blue hour (Buffer) | — (merriment moved to Thu 7pm; Sierra posted grandma tribute on X by hand, 2:52pm) |
-| Thu Dec 10 | A4 for your safety 🟢 thread (Buffer) | N7 nygilia (Buffer) |
+| Thu Dec 10 | A4 for your safety 🟢 thread (Buffer) | N7 nygilia (Buffer) + 7pm artists holiday exhibition video (drafts X 6b19fe3b8cbf86efa75f069f / Bsky 6b19fe43a0eb7bdcb7f63657; schedule after 11am frees a slot) |
 | Fri Dec 11 | V2 💟 allowlist last call, thread (Buffer) | X5 black history (Buffer) |
 | Sat Dec 12 | C2 "k is for kiss" canvas 🟢 (Buffer) — replaces N9 open calls (dropped by Sierra) | X7 cookie village (moved up from Dec 16) (Buffer) |
 | Sun Dec 13 | 🔒 golden (Buffer) | N11 wrap-up (Buffer) |
@@ -28,9 +28,9 @@ Bluesky mirrors X exactly: same posts, same times (Sierra, Dec 4). The Bluesky-o
 | Sat Dec 19 | 🔒 black & white | A7 juju man 🟢 thread |
 | Sun Dec 20 | A8 safe neighborhood 🟢 thread | A9 hidden gem 🟢 thread |
 | Mon Dec 21 | N14 sales stats thank-you (image: news/images/n14-sales-stats.jpg; drafts in Buffer X 6b18b53e6c8b830c75e98b82 / Bsky 6b18b54703621d5071578651 (Bsky is a 2-post thread); schedule these, don't create new) | X4 merriment (Buffer, moved from Dec 10 7pm) |
-| Tue Dec 22 | fine ornaments (exhibition work, draft) | |
-| Wed Dec 23 | 🔒 verdant | most wonderful time (exhibition work, draft) |
-| Thu Dec 24 | the gift (exhibition work, draft) | |
+| Tue Dec 22 | fine ornaments (exhibition work; drafts X 6b19ff458a8bf77e52d26de0 / Bsky 6b19ff478a8bf77e52d26de1; schedule these, don't create new) | |
+| Wed Dec 23 | 🔒 verdant | most wonderful time (exhibition work; drafts X 6b19ff498cbf86efa75f4de2 / Bsky 6b19ff4ccd9f69c76fc308cb; schedule these, don't create new) |
+| Thu Dec 24 | the gift (exhibition work; drafts X 6b19ff4e8cbf86efa75f4dec / Bsky 6b19ff50cea6b783f0d3d021; schedule these, don't create new) | |
 
 The X article ("everything i built while i was offline") is posted by hand on X, suggested Fri Dec 4 at 10am. No scheduled post links to it. A2 harvesting likes is folded into N6.
 

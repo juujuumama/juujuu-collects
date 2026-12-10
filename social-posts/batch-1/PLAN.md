@@ -235,19 +235,8 @@ a heart-shaped hole is what's left when love goes unreturned: the space where so
 #overpaint #digitalpainting #processvideo #newmedia #aiart
 ```
 
-### IG16 · reach (Thu Dec 17, Buffer) — replaces the gift (now the Dec 22 time-lapse reel)
-Link: https://titles.xyz/published/6d8b3dd7-b523-40a7-ba58-49a62877e96c
-File: `batch-2/ig16-reach.jpg` (Neon Dreamscape on Titles, Dec 2 2026; upscaled 896x1120 → 1080x1350).
-alt: Bold screen-print style image of a young child in silhouette, wearing a pink and blue argyle sweater, reaching up to hang an orange ornament on a teal Christmas tree full of orange, pink and blue baubles, against a hot pink background.
-```
-reach 🎄 (2026)
-
-stretching for the highest branch … made with my neon dreamscape model on @titlesxyz
-
-published on @titlesxyz (link in bio)
-
-#neondreamscape #generativeart #newmedia #digitalart #holidayart
-```
+### IG16 · the gift (Thu Dec 17, Buffer · scheduled)
+File: `batch-2/ig16-the-gift.jpg`. Caption as scheduled in Buffer.
 
 ### IG17 · red rings (Fri Dec 18, Buffer · schedule once an IG slot opens)
 File: `batch-2/ig17-red-rings.jpg` (traditional collage, re-saved clean, no AI metadata).
@@ -455,4 +444,19 @@ tiny footprints, a sunrise, and two strawberry smiles … a little reminder, pie
 hand-cut + torn paper collage
 
 #analogcollage #handcutcollage #papercollage #collageart #collageartist
+```
+
+
+### IG21 · reel (Sierra posts) · reach (Tue Dec 22) — replaces warm toes
+Link: https://titles.xyz/published/6d8b3dd7-b523-40a7-ba58-49a62877e96c
+File: `batch-2/ig21-reach.jpg (cover)` (Neon Dreamscape on Titles, Dec 2 2026; upscaled 896x1120 → 1080x1350).
+alt: Bold screen-print style image of a young child in silhouette, wearing a pink and blue argyle sweater, reaching up to hang an orange ornament on a teal Christmas tree full of orange, pink and blue baubles, against a hot pink background.
+```
+reach 🎄 (2026)
+
+stretching for the highest branch … made with my neon dreamscape model on @titlesxyz
+
+published on @titlesxyz (link in bio)
+
+#neondreamscape #generativeart #newmedia #digitalart #holidayart
 ```

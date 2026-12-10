@@ -50,9 +50,9 @@ The X article ("everything i built while i was offline") is posted by hand on X,
 | Mon Dec 14 | IG13 add another | Buffer |
 | Tue Dec 15 | IG14 knock knock | Buffer |
 | Wed Dec 16 | IG15 heart-shaped hole (reel, infinite painter time-lapse) | Sierra |
-| Thu Dec 17 | IG16 reach (gen art) — replaces the gift | Buffer |
+| Thu Dec 17 | IG16 the gift (gen art) | Buffer |
 | Fri Dec 18 | IG17 red rings (collage) | Buffer (scheduled) |
 | Sat Dec 19 | IG18 play time (reel, juujuuSCRIBBLE time-lapse) | Sierra |
 | Sun Dec 20 | IG19 all is bright (gen art) | Buffer (scheduled) |
 | Mon Dec 21 | IG20 support your little one (collage) | Buffer |
-| Tue Dec 22 | IG21 the gift (reel, time-lapse of making it) — replaces warm toes (no reel spot left before Christmas; date TBD) | Sierra |
+| Tue Dec 22 | IG21 reach (reel) — replaces warm toes (no reel spot left before Christmas; date TBD) | Sierra |

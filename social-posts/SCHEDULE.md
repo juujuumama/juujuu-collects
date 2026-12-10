@@ -57,9 +57,9 @@ The X article ("everything i built while i was offline") is posted by hand on X,
 | Sat Dec 19 | IG18 play time (reel, juujuuSCRIBBLE time-lapse) | Sierra |
 | Sun Dec 20 | IG19 little tree (gen art, midjourney v9 + juujuuSCRIBBLE) | Buffer (scheduled) |
 | Mon Dec 21 | IG20 support your little one (collage) | Buffer |
-| Tue Dec 22 | IG21 reach (reel) — replaces warm toes (no reel spot left before Christmas; date TBD) | Sierra |
+| Tue Dec 22 | IG21 reach (reel) — replaces warm toes (moved to Dec 25) | Sierra |
 | Wed Dec 23 | IG22 holy tree-nity (gen art, moved from Dec 11) | Buffer (scheduled) |
 | Thu Dec 24 | IG23 hearts and crystals (collage, 2026) | Buffer (scheduled) |
-| Fri Dec 25 | IG24 christmasy reel (Sierra picking one) | Sierra |
+| Fri Dec 25 | IG24 warm toes (reel, Christmas Day) | Sierra |
 | Mon Dec 28 | IG27 reel: exhibition — MUST show Sierra's art in Philly or Tokyo | Sierra |
 | Thu Dec 31 | IG30 reel: exhibition (more shows) | Sierra |

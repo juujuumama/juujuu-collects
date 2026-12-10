@@ -460,3 +460,13 @@ published on @titlesxyz (link in bio)
 
 #neondreamscape #generativeart #newmedia #digitalart #holidayart
 ```
+
+### Artists Holiday exhibition (X + Bluesky) — approved
+Video: holiday wall at moments. gallery (cdn.sanity.io/files/38dww007/production/313b3e996018d2ffea8ccac7ee452b21aa56270a.mp4).
+Drafts X 6b19fe3b8cbf86efa75f069f / Bsky 6b19fe43a0eb7bdcb7f63657 → schedule Thu Dec 10 7pm once the 11am post frees a slot.
+
+### Exhibition works, one post each, leading up to Christmas (X + Bluesky) — DRAFT, awaiting approval
+- Tue Dec 22 11am: "𝔣𝔦𝔫𝔢 𝔬𝔯𝔫𝔞𝔪𝔢𝔫𝔱𝔰" (2026) 💎
+- Wed Dec 23 4pm: "𝕞𝕠𝕤𝕥 𝕨𝕠𝕟𝕕𝕖𝕣𝕗𝕦𝕝 𝕥𝕚𝕞𝕖" (2026) 🎁
+- Thu Dec 24 11am: "𝓽𝓱𝓮 𝓰𝓲𝓯𝓽" (2026) 🎄
+Second line on each: on view now in "artists holiday" by @moments_agency_ (Bluesky: moments. gallery)

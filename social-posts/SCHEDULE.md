@@ -28,7 +28,9 @@ Bluesky mirrors X exactly: same posts, same times (Sierra, Dec 4). The Bluesky-o
 | Sat Dec 19 | 🔒 black & white | A7 juju man 🟢 thread |
 | Sun Dec 20 | A8 safe neighborhood 🟢 thread | A9 hidden gem 🟢 thread |
 | Mon Dec 21 | N14 sales stats thank-you (image: news/images/n14-sales-stats.jpg; drafts in Buffer X 6b18b53e6c8b830c75e98b82 / Bsky 6b18b54703621d5071578651 (Bsky is a 2-post thread); schedule these, don't create new) | X4 merriment (Buffer, moved from Dec 10 7pm) |
-| Tue Dec 23 | 🔒 verdant | |
+| Tue Dec 22 | fine ornaments (exhibition work, draft) | |
+| Wed Dec 23 | 🔒 verdant | most wonderful time (exhibition work, draft) |
+| Thu Dec 24 | the gift (exhibition work, draft) | |
 
 The X article ("everything i built while i was offline") is posted by hand on X, suggested Fri Dec 4 at 10am. No scheduled post links to it. A2 harvesting likes is folded into N6.
 

@@ -20,7 +20,7 @@ Bluesky mirrors X exactly: same posts, same times (Sierra, Dec 4). The Bluesky-o
 | Fri Dec 11 | V2 💟 allowlist last call, thread (Buffer) | X5 black history (Buffer) + 7pm artists holiday exhibition video (Buffer, moved from Dec 10) |
 | Sat Dec 12 | C2 "k is for kiss" canvas 🟢 (Buffer) — replaces N9 open calls (dropped by Sierra) | X7 cookie village (moved up from Dec 16) (Buffer) |
 | Sun Dec 13 | 🔒 golden (Buffer) | A4 for your safety 🟢 thread (Buffer, moved from Dec 10; N11 wrap-up dropped by Sierra) |
-| Mon Dec 14 | V3 💟 allowlist minting open, thread (Buffer) | C1 "n is for nap" canvas 🟢 (drafts in Buffer X 6b17b229ee2d0d4882212d06 / Bsky 6b17b22d94f7f1d40f7f1593; schedule these, don't create new) — replaces A3 held in love (dropped by Sierra); **pending: playroom post** (starboy + basquiat dinosaur, drafts X 6b1aaccdba910e99380eb7dd / Bsky 6b1aaccfc25757311ffcfec5) waiting on Sierra: this slot or next opening |
+| Mon Dec 14 | V3 💟 allowlist minting open, thread (Buffer) | playroom post 🖼️ "starboy" + basquiat "untitled (dinosaur)" (Sierra approved; drafts in Buffer X 6b1aaccdba910e99380eb7dd / Bsky 6b1aaccfc25757311ffcfec5; schedule these at 4pm, don't create new) |
 | Tue Dec 15 | 10am V4 💟 launch, thread | 1pm X10 tezos tuesday: COZY |
 | Wed Dec 16 | 🔒 pink frequency | X12 article quote post (X only; Bluesky has no 4pm post) |
 | Thu Dec 17 | tezos tuesday COZY recap (to draft) | X9 for my head |
@@ -28,7 +28,7 @@ Bluesky mirrors X exactly: same posts, same times (Sierra, Dec 4). The Bluesky-o
 | Sat Dec 19 | 🔒 black & white | A7 juju man 🟢 thread |
 | Sun Dec 20 | A8 safe neighborhood 🟢 thread | A9 hidden gem 🟢 thread |
 | Mon Dec 21 | N14 sales stats thank-you (image: news/images/n14-sales-stats.jpg; drafts in Buffer X 6b18b53e6c8b830c75e98b82 / Bsky 6b18b54703621d5071578651 (Bsky is a 2-post thread); schedule these, don't create new) | X4 merriment (Buffer, moved from Dec 10 7pm) |
-| Tue Dec 22 | fine ornaments (exhibition work; drafts X 6b19ff458a8bf77e52d26de0 / Bsky 6b19ff478a8bf77e52d26de1; schedule these, don't create new) | |
+| Tue Dec 22 | fine ornaments (exhibition work; drafts X 6b19ff458a8bf77e52d26de0 / Bsky 6b19ff478a8bf77e52d26de1; schedule these, don't create new) | 4pm C1 "n is for nap" canvas 🟢 (moved from Dec 14 for the playroom post; drafts in Buffer X 6b17b229ee2d0d4882212d06 / Bsky 6b17b22d94f7f1d40f7f1593; schedule these, don't create new) |
 | Wed Dec 23 | 🔒 verdant | most wonderful time (exhibition work; drafts X 6b19ff498cbf86efa75f4de2 / Bsky 6b19ff4ccd9f69c76fc308cb; schedule these, don't create new) |
 | Thu Dec 24 | the gift (exhibition work; drafts X 6b19ff4e8cbf86efa75f4dec / Bsky 6b19ff50cea6b783f0d3d021; schedule these, don't create new) | |
 

@@ -16,6 +16,7 @@ Prices and editions were checked on Dec 1, 2026 (objkt API and SuperRare profile
 | a6-hand-off-hands-off.jpg | hand off // hands off | 2026 | SuperRare | 1/1 · 0.17 eth | https://superrare.com/artwork/eth/0x7E0F6BE08DC9406dd8B81eE90DA2451C8d1e8714/4 |
 | a7-juju-man.jpg | juju man | 2026 | objkt (sweetbones) | 1/1 · 50 tez | https://objkt.com/tokens/KT1UYwWw35cySNcxeMQLkWjFBZdf9xvpfXos/13 |
 | a8-safe-neighborhood.jpg | safe neighborhood | 2026 | SuperRare | 1/1 · 0.35 eth | https://superrare.com/artwork/eth/0x6cd37212D335A5F435107C6f028E6881092dD207/3 |
+| a10-firm-mattress.jpg | firm mattress | 2026 | objkt (collage studies pt2) | ed. of 3 · 2 left · 15 tez | https://objkt.com/tokens/KT1GffFLhdimLwS2A8AKd1tqyMxaP9Sg3LHY/13 |
 | a9-hidden-gem.jpg | hidden gem | 2026 | SuperRare | 1/1 · 0.25 eth | https://superrare.com/artwork/eth/0x986AB4ed6416422B2CF819E36bD35392133A263e/6 |
 
 Notes:
@@ -31,4 +32,5 @@ Notes:
 - **hand off // hands off:** A small child walks down a long hallway while many adult hands reach in from both sides to guide them.
 - **juju man:** A figure in a tall beaded cowrie-shell crown with a sheer veil, coral bead necklaces, and a patterned robe, against a teal sky with orange and gold clouds.
 - **safe neighborhood:** A suburban park path with families walking, framed by thick gray and white paint strokes, metal studs, and a silver jeweled skull.
+- **firm mattress:** Collage-style image of a woman in a green striped shirt asleep on a pink pillow under a coral blanket, nestled in a landscape of pink, purple and gray crystals with layered mountains and a glacier behind her.
 - **hidden gem:** Collage of a crumbling city street and river framed by bright cut-out gemstones and stars, with the cut-out words "hidden gem".

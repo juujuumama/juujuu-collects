@@ -16,7 +16,9 @@ thank you @tyspectives and @organicstonez for another incredible opportunity �
 all 3 editions of "pruning for the algo" (left) were collected. thank you @artmonochrome2, @chazwesley99 and the webbie team!
 
 "harvesting likes" (right), the 1/1 from the same show, is still available ↓""",
-"N7 nygilia": """💬 met up with fellow artist @nygi_xxv after her starlight drop to catch up and chat about art before she went off to marfa""",
+"N7 nygilia": """💬 recently met up with fellow artist @nygi_xxv after her starlight drop to catch up and chat about art before she went off to @artblocks_io marfa
+
+really grateful this crazy nft world connected us. getting to know nygi this year felt like reconnecting with a long lost family member""",
 "N9 open calls": """📨 applied to a bunch of open calls through @thehugart and @webbiesocialapp while i was offline 🤞🏽""",
 "N12 keef sale (beast)": """💎 "the beast wears my face" (2026) is now in the collection of @sjf_keef on @SuperRare
 

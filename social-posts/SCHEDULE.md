@@ -16,7 +16,7 @@ Bluesky mirrors X exactly: same posts, same times (Sierra, Dec 4). The Bluesky-o
 | Mon Dec 7 | X2 forever becoming 🟢 thread (recheck count) | N5 philly |
 | Tue Dec 8 | 10:30am A1 mountain 🟢 thread (time test) | 4:30pm N6 webbie social 🟢 thread (Buffer, time test) |
 | Wed Dec 9 | 🔒 blue hour (Buffer) | — (merriment moved to Thu 7pm; Sierra posted grandma tribute on X by hand, 2:52pm) |
-| Thu Dec 10 | 11am "a saint for me" (somber swap after grandma post; Buffer X 6b1ab2c1ba910e9938107d58 / Bsky 6b1ab2c3ba910e993810807d, link in reply) | 5pm A10 firm mattress (drafts X 6b1aaa2b10743a008f03018e / Bsky 6b1aaa2f10743a008f0301a4; schedule after 11am frees a slot) |
+| Thu Dec 10 | 11am "a saint for me" (somber swap after grandma post; Buffer X 6b1ab2c1ba910e9938107d58 / Bsky 6b1ab2c3ba910e993810807d, link in reply) | 5pm A10 firm mattress (Buffer, X 6b1aaa2b10743a008f03018e / Bsky 6b1aaa2f10743a008f0301a4; price re-checked 15 tez, 2 left) |
 | Fri Dec 11 | V2 💟 allowlist last call, thread (Buffer) | X5 black history (Buffer) + 7pm artists holiday exhibition video (Buffer, moved from Dec 10) |
 | Sat Dec 12 | C2 "k is for kiss" canvas 🟢 (Buffer) — replaces N9 open calls (dropped by Sierra) | X7 cookie village (moved up from Dec 16) (Buffer) |
 | Sun Dec 13 | 🔒 golden (Buffer) | A4 for your safety 🟢 thread (Buffer, moved from Dec 10; N11 wrap-up dropped by Sierra) |

@@ -447,18 +447,18 @@ hand-cut + torn paper collage
 ```
 
 
-### IG21 · reel (Sierra posts) · reach (Tue Dec 22) — replaces warm toes
+### IG21 · reel (Sierra posts) · reach (Tue Dec 22), time-lapse of making it — replaces warm toes
 Link: https://titles.xyz/published/6d8b3dd7-b523-40a7-ba58-49a62877e96c
 File: `batch-2/ig21-reach.jpg (cover)` (Neon Dreamscape on Titles, Dec 2 2026; upscaled 896x1120 → 1080x1350).
 alt: Bold screen-print style image of a young child in silhouette, wearing a pink and blue argyle sweater, reaching up to hang an orange ornament on a teal Christmas tree full of orange, pink and blue baubles, against a hot pink background.
 ```
 reach 🎄 (2026)
 
-stretching for the highest branch … made with my neon dreamscape model on @titlesxyz
+stretching for the highest branch … watch it come together: generated with my custom neon dreamscape model on @titlesxyz, then painted over with juujuuSCRIBBLE, a tool i built for adding writing and scribbles to my images ✍🏽
 
 published on @titlesxyz (link in bio)
 
-#neondreamscape #generativeart #newmedia #digitalart #holidayart
+#asemicwriting #neondreamscape #generativeart #timelapse #holidayart
 ```
 
 ### Artists Holiday exhibition (X + Bluesky) — approved

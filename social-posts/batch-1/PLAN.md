@@ -391,11 +391,11 @@ blind reveal · 20 tez ↓
 Reply: `https://drop.art/bm/3kGhJuFfZ2xwLVOqtqJMU7`
 
 ### X10 · Tezos Tuesday (COZY)
-278 characters, so it fits Bluesky. The card generator is `social-posts/tezos-tuesday/tt_card.py`: run `python3 tt_card.py <theme> <out.jpg> <art1> [art2]`.
+Trimmed Dec 11 to fit X's 280 limit ("holiday comfort" cut). The card generator is `social-posts/tezos-tuesday/tt_card.py`: run `python3 tt_card.py <theme> <out.jpg> <art1> [art2]`.
 ```
 happy #tezostuesday 💟
 
-this week's open call theme is "COZY" … show me art that feels like a warm blanket! fireplaces, soft lights, slow mornings, holiday comfort, whatever cozy looks like to you 🧦
+this week's open call theme is "COZY" … show me art that feels like a warm blanket! fireplaces, soft lights, slow mornings, whatever cozy looks like to you 🧦
 
 all mediums, styles, and artists are welcome!
 

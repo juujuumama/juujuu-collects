@@ -193,7 +193,12 @@
   ],
   "why": "pink that hums: soft neon, a wolf at rest, and a view that glows from the inside.",
   "today": "pink frequency",
-  "template": "tape"
+  "template": "tape",
+  "status": "drafted",
+  "buffer": {
+   "x": "6b1caa846424bceeb2f03239",
+   "bluesky": "6b1caa8c6424bceeb2f032ee"
+  }
  },
  {
   "no": 5,

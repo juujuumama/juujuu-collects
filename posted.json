@@ -52,5 +52,23 @@
   "title": "Winding up",
   "theme": "golden",
   "drafted": "2026-12-08"
+ },
+ "evm:0x4b806b0036ecc35c70c18600126ab510e2753d15:30": {
+  "artist": "Aoife O’Dwyer",
+  "title": "sintaria",
+  "theme": "pink frequency",
+  "drafted": "2026-12-12"
+ },
+ "evm:0x28aa49080b332805e5c1fecec92019fd5b3ff151:4": {
+  "artist": "Empress Trash",
+  "title": "Full Moon, Wolf Moon",
+  "theme": "pink frequency",
+  "drafted": "2026-12-12"
+ },
+ "evm:0x7ff5b865e49491e7d0eec92bca486855bc5c86db:5": {
+  "artist": "sebacestaro",
+  "title": "New Lands",
+  "theme": "pink frequency",
+  "drafted": "2026-12-12"
  }
 }

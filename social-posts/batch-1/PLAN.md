@@ -480,3 +480,5 @@ hand-cut + torn paper collage
 
 #analogcollage #handcutcollage #papercollage #collageart #collageartist
 ```
+
+- X free plan: posts must be 280 characters or less (emojis count as 2). Check every X caption; Bluesky allows 300.

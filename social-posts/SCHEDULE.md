@@ -3,6 +3,8 @@
 Status: working draft. Nothing is scheduled in Buffer yet. The free plan holds 10 queued posts per channel, so drafts go in waves.
 
 ## X + Bluesky
+
+**Slot hold for SuperRare posts:** the Dec 13 daily fill must leave 1 open slot on X and Bluesky for SR1 male gaze (scheduled Mon Dec 14 9:45am), and the Dec 16 daily fill must leave 1 on each for SR2 starboy (Thu Dec 17 9:45am).
 Bluesky mirrors X exactly: same posts, same times (Sierra, Dec 4). The Bluesky-only site + tools post is saved for later. "thread" = first post is text + image, reply carries the link.
 🔒 = juujuu collects (every 3–4 days) · 🟢 = for sale · 💟 = vow to remember
 
@@ -22,8 +24,8 @@ Bluesky mirrors X exactly: same posts, same times (Sierra, Dec 4). The Bluesky-o
 | Sun Dec 13 | 🔒 golden (Buffer) | A4 for your safety 🟢 thread (Buffer, moved from Dec 10; N11 wrap-up dropped by Sierra) |
 | Mon Dec 14 | V3 💟 allowlist minting open, thread (Buffer) · 1pm SR1 "male gaze" 🟢 SuperRare thread (goes live 9:30am; copy approved Dec 12; check price on the artwork page before scheduling) | playroom post 🖼️ "starboy" + basquiat "untitled (dinosaur)" (Sierra approved; Buffer, 4pm, X 6b1aaccdba910e99380eb7dd / Bsky 6b1aaccfc25757311ffcfec5) |
 | Tue Dec 15 | 10am V4 💟 launch, thread (Buffer X 6b1caa30f30f22d7069e16f4 / Bsky 6b1caa4aeb81417f37e3f1d9; price re-checked Dec 11: 20 tez, 0/30 sold) | 1pm X10 tezos tuesday: COZY (Buffer X 6b1caa4ce4127730e136535b / Bsky 6b1caa4e669944ad5fab432a) |
-| Wed Dec 16 | 🔒 pink frequency (Buffer X 6b1caa846424bceeb2f03239 / Bsky 6b1caa8c6424bceeb2f032ee) | X12 article quote post (X only; Bluesky has no 4pm post) |
-| Thu Dec 17 | tezos tuesday COZY recap (to draft) · 1pm SR2 "starboy" 🟢 SuperRare thread (goes live 9:30am; copy approved Dec 12; check price before scheduling) | X9 for my head |
+| Wed Dec 16 | 🔒 pink frequency (Buffer X 6b1caa846424bceeb2f03239 / Bsky 6b1caa8c6424bceeb2f032ee) | X12 article quote post (X only; Bluesky has no 4pm post; Buffer X 6b1de2035764005428479ce4) |
+| Thu Dec 17 | tezos tuesday COZY recap (to draft) · 1pm SR2 "starboy" 🟢 SuperRare thread (goes live 9:30am; copy approved Dec 12; check price before scheduling) | X9 for my head (Bsky scheduled 6b1de20dbee0e9daaead19e0; X still to schedule) |
 | Fri Dec 18 | A5 heart-shaped hole 🟢 thread | A6 hand off // hands off 🟢 thread |
 | Sat Dec 19 | 🔒 black & white | A7 juju man 🟢 thread |
 | Sun Dec 20 | A8 safe neighborhood 🟢 thread | A9 hidden gem 🟢 thread |

@@ -27,7 +27,7 @@ Bluesky mirrors X exactly: same posts, same times (Sierra, Dec 4). The Bluesky-o
 | Wed Dec 16 | 🔒 pink frequency (Buffer X 6b1caa846424bceeb2f03239 / Bsky 6b1caa8c6424bceeb2f032ee) | X12 article quote post (X only; Bluesky has no 4pm post; Buffer X 6b1de2035764005428479ce4) |
 | Thu Dec 17 | tezos tuesday COZY recap (to draft) · 1pm SR2 "starboy" 🟢 SuperRare thread (goes live 9:30am; copy approved Dec 12; check price before scheduling) | X9 for my head (Bsky scheduled 6b1de20dbee0e9daaead19e0; X still to schedule) |
 | Fri Dec 18 | A5 heart-shaped hole 🟢 thread | A6 hand off // hands off 🟢 thread |
-| Sat Dec 19 | 🔒 black & white | A7 juju man 🟢 thread |
+| Sat Dec 19 | 🔒 black & white | A11 "chosen by the cabal" 🟢 Transient thread (replaces A7 juju man, swapped by Sierra Dec 12 to focus on ETH works; copy needs her OK) |
 | Sun Dec 20 | A8 safe neighborhood 🟢 thread | A9 hidden gem 🟢 thread |
 | Mon Dec 21 | N14 sales stats thank-you (image: news/images/n14-sales-stats.jpg; drafts in Buffer X 6b18b53e6c8b830c75e98b82 / Bsky 6b18b54703621d5071578651 (Bsky is a 2-post thread); schedule these, don't create new) | X4 merriment (Buffer, moved from Dec 10 7pm) |
 | Tue Dec 22 | fine ornaments (exhibition work; drafts X 6b19ff458a8bf77e52d26de0 / Bsky 6b19ff478a8bf77e52d26de1; schedule these, don't create new) | 4pm N7 nygilia (moved from Dec 10; drafts in Buffer X 6b155e6f1c202fc1dc8bdf69 / Bsky 6b155e776f7991d6c54ad7bc; schedule these, don't create new) |

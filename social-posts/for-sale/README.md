@@ -18,6 +18,7 @@ Prices and editions were checked on Dec 1, 2026 (objkt API and SuperRare profile
 | a8-safe-neighborhood.jpg | safe neighborhood | 2026 | SuperRare | 1/1 · 0.35 eth | https://superrare.com/artwork/eth/0x6cd37212D335A5F435107C6f028E6881092dD207/3 |
 | a10-firm-mattress.jpg | firm mattress | 2026 | objkt (collage studies pt2) | ed. of 3 · 2 left · 15 tez | https://objkt.com/tokens/KT1GffFLhdimLwS2A8AKd1tqyMxaP9Sg3LHY/13 |
 | a11-chosen-by-the-cabal.jpg | chosen by the cabal | 2026 | Transient (juujuumama one of one for transient) | 1/1 · 0.1 eth reserve (24h auction starts on first bid) | https://www.transient.xyz/nfts/ethereum/0xda3317769d3fb46ac52943d7f2745e08c9eb98b4/4 |
+| a12-flock-city.jpg | flock city | 2026 | SuperRare (distortion studies v2; animated GIF, still frame at 0.8s) | 1/1 · 0.17 eth | https://superrare.com/artwork/eth/0x7E0F6BE08DC9406dd8B81eE90DA2451C8d1e8714/3 |
 | a9-hidden-gem.jpg | hidden gem | 2026 | SuperRare | 1/1 · 0.25 eth | https://superrare.com/artwork/eth/0x986AB4ed6416422B2CF819E36bD35392133A263e/6 |
 
 Notes:
@@ -35,6 +36,7 @@ Notes:
 - **safe neighborhood:** A suburban park path with families walking, framed by thick gray and white paint strokes, metal studs, and a silver jeweled skull.
 - **firm mattress:** Collage-style image of a woman in a green striped shirt asleep on a pink pillow under a coral blanket, nestled in a landscape of pink, purple and gray crystals with layered mountains and a glacier behind her.
 - **chosen by the cabal:** Neon collage of a giant pink and green market chart rising like a mountain, its peak pinched by a glittering jeweled hand reaching down from a starry lavender sky, above a crowd of women holding up landscape paintings among crystals, flowers and hanging vines.
+- **flock city:** Glitched pink and blue suburban street at dusk: rows of identical houses and tall poles topped with surveillance cameras with red lights, people walking on the sidewalk, a dark tree on the right.
 - **hidden gem:** Collage of a crumbling city street and river framed by bright cut-out gemstones and stars, with the cut-out words "hidden gem".
 
 ## SuperRare drops (Dec 2026), copy approved by Sierra Dec 12

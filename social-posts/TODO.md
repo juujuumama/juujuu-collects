@@ -3,7 +3,7 @@
 The 8:12am morning reminder reads this file and includes open items. Check items off (or ask Claude to) when done.
 
 ## Open
-- [ ] **Pick Instagram posts for Dec 26–Jan 1 (do Sun Dec 13).** Gen art Dec 26, Dec 29, Jan 1 (fireworks / new year works for Dec 29 + Jan 1); collage Dec 27, Dec 30 (sparkly / gold / new beginnings, or a canvas print). Send Claude the images for captions. Remind Sierra in the Dec 13 morning reminder.
+- [ ] **Pick Instagram posts for Dec 26–Jan 1 (Sierra: Mon Dec 14 or Tue Dec 15).** Gen art Dec 26, Dec 29, Jan 1 (fireworks / new year works for Dec 29 + Jan 1); collage Dec 27, Dec 30 (sparkly / gold / new beginnings, or a canvas print). Send Claude the images for captions. Remind Sierra in the Dec 13 morning reminder.
 - [ ] **SuperRare listings: "starboy" + "male gaze"** (minted Dec 12). When each is listed, tell Claude (pages: starboy https://superrare.com/artwork/eth/0x605b8227230ADd5dA50fbEBE6A872785BB3ae86C/4, male gaze .../3; not listed as of Dec 12, offers only); Claude drafts a for-sale thread (image + text, link in reply) for X and Bluesky and fits it into the schedule.
 - [ ] **Christmas Day reel (IG24, Fri Dec 25): warm toes.** Caption is in batch-1/PLAN.md (IG9).
 - [ ] **⚠️ Exhibition reels start Mon Dec 28 (IG27): show your art in Philly or Tokyo.** Then Thu Dec 31 (IG30) another exhibition reel. (Sierra asked not to let her forget.)

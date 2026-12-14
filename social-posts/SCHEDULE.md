@@ -34,6 +34,7 @@ Bluesky mirrors X exactly: same posts, same times (Sierra, Dec 4). The Bluesky-o
 | Wed Dec 23 | 🔒 verdant | most wonderful time (exhibition work; drafts X 6b19ff498cbf86efa75f4de2 / Bsky 6b19ff4ccd9f69c76fc308cb; schedule these, don't create new) |
 | Thu Dec 24 | the gift (exhibition work; drafts X 6b19ff4e8cbf86efa75f4dec / Bsky 6b19ff50cea6b783f0d3d021; schedule these, don't create new) | 4pm C1 "n is for nap" canvas 🟢 (moved from Dec 14, then Dec 22; drafts in Buffer X 6b17b229ee2d0d4882212d06 / Bsky 6b17b22d94f7f1d40f7f1593; schedule these, don't create new) |
 | Fri Dec 25 | | 4pm X7 cookie village (pushed from Dec 12 for human pillow; drafts in Buffer X 6b18b4e094ff6218562c238b / Bsky 6b18b4fb03621d5071576655; schedule these, don't create new) |
+| Sat Dec 26 | | 4pm A12 "flock city" 🟢 SuperRare thread (Sierra approved Dec 14; copy in for-sale/README.md; re-check price) |
 
 The X article ("everything i built while i was offline") is posted by hand on X, suggested Fri Dec 4 at 10am. No scheduled post links to it. A2 harvesting likes is folded into N6.
 

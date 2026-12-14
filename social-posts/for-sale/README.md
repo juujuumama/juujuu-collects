@@ -39,6 +39,15 @@ Notes:
 - **flock city:** Glitched pink and blue suburban street at dusk: rows of identical houses and tall poles topped with surveillance cameras with red lights, people walking on the sidewalk, a dark tree on the right.
 - **hidden gem:** Collage of a crumbling city street and river framed by bright cut-out gemstones and stars, with the cut-out words "hidden gem".
 
+## flock city copy (Sat Dec 26 4pm; slot approved by Sierra Dec 14). Bluesky: "superrare". Link in reply.
+```
+"flock city" (2026)
+
+more than 100,000 flock surveillance cameras across the u.s. you just drive down a road and become part of the system.
+
+1/1 · 0.17 eth · still available on @SuperRare ↓
+```
+
 ## SuperRare drops (Dec 2026), copy approved by Sierra Dec 12
 Fill [price] from the artwork page right before scheduling. Bluesky: "@SuperRare" → "superrare". Link goes in the reply.
 - SR1 male gaze, live Mon Dec 14 9:30am, post 1pm: https://superrare.com/artwork/eth/0x605b8227230ADd5dA50fbEBE6A872785BB3ae86C/3

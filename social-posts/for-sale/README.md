@@ -68,14 +68,12 @@ the scribbles covering her are the projections, expectations and labels layered 
 new 1/1 artwork on @SuperRare ↓
 ```
 alt: A woman's figure covered head to toe in dense looping asemic handwriting, standing against a wall of torn vintage magazine pictures of staring eyes and men's faces, in pink, red and lavender.
-- SR2 starboy, live Thu Dec 17 9:30am, post 1pm: https://superrare.com/artwork/eth/0x605b8227230ADd5dA50fbEBE6A872785BB3ae86C/4
+- SR2 starboy (same format as male gaze per Sierra Dec 14: no price, no tools line), live Thu Dec 17 9:30am, post 1pm: https://superrare.com/artwork/eth/0x605b8227230ADd5dA50fbEBE6A872785BB3ae86C/4
 ```
 "starboy" (2026)
 
 my son pulled the star off his felt christmas tree and put it on his own head. a toddler deciding he's the star of the house ⭐
 
-midjourney v8.2 + juujuuSCRIBBLE ✍🏽
-
-1/1 · [price] eth · on @SuperRare ↓
+new 1/1 artwork on @SuperRare ↓
 ```
 alt: A boy with curly hair and a red face looks up, wearing a teal and orange striped sweater, a big yellow star behind his head, on a blue background covered in green handwritten scribbles.

@@ -482,3 +482,16 @@ hand-cut + torn paper collage
 ```
 
 - X free plan: posts must be 280 characters or less (emojis count as 2). Check every X caption; Bluesky allows 300.
+
+### IG26 · ancestral ground (Sun Dec 27, Buffer · draft, awaiting Sierra's OK)
+File: `batch-2/ig26-ancestral-ground.jpg` (padded to 4:5 with white). Source: juujuumama.art/project/traditional-artwork. 8 × 5 in, analog collage made with discarded magazines; private collection.
+alt: Collage of a man in traditional regalia, a beaded sash, shell necklace, buckskin leggings and moccasins, holding a carved club and a painted turtle shell rattle with a feather fan, striding over an aerial view of autumn forest and mountains under a moss-draped oak against a peach sky, with the words "ancestral ground."
+```
+ancestral ground ✂️ (2026)
+
+striding over autumn mountains beneath a moss-draped oak … my last analog collage of the year, pieced together from discarded magazines.
+
+hand-cut + torn paper collage
+
+#analogcollage #handcutcollage #papercollage #collageart #collageartist
+```

@@ -66,5 +66,6 @@ The X article ("everything i built while i was offline") is posted by hand on X,
 | Thu Dec 24 | IG23 hearts and crystals (collage, 2026) | Buffer (scheduled) |
 | Fri Dec 25 | IG24 warm toes (reel, Christmas Day) | Sierra |
 | Sat Dec 26 | IG25 crystal republic (gen art, ai design awards finalist carousel, tag @ai.designawards; Buffer 6b206579ac21d036a8bec057) | Buffer (scheduled) |
+| Sun Dec 27 | IG26 ancestral ground (collage, last analog collage of 2026; caption awaiting Sierra's OK) | Buffer |
 | Mon Dec 28 | IG27 reel: exhibition — MUST show Sierra's art in Philly or Tokyo | Sierra |
 | Thu Dec 31 | IG30 reel: exhibition (more shows) | Sierra |

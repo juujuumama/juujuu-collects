@@ -175,6 +175,13 @@
    "title": "crystal republic",
    "type": "gen",
    "image": "news/images/crystal-republic-2.jpg"
+  },
+  {
+   "n": 26,
+   "date": "2026-12-27",
+   "title": "ancestral ground",
+   "type": "collage",
+   "image": "batch-2/ig26-ancestral-ground.jpg"
   }
  ]
 }

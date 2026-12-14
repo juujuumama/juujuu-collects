@@ -65,5 +65,6 @@ The X article ("everything i built while i was offline") is posted by hand on X,
 | Wed Dec 23 | IG22 holy tree-nity (gen art, moved from Dec 11) | Buffer (scheduled) |
 | Thu Dec 24 | IG23 hearts and crystals (collage, 2026) | Buffer (scheduled) |
 | Fri Dec 25 | IG24 warm toes (reel, Christmas Day) | Sierra |
+| Sat Dec 26 | IG25 crystal republic (gen art, ai design awards finalist carousel, tag @ai.designawards; caption waiting on Sierra) | Buffer |
 | Mon Dec 28 | IG27 reel: exhibition — MUST show Sierra's art in Philly or Tokyo | Sierra |
 | Thu Dec 31 | IG30 reel: exhibition (more shows) | Sierra |

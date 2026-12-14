@@ -39,11 +39,11 @@ Notes:
 - **flock city:** Glitched pink and blue suburban street at dusk: rows of identical houses and tall poles topped with surveillance cameras with red lights, people walking on the sidewalk, a dark tree on the right.
 - **hidden gem:** Collage of a crumbling city street and river framed by bright cut-out gemstones and stars, with the cut-out words "hidden gem".
 
-## chosen by the cabal copy (Sat Dec 19 4pm; approved by Sierra Dec 14). Bluesky: "@transientxyz" → "transient". Link in reply.
+## chosen by the cabal copy (Sat Dec 19 4pm; approved by Sierra Dec 14). Bluesky: "@TransientLabs" → "transient". Link in reply.
 ```
 "chosen by the cabal" (2026)
 
-1/1 with 0.1 eth reserve · still available on @transientxyz ↓
+1/1 with 0.1 eth reserve · still available on @TransientLabs ↓
 ```
 
 ## flock city copy (Sat Dec 26 4pm; slot approved by Sierra Dec 14). Bluesky: "superrare". Link in reply.

@@ -78,5 +78,9 @@
   "jmv": {
     "x": "JACOBJMV",
     "note": "collector (Transient @JMV); given by sierra Dec 15"
+  },
+  "pengwinpants": {
+    "x": "pengwinpants",
+    "note": "collector (worth it); given by sierra Dec 15"
   }
 }

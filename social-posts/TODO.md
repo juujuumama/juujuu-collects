@@ -9,11 +9,11 @@ The 8:12am morning reminder reads this file and includes open items. Check items
 - [ ] **⚠️ Exhibition reels start Mon Dec 28 (IG27): show your art in Philly or Tokyo.** Then Thu Dec 31 (IG30) another exhibition reel. (Sierra asked not to let her forget.)
 - [ ] **Instagram reel: exhibitions + sales recap.** Summit photos from Tokyo, other live exhibition photos (Philly / Root 2 Fruit, Marfa / Art Blocks, Moments of the Unknown NYC) and the works that sold (SuperRare: system agents, overstimulation, the beast wears my face). Sierra edits it with music. Slots: IG27 Mon Dec 28 and IG30 Thu Dec 31. Images to pull from: `news/images/`.
 - [ ] **COZY recap numbers** (replies + works collected) by Thu Dec 17.
-- [ ] Re-download SCRIBBLE time-lapse at 15/30 s for music: most wonderful time (reel Sun Dec 13).
 - [ ] **Canvas prints on Instagram.** Post "n is for nap" and "k is for kiss" (mockup + art carousel, same captions + hashtags) in free IG spots after the planned grid (after Dec 21). Images in social-posts/canvas/.
 - [ ] **Best posting times check (~Mon Dec 21).** Ask Claude to pull X, Bluesky and Instagram post metrics from Buffer and compare 11am vs 4pm/5pm posts (and the Tue Dec 8 test at 10:30am + 4:30pm; for IG, 11am vs any evening tests), then adjust the time slots.
 
 ## Done
+- [x] Most wonderful time reel (Sierra posted, Dec 13)
 - [x] LinkedIn MoDDA advisory council post (Sierra posted, Dec 12)
 - [x] IG20 collage: support your little one, scheduled Mon Dec 21
 - [x] Dec 23 gen art + Dec 24 collage picked (holy tree-nity, hearts and crystals)

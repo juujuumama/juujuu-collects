@@ -8,3 +8,12 @@ a sci-fi world where gemstones become architecture and black life is imagined th
 see it at the winners exhibition in barcelona, march 2027 ↓
 ```
 Reply: https://designaward.ai/submissions/the-crystal-republic-2/
+Reply (updated Dec 15, with certificate image news/images/crystal-republic-finalist-certificate.jpg):
+```
+finalist · sci-fi & fantasy
+
+submission: https://designaward.ai/submissions/the-crystal-republic-2/
+
+full series on @objktcom: https://objkt.com/collections/KT1HS2ARf3rQSqDdWhuZd4hXfnKgE9a17NA5
+```
+(Bluesky: "objkt" instead of @objktcom)

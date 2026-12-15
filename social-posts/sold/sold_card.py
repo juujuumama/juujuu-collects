@@ -1,6 +1,6 @@
 """'collected' card for a sale thank-you post.
 
-python3 sold_card.py <art.jpg> <title> <year> <status line> <platform> <out.jpg>
+python3 sold_card.py <art.jpg> <title> <year> <status line> <platform> <out.jpg> [headline, default "collected"; use "sold out" for sell-outs]
   status line e.g. "1 of 3 left · 0.005 eth" or "sold out"
 The post text only thanks the collector; the card carries the facts.
 """
@@ -14,7 +14,7 @@ from templates import F, grain, shadow_paste, rotate, tape
 W, H = 2400, 1500
 BG, INK, DIM, PINK = (16, 16, 15), (236, 232, 224), (128, 124, 117), (236, 150, 190)
 
-def card(art_path, title, year, status, platform, out):
+def card(art_path, title, year, status, platform, out, headline="collected"):
     rng = np.random.default_rng(len(title) * 7 + 3)
     c = grain((W, H), BG, 4, seed=11).convert("RGBA"); d = ImageDraw.Draw(c)
     art = Image.open(art_path).convert("RGB")
@@ -26,7 +26,7 @@ def card(art_path, title, year, status, platform, out):
     for tx, ang in ((x - 34, 38 + rng.uniform(-6, 6)), (x + art.width - 120, -38 + rng.uniform(-6, 6))):
         c.alpha_composite(rotate(tape(160, 48, rng), ang), (int(tx), y - 24))
     X = 1420
-    d.text((X, 430), "collected", font=F("inter", 96), fill=INK)
+    d.text((X, 430), headline, font=F("inter", 96), fill=INK)
     d.text((X + 4, 548), "thank you", font=F("serif-i", 56), fill=DIM)
     d.text((X, 730), f"“{title}”", font=F("serif-i", 84), fill=INK)
     d.text((X + 2, 838), f"({year})", font=F("type", 34), fill=DIM)
@@ -37,4 +37,4 @@ def card(art_path, title, year, status, platform, out):
     print(out)
 
 if __name__ == "__main__":
-    card(*sys.argv[1:7])
+    card(*sys.argv[1:8])

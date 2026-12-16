@@ -3,7 +3,7 @@
 Proposed: Sat Dec 19, 1pm, X + Bluesky. 3 images on post 1: cozy-sierra-1.jpg, cozy-sierra-2.jpg, cozy-itan-1.jpg.
 Made with `recap_card.py` (order set by hand: warm/bright, then cool/dark/grey; ìtàn warm → cool).
 Collects pulled from objkt: Sierra tz2VwR…4rNT (18), ìtàn vault tz1Vg5…6PQnD (6), Dec 15 1pm – Dec 16 8:10am ET.
-Handles come from the artists' objkt profiles, so Sierra should confirm them. No X handle linked: shimsa_art, peterwonderart.
+Handles come from the artists' objkt profiles, so Sierra should confirm them. Sierra confirmed Dec 16: @shimsa_art, @peterwonderart, @Chidimmpaints, @yamadazhn. Still unconfirmed: @natariaaa (YAMARI).
 
 ## X (thread)
 1.
@@ -18,13 +18,13 @@ thank you to every artist who shared their work, your replies felt like a warm b
 ```
 collected for me:
 
-@speakingtomato @FerCaggianoArt shimsa_art @DestinedDe85171 @MartaTimmer @natariaaa @aldienyunyu @RaziyeMhmd @proyecto_ensayo @Malahat_studio @PrettyDemon07 @roygallery @hsn_av @AntrumArtSpace @growthrev @yamadazhn @janisour33 @ArtByMinaa
+@speakingtomato @FerCaggianoArt @shimsa_art @DestinedDe85171 @MartaTimmer @natariaaa @aldienyunyu @RaziyeMhmd @proyecto_ensayo @Malahat_studio @PrettyDemon07 @roygallery @hsn_av @AntrumArtSpace @growthrev @yamadazhn @janisour33 @ArtByMinaa
 ```
 3.
 ```
 collected for the ìtàn vault:
 
-@Ab_jhaleel @Mo_Rufy @remixitphotos @Duye_eth peterwonderart @Chidimmpaints
+@Ab_jhaleel @Mo_Rufy @remixitphotos @Duye_eth @peterwonderart @Chidimmpaints
 
 see you next tuesday 💟
 ```

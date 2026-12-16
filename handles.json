@@ -90,5 +90,21 @@
   "megantroglio": {
     "x": "megantroglio",
     "note": "collector (vow to remember, choose the day you'll have); X link from sierra Dec 15"
+  },
+  "shimsa_art": {
+    "x": "shimsa_art",
+    "note": "artist (COZY); confirmed by sierra Dec 16"
+  },
+  "peterwonderart": {
+    "x": "peterwonderart",
+    "note": "artist (COZY, ìtàn vault); confirmed by sierra Dec 16"
+  },
+  "chidimmapaints": {
+    "x": "Chidimmpaints",
+    "note": "artist (COZY, ìtàn vault); confirmed by sierra Dec 16"
+  },
+  "yamada": {
+    "x": "yamadazhn",
+    "note": "artist (COZY, \"overlap\"); confirmed by sierra Dec 16"
   }
 }

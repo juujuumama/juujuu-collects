@@ -1,7 +1,7 @@
 """'collected' card for several works from one series (same look as sold_card.py).
 
 python3 sold_multi.py <out.jpg> <series> <status line> <platform> <headline> <art1> <title1> [<art2> <title2> ...]
-Up to 4 works, shown as a 2x2 grid of taped prints on the left; text on the right.
+Up to 4 works as a 2x2 grid (5-6 works: 3 across, last row centered) of taped prints on the left; text on the right.
 """
 import sys, os
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -17,17 +17,20 @@ BG, INK, DIM, PINK = (16, 16, 15), (236, 232, 224), (128, 124, 117), (236, 150, 
 def card(out, series, status, platform, headline, works):
     rng = np.random.default_rng(len(series) * 7 + len(works))
     c = grain((W, H), BG, 4, seed=11).convert("RGBA")
-    cols = 2 if len(works) > 1 else 1
-    rows = (len(works) + cols - 1) // cols
-    cw, ch = 520, 600                     # cell size for each print (art box), label below
-    gapx, gapy, label = 70, 40, 70
+    n = len(works)
+    cols = 3 if n > 4 else (2 if n > 1 else 1)
+    rows = (n + cols - 1) // cols
+    cw, ch = (380, 505) if cols == 3 else (520, 600)   # cell size for each print (art box), label below
+    gapx, gapy, label = (50, 60, 70) if cols == 3 else (70, 40, 70)
     gw = cols * cw + (cols - 1) * gapx
     gh = rows * (ch + label) + (rows - 1) * gapy
     x0, y0 = 150 + (1220 - gw) // 2, (H - gh) // 2 + 10
     d = ImageDraw.Draw(c)
     for i, (path, title) in enumerate(works):
         r, k = divmod(i, cols)
-        cx, cy = x0 + k * (cw + gapx), y0 + r * (ch + label + gapy)
+        inrow = min(cols, n - r * cols)
+        cx = x0 + (cols - inrow) * (cw + gapx) // 2 + k * (cw + gapx)
+        cy = y0 + r * (ch + label + gapy)
         art = Image.open(path).convert("RGB")
         s = min(cw / art.width, ch / art.height)
         art = art.resize((int(art.width * s), int(art.height * s)), Image.LANCZOS).convert("RGBA")

@@ -3,7 +3,7 @@
 The 8:12am morning reminder reads this file and includes open items. Check items off (or ask Claude to) when done.
 
 ## Open
-- **COZY tezos tuesday recap: approve cards + thread** (made Dec 16: 24 collected, 18 Sierra + 6 ìtàn; tezos-tuesday/recap/cozy-recap.md). Sierra to confirm handles (esp. @Chidimmpaints, @natariaaa; shimsa_art + peterwonderart untagged) and the day (suggested Sat Dec 19 1pm).
+- ~~**COZY tezos tuesday recap**~~ done Dec 16: approved; scheduled Thu Dec 17 11am (X 6b2292b414a35227cc727c23 / Bsky 6b22bb9fce6c0d4226a6346c).
 - **X12 article quote post** ("in case you missed it: tools i built…", X draft 6b1de2035764005428479ce4) moved off Wed Dec 16 to make room for the choose the day thank-you; find it a new day.
 - [ ] **Pick Instagram posts for Dec 29–Jan 1 (Dec 26 crystal republic + Dec 27 ancestral ground done).** Gen art Dec 26, Dec 29, Jan 1 (fireworks / new year works for Dec 29 + Jan 1); collage Dec 27, Dec 30 (sparkly / gold / new beginnings, or a canvas print). Send Claude the images for captions. Remind Sierra in the Dec 13 morning reminder.
 - [ ] **SuperRare listing: "starboy"** (male gaze listed Dec 14 and SOLD Dec 15 to keef, 0.25 eth). (minted Dec 12). When each is listed, tell Claude (pages: starboy https://superrare.com/artwork/eth/0x605b8227230ADd5dA50fbEBE6A872785BB3ae86C/4, male gaze .../3; not listed as of Dec 12, offers only); Claude drafts a for-sale thread (image + text, link in reply) for X and Bluesky and fits it into the schedule.

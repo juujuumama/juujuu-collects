@@ -114,5 +114,13 @@
   "radchenkomatt": {
     "x": "radchenkomatt",
     "note": "collector (mRad03), confirmed by sierra Dec 16"
+  },
+  "punketo": {
+    "x": "punketo_eth",
+    "note": "collector (Punketo), confirmed by sierra Dec 16"
+  },
+  "oinky": {
+    "x": null,
+    "note": "collector, no X (sierra Dec 16); use plain 'oinky'"
   }
 }

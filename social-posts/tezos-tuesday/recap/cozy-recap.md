@@ -8,11 +8,11 @@ Handles come from the artists' objkt profiles, so Sierra should confirm them. Si
 ## X (thread)
 1.
 ```
-thank you to everyone who joined my #tezostuesday COZY open call 💟
+thank you everyone who joined my #tezostuesday COZY open call 💟
 
-it's been a while since my last one … i love it as a way to discover new artists and support the ones i already know
+it's been a while since my last one … i love it as a way to discover new artists and support ones i already know
 
-over 150 artworks came in and i collected 24: 18 for my personal collection + 6 for the ìtàn vault ↓
+over 150 artworks came in … i collected 18 for my personal collection + 6 for the ìtàn vault ↓
 ```
 2.
 ```
@@ -38,11 +38,11 @@ see you next tuesday 💟
 ## Bluesky (thread, plain names)
 1.
 ```
-thank you to everyone who joined my #tezostuesday COZY open call 💟
+thank you everyone who joined my #tezostuesday COZY open call 💟
 
-it's been a while since my last one … i love it as a way to discover new artists and support the ones i already know
+it's been a while since my last one … i love it as a way to discover new artists and support ones i already know
 
-over 150 artworks came in and i collected 24: 18 for my personal collection + 6 for the ìtàn vault ↓
+over 150 artworks came in … i collected 18 for my personal collection + 6 for the ìtàn vault ↓
 ```
 2.
 ```

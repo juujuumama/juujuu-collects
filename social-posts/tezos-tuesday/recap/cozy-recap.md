@@ -16,23 +16,17 @@ over 150 artworks came in … i collected 18 for my personal collection + 6 for 
 ```
 2.
 ```
-if your work wasn't collected this round, it's not a reflection of its quality.
-
-please keep entering the open calls, creating your art and sharing it 💟
-```
-3.
-```
 collected for my personal collection:
 
 @speakingtomato @FerCaggianoArt @shimsa_art @DestinedDe85171 @MartaTimmer @natariaaa @aldienyunyu @RaziyeMhmd @proyecto_ensayo @Malahat_studio @PrettyDemon07 @roygallery @hsn_av @AntrumArtSpace @growthrev @yamadazhn @janisour33 @ArtByMinaa
 ```
-4.
+3.
 ```
 collected for the ìtàn: west african artistry vault:
 
 @Ab_jhaleel @Mo_Rufy @remixitphotos @Duye_eth @peterwonderart @Chidimmpaints
 
-see you next tuesday 💟
+if your work wasn't collected this round, it's no reflection of its quality … keep entering, creating + sharing 💟
 ```
 
 ## Bluesky (thread, plain names)
@@ -46,17 +40,11 @@ over 150 artworks came in … i collected 18 for my personal collection + 6 for 
 ```
 2.
 ```
-if your work wasn't collected this round, it's not a reflection of its quality.
-
-please keep entering the open calls, creating your art and sharing it 💟
+collected for my personal collection: speakingtomato, fer caggiano, shimsa_art, destined death, marta timmer, yamari, dillin with art, raziyemhmd, nikomano, malahat mohebkhah, nahid, roya.b, hassan, antrumartspace, _growthrevolution, yamada, janis, artbymina
 ```
 3.
 ```
-collected for my personal collection: speakingtomato, fer caggiano, shimsa_art, destined death, marta timmer, yamari, dillin with art, raziyemhmd, nikomano, malahat mohebkhah, nahid, roya.b, hassan, antrumartspace, _growthrevolution, yamada, janis, artbymina
-```
-4.
-```
 collected for the ìtàn: west african artistry vault: abduljalil attahir, mo_rufy, remixitphotos, duye, peterwonderart, chidimmapaints
 
-see you next tuesday 💟
+if your work wasn't collected this round, it's no reflection of its quality … keep entering, creating + sharing 💟
 ```

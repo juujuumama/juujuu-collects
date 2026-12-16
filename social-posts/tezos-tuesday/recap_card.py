@@ -73,13 +73,17 @@ def card(theme, works, out, idx, total, kicker):
         ox = gx + (COLS - n_in_row) * (TILE + GAP) // 2
         x = ox + col * (TILE + GAP)
         y = top + r * (TILE + LABEL + GAP - 40)
-        art = cover(Image.open(wk["file"]), TILE, TILE)
-        fr = Image.new("RGBA", (TILE + 24, TILE + 24), (250, 247, 240, 255))
+        # whole artwork, no crop: fit inside the TILE box, centered, bottom-aligned to the label
+        src = Image.open(wk["file"]).convert("RGB")
+        s = min(TILE / src.width, TILE / src.height)
+        art = src.resize((max(1, int(src.width * s)), max(1, int(src.height * s))), Image.LANCZOS)
+        fr = Image.new("RGBA", (art.width + 24, art.height + 24), (250, 247, 240, 255))
         fr.paste(art, (12, 12))
-        deg = float(rng.uniform(-1.6, 1.6))
-        shadow_paste(c, rotate(fr, deg), (x - 12, y - 12), offset=(4, 8), blur=9, opacity=0.35)
+        ax, ay = x + (TILE - art.width) // 2, y + (TILE - art.height)
+        deg = float(rng.uniform(-1.4, 1.4))
+        shadow_paste(c, rotate(fr, deg), (ax - 12, ay - 12), offset=(4, 8), blur=9, opacity=0.35)
         if rng.random() < 0.55:
-            c.alpha_composite(rotate(tape(130, 40, rng), float(rng.uniform(-25, 25))), (x + TILE // 2 - 65, y - 30))
+            c.alpha_composite(rotate(tape(130, 40, rng), float(rng.uniform(-25, 25))), (ax + art.width // 2 - 65, ay - 30))
         d = ImageDraw.Draw(c)
         t = fit(d, f"“{wk['name'].lower()}”", ft, TILE)
         d.text((x, y + TILE + 26), t, font=ft, fill=INK)

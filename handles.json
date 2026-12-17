@@ -122,5 +122,9 @@
   "oinky": {
     "x": null,
     "note": "collector, no X (sierra Dec 16); use plain 'oinky'"
+  },
+  "flyingbeagle": {
+    "x": "FlyingBeagle_",
+    "note": "collector of harvesting likes (objkt)"
   }
 }

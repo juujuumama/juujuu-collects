@@ -135,5 +135,17 @@
   },
   "imit0r": {
     "x": "imit0r"
+  },
+  "GawkyHare": {
+    "x": "GawkyHare",
+    "note": "collector"
+  },
+  "Dejidcreator": {
+    "x": "Dejidcreator",
+    "note": "collector"
+  },
+  "sightZz07": {
+    "x": "sightZz07",
+    "note": "collector (objkt alias AP)"
   }
 }

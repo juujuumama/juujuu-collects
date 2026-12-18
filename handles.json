@@ -126,5 +126,14 @@
   "flyingbeagle": {
     "x": "FlyingBeagle_",
     "note": "collector of harvesting likes (objkt)"
+  },
+  "BITUA": {
+    "x": "bitua388_bitua"
+  },
+  "Morph_VGArt": {
+    "x": "morph_vgart"
+  },
+  "imit0r": {
+    "x": "imit0r"
   }
 }

@@ -243,7 +243,12 @@
   ],
   "why": "stripped back to black and white: water, line and stone, each holding one quiet gesture.",
   "today": "black & white",
-  "template": "newsprint"
+  "template": "newsprint",
+  "status": "drafted",
+  "buffer": {
+   "x": "6b251e72897aab219c56ec0a",
+   "bluesky": "6b251e813eb12fc3b6ed3a9b"
+  }
  },
  {
   "no": 6,

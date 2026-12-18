@@ -70,5 +70,23 @@
   "title": "New Lands",
   "theme": "pink frequency",
   "drafted": "2026-12-12"
+ },
+ "tezos:kt1mb6qcaman8dzjmra3xfub1qypcgu94sqt:6": {
+  "artist": "BITUA",
+  "title": "WATER",
+  "theme": "black & white",
+  "drafted": "2026-12-18"
+ },
+ "evm:0xdd0d6c8b9a45614f6109cbe1e9a5fce814d2805d:23": {
+  "artist": "Morph_VGArt",
+  "title": "Judgement",
+  "theme": "black & white",
+  "drafted": "2026-12-18"
+ },
+ "evm:0x34cdf4d4976495db753462d658f562e802ec7466:15": {
+  "artist": "imit0r",
+  "title": "SIMPLICITY",
+  "theme": "black & white",
+  "drafted": "2026-12-18"
  }
 }

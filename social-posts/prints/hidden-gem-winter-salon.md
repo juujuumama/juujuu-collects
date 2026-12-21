@@ -1,8 +1,8 @@
-# "hidden gem" in SuperRare's Winter Salon print gallery (DRAFT, awaiting Sierra's approval)
+# "hidden gem" in SuperRare's Winter Salon print gallery (approved, scheduled Tue Dec 22 11am)
 Print: https://superrare.com/products/324 · 8×12 in, enhanced matte 200gsm, unframed · $40 (checked Dec 21)
 Gallery: https://prints.superrare.com/ (Winter Salon, 29 works by 10 artists)
 Image: prints/hidden-gem-wall-mockup.jpg (framed print on a ledge, 4:5)
-Proposed slot: Wed Dec 23, 7pm (X + Bluesky).
+Scheduled: Tue Dec 22 11am · X 6b296d0e7b445fa261096c74 / Bsky 6b296d16e64b62e1bd159f3b
 
 X:
 ```

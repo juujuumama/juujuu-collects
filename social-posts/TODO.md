@@ -8,9 +8,9 @@ The 8:12am morning reminder reads this file and includes open items. Check items
 - [ ] **⚠️ Exhibition reels start Mon Dec 28 (IG27): show your art in Philly or Tokyo.** Then Thu Dec 31 (IG30) another exhibition reel. (Sierra asked not to let her forget.)
 - [ ] **Instagram reel: exhibitions + sales recap.** Summit photos from Tokyo, other live exhibition photos (Philly / Root 2 Fruit, Marfa / Art Blocks, Moments of the Unknown NYC) and the works that sold (SuperRare: system agents, overstimulation, the beast wears my face). Sierra edits it with music. Slots: IG27 Mon Dec 28 and IG30 Thu Dec 31. Images to pull from: `news/images/`.
 - [ ] **Canvas prints on Instagram.** Post "n is for nap" and "k is for kiss" (mockup + art carousel, same captions + hashtags) in free IG spots after the planned grid (after Dec 21). Images in social-posts/canvas/.
-- [ ] **Best posting times check (~Mon Dec 21).** Ask Claude to pull X, Bluesky and Instagram post metrics from Buffer and compare 11am vs 4pm/5pm posts (and the Tue Dec 8 test at 10:30am + 4:30pm; for IG, 11am vs any evening tests), then adjust the time slots.
 
 ## Done
+- [x] Best posting times check (Dec 21): see analytics/times-check-2026-12-21.md
 - [x] X12 article quote post (scheduled Fri Dec 18, 4pm)
 - [x] COZY tezos tuesday recap (went out Dec 17, 9:30am)
 - [x] starboy listed on SuperRare (0.25 eth), thread went out Dec 17, 7pm

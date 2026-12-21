@@ -258,15 +258,15 @@
   "status": "drafted",
   "works": [
    {
-    "src": "evm_0xbc1742e1d5b2ad885827f19b6035ac8db6817d99_1.img",
-    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeicx32ujkxro6gnads4d4xjvnl7xqsocy6bf5hxhbipcwkg2u57an4.jpg",
-    "title": "Wasted",
-    "title_onchain": "Wasted",
-    "artist": "SisantheNFTS",
-    "x": "Sisanthegrea8",
-    "chain": "base",
-    "token": "evm:0xbc1742e1d5b2ad885827f19b6035ac8db6817d99:1",
-    "vault": "https://thevault.art/c/juujuumama/artists/0x285ec6935f",
+    "src": "tezos_kt1xqn7zbnymmgetd93fnqm3fim4jc9pk353_3.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeic6s5q2q4tjnjetaxxp27oapsozvxgosfuclpuogxkk4yk4dvdpva.jpg",
+    "title": "Eden's Edge",
+    "title_onchain": "Eden's Edge",
+    "artist": "Campu5",
+    "x": "Campu52",
+    "chain": "tezos",
+    "token": "tezos:kt1xqn7zbnymmgetd93fnqm3fim4jc9pk353:3",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz2nxfnmozbm",
     "focus_x": 0.5
    },
    {
@@ -545,18 +545,6 @@
     "focus_x": 0.5
    },
    {
-    "src": "tezos_kt1xqn7zbnymmgetd93fnqm3fim4jc9pk353_3.img",
-    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeic6s5q2q4tjnjetaxxp27oapsozvxgosfuclpuogxkk4yk4dvdpva.jpg",
-    "title": "Eden's Edge",
-    "title_onchain": "Eden's Edge",
-    "artist": "Campu5",
-    "x": "Campu52",
-    "chain": "tezos",
-    "token": "tezos:kt1xqn7zbnymmgetd93fnqm3fim4jc9pk353:3",
-    "vault": "https://thevault.art/c/juujuumama/artists/tz2nxfnmozbm",
-    "focus_x": 0.5
-   },
-   {
     "src": "evm_0xa328d8b0e2e6b8c5f6d7cf755ed077e9dc1c1b23_1.img",
     "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeihqxuzqj35rilbly5lelhczptb5uugzgr2ctzupdnquqf2a6zpft4.png",
     "title": "Beauty",
@@ -568,7 +556,8 @@
     "vault": "https://thevault.art/c/juujuumama/artists/masha_kozhdan",
     "focus_x": 0.5
    }
-  ]
+  ],
+  "note": "needs a 3rd work: \"Eden's Edge\" moved to verdant (set 6) Dec 21"
  },
  {
   "no": 13,

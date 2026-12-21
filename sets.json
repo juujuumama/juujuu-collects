@@ -255,7 +255,7 @@
   "theme": "verdant",
   "today": "verdant",
   "why": "",
-  "status": "planned",
+  "status": "drafted",
   "works": [
    {
     "src": "evm_0xbc1742e1d5b2ad885827f19b6035ac8db6817d99_1.img",
@@ -294,7 +294,11 @@
     "focus_x": 0.5
    }
   ],
-  "template": "band"
+  "template": "band",
+  "buffer": {
+   "x": "6b28728ee5e3a1422b39c72f",
+   "bluesky": "6b2872a2544619e1604b9863"
+  }
  },
  {
   "no": 7,

@@ -19,3 +19,22 @@ blind reveal · 20 tez each on @dropdotart ↓
 Reply: `https://drop.art/bm/3kGhJuFfZ2xwLVOqtqJMU7`
 
 Bluesky: same, "@dropdotart" → "drop.art".
+
+---
+# Next vow post (later this week, ~Sat Dec 26): "latest reveal" format (Sierra Dec 21)
+Modeled on the red wave post that did well (8/7/26): count minted + latest reveal + owner tag + left count.
+ONE GIF per post (two side by side looked weird). Use the newest mint since Dec 19 (8 minted as of Dec 21).
+Check: objkt fa_contract KT1ABovYtU6bimAahJqT9nh3rcNM9p7H2ArW (token count = minted; holders = owners).
+GIF: https://assets.objkt.media/file/assets-003/<artifact cid>/artifact → convert to MP4 (GIFs are 20–60MB).
+
+```
+<N> of 30 works from ᴠᴏᴡ ᴛᴏ ʀᴇᴍᴇᴍʙᴇʀ have now been minted on @dropdotart 💟
+
+the latest reveal...
+
+"<title>" owned by @<handle>
+
+<30-N> left to reveal! grateful for everyone who has supported this series 💟
+```
+Reply: drop link. Bluesky: drop.art, plain names.
+If nothing new mints: spotlight one already-revealed work + its owner instead (ask Sierra which).

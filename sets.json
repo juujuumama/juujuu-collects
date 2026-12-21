@@ -270,15 +270,15 @@
     "focus_x": 0.5
    },
    {
-    "src": "evm_0x495f947276749ce646f68ac8c248420045cb7b5e_81206186983862000497204086738344874688082542266048598877679917505547893473281.img",
-    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/88c6c74bc4c671b9f41ce2c7dad9dba840499273be7729fa69d5f742a0a739f0.png",
-    "title": "Sweet Zombie - AKA Deadfellaz Betty",
-    "title_onchain": "Sweet Zombie - AKA Deadfellaz Betty",
-    "artist": "Ouvra",
-    "x": "ouvra",
-    "chain": "ethereum",
-    "token": "evm:0x495f947276749ce646f68ac8c248420045cb7b5e:81206186983862000497204086738344874688082542266048598877679917505547893473281",
-    "vault": "https://thevault.art/c/juujuumama/artists/0xb38912b258",
+    "src": "tezos_kt1jc3mlzkmy31vfmr88dtrjv9kmpvh6affw_37.img",
+    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeid6pqrghb7cr4vu6ggf2xdaufvmrei7n3zdj75eqsthm73fj6wgq4.jpg",
+    "title": "Where I Belong",
+    "title_onchain": "Where I Belong",
+    "artist": "Fariba.FP",
+    "x": "FpFariba7373",
+    "chain": "tezos",
+    "token": "tezos:kt1jc3mlzkmy31vfmr88dtrjv9kmpvh6affw:37",
+    "vault": "https://thevault.art/c/juujuumama/artists/tz1lco1escwu",
     "focus_x": 0.5
    },
    {
@@ -709,18 +709,6 @@
   "status": "planned",
   "works": [
    {
-    "src": "tezos_kt1jc3mlzkmy31vfmr88dtrjv9kmpvh6affw_37.img",
-    "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/ipfs/bafybeid6pqrghb7cr4vu6ggf2xdaufvmrei7n3zdj75eqsthm73fj6wgq4.jpg",
-    "title": "Where I Belong",
-    "title_onchain": "Where I Belong",
-    "artist": "Fariba.FP",
-    "x": "FpFariba7373",
-    "chain": "tezos",
-    "token": "tezos:kt1jc3mlzkmy31vfmr88dtrjv9kmpvh6affw:37",
-    "vault": "https://thevault.art/c/juujuumama/artists/tz1lco1escwu",
-    "focus_x": 0.5
-   },
-   {
     "src": "evm_0xf62fade88ac60428d92a670dea3d2b967171e5e0_39017.img",
     "image": "https://nyc3.digitaloceanspaces.com/solpersona-vault/blob/7b7ca63b76337268b27f3c02937ec8b9d85f3ca2bd38968aa545662584a6fe6a.jpg",
     "title": "unbothered. moisturized. happy.",
@@ -744,7 +732,8 @@
     "vault": "https://thevault.art/c/juujuumama/artists/0x71a02224c6",
     "focus_x": 0.5
    }
-  ]
+  ],
+  "note": "needs a 3rd work: \"Where I Belong\" moved to verdant (set 6) Dec 21"
  },
  {
   "no": 17,

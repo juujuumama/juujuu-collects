@@ -32,7 +32,7 @@ my favorite touches: QR codes that played music alongside the work, and one that
 it meant so much to meet justin and @ViktoriaNagibi1 in person and thank them for adding my work to the @fndzionaversano collection 💟""",
 "N14 sales stats": """i had claude go through my whole sales history since march 2023, and the numbers made me emotional 🥹
 
-705 artworks sold to 371 collectors. over $12,000 in art across ethereum and tezos
+736 artworks sold to 389 collectors. over $11,000 in art across ethereum and tezos
 
 i'm so grateful for this technology, for my community, and for everyone who loves my art enough to pay for it with magic internet money. thank you 💟""",
 "N11 wrap-up": """so yeah, while i was away, i was taking care of my health, finding a home, making moves with my art, building new creative tools, and being reminded of the kindness of strangers 🥹""",

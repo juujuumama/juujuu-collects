@@ -1,7 +1,7 @@
 # juujuumama: 2027 social plan
 
 ## Status
-- [ ] Reconnect the Buffer connector in Claude with upload permission, then Claude uploads and schedules posts 1 and 2
+- [x] Posts 1 and 2 scheduled in Buffer (Dec 21): IG 6b299d20ea0c81de37588e91 (Jan 4 12pm), 6b299d3ade49ca2bc5f902d8 (Jan 7 12pm). Filled: @heathrow_airport, @canalstreetshow, @ai.designawards, @midjourney; other placeholders removed until handles are known
 - [ ] Fill in the @ handles below, then add them to the captions (they can be edited in Buffer any time before posting)
 
 ---

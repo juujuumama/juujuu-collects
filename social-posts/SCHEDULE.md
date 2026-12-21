@@ -10,6 +10,8 @@ Bluesky mirrors X exactly: same posts, same times (Sierra, Dec 4). The Bluesky-o
 
 **Day rule (Sierra, Dec 21):** put the big posts (personal, news, sold-out, milestones, tezos tuesday) on Tue–Thu; weekends lighter, ~2 X posts a day (for-sale, juujuu collects, thank-yous). Times stay as they are; 11am is best for engagement. See analytics/times-check-2026-12-21.md.
 
+**X volume from Jan 1, 2027 (Sierra, Dec 21):** at least 3 X posts every day, weekends included: 11am, 4pm, 7pm (+1pm tezos tuesday). 7pm = the daily collage (same as IG Stories); a sale or thank-you takes it when one happens. Full plan: the "juujuumama social plan 2027" doc and PLAN-2027.md.
+
 | date | 11am | 4pm |
 |---|---|---|
 | Wed Dec 2 | 10am comeback (Buffer, once Sierra says go) | 3pm X1 holiday spirit |

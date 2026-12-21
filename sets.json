@@ -306,7 +306,7 @@
   "theme": "red room",
   "today": "red room",
   "why": "",
-  "status": "planned",
+  "status": "drafted",
   "works": [
    {
     "src": "evm_0x1de94eeff00c9a7c32fc3e8f87cfa4a48ddb1461_4.img",
@@ -345,7 +345,11 @@
     "focus_x": 0.5
    }
   ],
-  "template": "tape"
+  "template": "tape",
+  "buffer": {
+   "x": "6b29bbc8b3fbd43a639af687",
+   "bluesky": "6b29bbd7b3fbd43a639af963"
+  }
  },
  {
   "no": 8,

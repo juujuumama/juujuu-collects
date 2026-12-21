@@ -63,8 +63,8 @@ The X article ("everything i built while i was offline") is posted by hand on X,
 | Sat Dec 19 | IG18 play time (reel, juujuuSCRIBBLE time-lapse) | Sierra |
 | Sun Dec 20 | IG19 little tree (gen art, midjourney v9 + juujuuSCRIBBLE) | Buffer (scheduled) |
 | Mon Dec 21 | IG20 support your little one (collage) | Buffer |
-| Tue Dec 22 | 11am "hidden gem" in SuperRare's winter salon print gallery (Sierra's wall mockup prints/hidden-gem-wall-mockup.jpg, $40 8×12 print, link https://superrare.com/products/324 in reply; X 6b296d0e7b445fa261096c74 / Bsky 6b296d16e64b62e1bd159f3b) | 1pm tezos tuesday open call "a wondrous day", pledge to collect 20+ (X only; X 6b27d511ba690c34a149526a) · 4pm 💟 vow to remember "22 left to reveal" promo (X 6b28a34769ca630ae26eeb4b / Bsky 6b28a34969ca630ae26eeb4d). N7 nygilia in drafts (X 6b155e6f1c202fc1dc8bdf69 / Bsky 6b155e776f7991d6c54ad7bc) · 7pm fine ornaments (moved from 11am by Sierra Dec 21; X 6b19ff458a8bf77e52d26de0 / Bsky 6b19ff478a8bf77e52d26de1) |
-| Wed Dec 23 | 🔒 verdant 11am (X 6b28728ee5e3a1422b39c72f / Bsky 6b2872a2544619e1604b9863) | 4pm most wonderful time (X 6b19ff498cbf86efa75f4de2 / Bsky 6b19ff4ccd9f69c76fc308cb) · 7pm A6 hand off // hands off 🟢 thread (moved from Dec 22 by Sierra; 0.17 eth checked Dec 19; X 6b231b13ee13432a3396149e / Bsky 6b1fe5588c536570682ed498) |
+| Tue Dec 22 | IG21 reach (reel) — replaces warm toes (moved to Dec 25) | Sierra |
+| Wed Dec 23 | IG22 holy tree-nity (gen art, moved from Dec 11) | Buffer (scheduled) |
 | Thu Dec 24 | IG23 hearts and crystals (collage, 2026) | Buffer (scheduled) |
 | Fri Dec 25 | IG24 warm toes (reel, Christmas Day) | Sierra |
 | Sat Dec 26 | IG25 crystal republic (gen art, ai design awards finalist carousel, tag @ai.designawards; Buffer 6b206579ac21d036a8bec057) | Buffer (scheduled) |

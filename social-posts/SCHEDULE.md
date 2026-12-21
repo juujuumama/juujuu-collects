@@ -8,6 +8,8 @@ Status: working draft. Nothing is scheduled in Buffer yet. The free plan holds 1
 Bluesky mirrors X exactly: same posts, same times (Sierra, Dec 4). The Bluesky-only site + tools post is saved for later. "thread" = first post is text + image, reply carries the link.
 🔒 = juujuu collects (every 3–4 days) · 🟢 = for sale · 💟 = vow to remember
 
+**Day rule (Sierra, Dec 21):** put the big posts (personal, news, sold-out, milestones, tezos tuesday) on Tue–Thu; weekends lighter, ~2 X posts a day (for-sale, juujuu collects, thank-yous). Times stay as they are; 11am is best for engagement. See analytics/times-check-2026-12-21.md.
+
 | date | 11am | 4pm |
 |---|---|---|
 | Wed Dec 2 | 10am comeback (Buffer, once Sierra says go) | 3pm X1 holiday spirit |

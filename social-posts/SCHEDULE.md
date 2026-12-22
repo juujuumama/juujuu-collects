@@ -76,5 +76,5 @@ The X article ("everything i built while i was offline") is posted by hand on X,
 | Wed Dec 30 | IG playroom carousel (art in the playroom: starboy + basquiat print, 3 slides in ig-carousels/playroom; Buffer 6b29cd55b3fbd43a63a21fed, 11am) | Buffer (scheduled) |
 | Thu Dec 31 | IG30 2026 sales + exhibitions recap reel | Sierra |
 | Fri Jan 1 | IG31 harvesting likes (gen art, new year; IG draft 6b2a794e14c60d8275110ccb, 11am once Sierra okays the caption) | Buffer (draft) |
-| Sat Jan 2 | IG32 k is for kiss carousel: room mockup, the canvas, klimt's "the kiss" (needs the klimt image + caption ok) | Buffer (planned) |
+| Sat Jan 2 | IG32 k is for kiss carousel: room mockup, the canvas, klimt's "the kiss" (IG draft 6b2a7b4214c60d827511ac1b; slides in ig-carousels/k-is-for-kiss; needs Sierra's process line + caption ok, and confirm the canvas is still available) | Buffer (draft) |
 | Thu Dec 31 | IG30 reel: exhibition (more shows) | Sierra |

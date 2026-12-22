@@ -12,7 +12,7 @@ W, H, G = 360, 480, 4
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 f = lambda s, b=False: ImageFont.truetype(BOLD if b else FONT, s)
-NEXT = {"reel": "gen art", "gen": "collage", "collage": "reel"}
+NEXT = {"reel": "gen art", "gen": "collage", "collage": "reel", "carousel": "tue carousel / thu reel / sat post", "open": "your pick"}
 
 def main(out, today=None):
     today = today or (datetime.datetime.utcnow() - datetime.timedelta(hours=5)).date().isoformat()
@@ -34,11 +34,17 @@ def main(out, today=None):
                 d.rectangle((x, y, x + W, y + H), fill=(235, 235, 235))
                 d.text((x + W / 2, y + H / 2), "your last post (reel)" if p == "last" else "older posts", font=f(22), fill=(140, 140, 140), anchor="mm")
                 continue
-            t = ImageOps.fit(Image.open(os.path.join(HERE, p["image"])).convert("RGB"), (W, H), Image.LANCZOS)
+            if p.get("image"):
+                t = ImageOps.fit(Image.open(os.path.join(HERE, p["image"])).convert("RGB"), (W, H), Image.LANCZOS)
+            else:
+                t = Image.new("RGB", (W, H), (250, 236, 243) if p["type"] == "open" else (225, 225, 230))
+                ImageDraw.Draw(t).text((W / 2, H / 2), p["title"], font=f(22, True), fill=(120, 120, 130), anchor="mm")
             td = ImageDraw.Draw(t)
             md = datetime.date.fromisoformat(p["date"]).strftime("%b %-d")
             td.rounded_rectangle((10, 10, 175, 46), 8, fill=(0, 0, 0))
             td.text((92, 28), f"IG{p['n']} · {md}", font=f(18, True), fill="white", anchor="mm")
+            if p["type"] == "carousel":
+                td.rectangle((W - 46, 14, W - 24, 36), outline="white", width=3); td.rectangle((W - 40, 20, W - 18, 42), outline="white", width=3)
             if p["type"] == "reel":
                 td.polygon([(W - 44, 16), (W - 44, 44), (W - 20, 30)], fill="white")
             if p["date"] < today:

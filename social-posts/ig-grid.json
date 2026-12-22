@@ -1,5 +1,5 @@
 {
- "note": "Instagram posts in posting order. Add each new IG post here (image path is relative to social-posts/). type: reel | gen | collage. Reels are posted by Sierra by hand.",
+ "note": "Instagram posts in posting order. Add each new IG post here (image path is relative to social-posts/). type: reel | gen | collage. Reels are posted by Sierra by hand. type also: carousel | open (image null = placeholder tile).",
  "posts": [
   {
    "n": 1,
@@ -182,6 +182,48 @@
    "title": "ancestral ground",
    "type": "collage",
    "image": "batch-2/ig26-ancestral-ground.jpg"
+  },
+  {
+   "n": 27,
+   "date": "2026-12-28",
+   "title": "exhibition reel (Philly/Tokyo)",
+   "type": "reel",
+   "image": null
+  },
+  {
+   "n": 28,
+   "date": "2026-12-29",
+   "title": "open: your pick",
+   "type": "open",
+   "image": null
+  },
+  {
+   "n": 29,
+   "date": "2026-12-30",
+   "title": "art in the playroom",
+   "type": "carousel",
+   "image": "ig-carousels/playroom/01.jpg"
+  },
+  {
+   "n": 30,
+   "date": "2027-01-01",
+   "title": "open: your pick",
+   "type": "open",
+   "image": null
+  },
+  {
+   "n": 31,
+   "date": "2027-01-04",
+   "title": "2026 shows",
+   "type": "carousel",
+   "image": "carousels/2026-shows/juujuumama-2026-shows-01.jpg"
+  },
+  {
+   "n": 32,
+   "date": "2027-01-07",
+   "title": "art + tools",
+   "type": "carousel",
+   "image": "carousels/art-and-tools/juujuumama-carousel-01.jpg"
   }
  ]
 }

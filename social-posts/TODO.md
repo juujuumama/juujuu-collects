@@ -5,7 +5,8 @@ The 8:12am morning reminder reads this file and includes open items. Check items
 ## Open
 - [ ] **Tue Jan 5 reel: ai psychosis summit, tokyo.** Draft video (no music) in reels/ig34-tokyo-summit-draft.mp4. Sierra adds music and posts it.
 - [ ] **Thu Dec 31 reel: artists holiday at moments. gallery (nyc).** Draft video (no music) in reels/ig30-artists-holiday-draft.mp4. Sierra adds music and posts it.
-- [ ] **Mon Dec 28 reel: still open** (philly / root 2 fruit, or the juujuu scribble time-lapse).
+- [ ] **Mon Dec 28 reel: algorithmic bloom at root 2 fruit (philly).** Draft video (no music) in reels/ig27-philly-root-2-fruit-draft.mp4. Sierra adds music and posts it.
+- [ ] **Reel captions:** reels/CAPTIONS.md (IG27 needs how algorithmic bloom was made).
 - [ ] **Pick Instagram posts for Dec 29–Jan 1 (Dec 26 crystal republic + Dec 27 ancestral ground done).** Gen art Dec 26, Dec 29, Jan 1 (fireworks / new year works for Dec 29 + Jan 1); collage Dec 27, Dec 30 (sparkly / gold / new beginnings, or a canvas print). Send Claude the images for captions. Remind Sierra in the Dec 13 morning reminder.
 - [ ] **Christmas Day reel (IG24, Fri Dec 25): warm toes.** Caption is in batch-1/PLAN.md (IG9).
 - [ ] **⚠️ Exhibition reels start Mon Dec 28 (IG27): show your art in Philly or Tokyo.** Then Thu Dec 31 (IG30) another exhibition reel. (Sierra asked not to let her forget.)

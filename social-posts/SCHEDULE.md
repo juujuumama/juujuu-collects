@@ -42,6 +42,8 @@ Bluesky mirrors X exactly: same posts, same times (Sierra, Dec 4). The Bluesky-o
 
 The X article ("everything i built while i was offline") is posted by hand on X, suggested Fri Dec 4 at 10am. No scheduled post links to it. A2 harvesting likes is folded into N6.
 
+**Unscheduled X/Bluesky drafts:** "play time" (2026) playroom post (Sierra Dec 22; X 6b2b028fa30292cd832cd353 / Bsky 6b2b02920e2d6912ecb3f148); needs a slot once queues open.
+
 ## Instagram (11am daily)
 | date | post | who |
 |---|---|---|
@@ -73,7 +75,7 @@ The X article ("everything i built while i was offline") is posted by hand on X,
 | Sun Dec 27 | IG26 ancestral ground (collage, last analog collage of 2026; Buffer 6b20952d48a3319c550cf422) | Buffer (scheduled) |
 | Mon Dec 28 | IG27 reel: exhibition — MUST show Sierra's art in Philly or Tokyo | Sierra |
 | Tue Dec 29 | IG28 chosen by the cabal (gen art; IG 6b2a794b769921a26d04633e, 11am; add transient IG handle when Sierra sends it) | Buffer (scheduled) |
-| Wed Dec 30 | IG playroom carousel (art in the playroom: starboy + basquiat print, 3 slides in ig-carousels/playroom; Buffer 6b29cd55b3fbd43a63a21fed, 11am) | Buffer (scheduled) |
+| Wed Dec 30 | IG playroom carousel (art in the playroom: starboy + basquiat print + "play time" (2026) as slide 3 (03-new.jpg, replaced duplicate starboy, Sierra Dec 22), 3 slides in ig-carousels/playroom; Buffer 6b29cd55b3fbd43a63a21fed, 11am) | Buffer (scheduled) |
 | Thu Dec 31 | IG30 2026 sales + exhibitions recap reel | Sierra |
 | Fri Jan 1 | IG31 harvesting likes (gen art, new year; IG 6b2a794e14c60d8275110ccb, 11am; tags @thewebbyawards; add objkt + pixeline pulse IG handles when Sierra sends them) | Buffer (scheduled) |
 | Sat Jan 2 | IG32 k is for kiss carousel: room mockup, the canvas, klimt's "the kiss" (IG 6b2a7b4214c60d827511ac1b, 11am; slides in ig-carousels/k-is-for-kiss; canvas still available, $175 + shipping) | Buffer (scheduled) |

@@ -28,22 +28,22 @@ def fit_vertical(im):
     bg.paste(fg, ((W - fg.width) // 2, (H - fg.height) // 2))
     return bg
 
-def text_layer(text, pos):
+def text_layer(text, pos, size=64):
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     if not text: return lay
-    d = ImageDraw.Draw(lay); f = ImageFont.truetype(FONT, 64)
+    d = ImageDraw.Draw(lay); f = ImageFont.truetype(FONT, size)
     words, lines, cur = text.split(), [], ""
     for w in words:
         t = (cur + " " + w).strip()
         if d.textlength(t, font=f) > W - 200: lines.append(cur); cur = w
         else: cur = t
     lines.append(cur)
-    lh = 78; bh = lh * len(lines) + 50
-    y0 = 230 if pos == "top" else H - 330 - bh
+    lh = round(size * 1.22); bh = lh * len(lines) + 40
+    y0 = pos - bh / 2 if isinstance(pos, (int, float)) else (230 if pos == "top" else H - 330 - bh)
     bw = max(d.textlength(l, font=f) for l in lines) + 80
     d.rounded_rectangle(((W - bw) / 2, y0, (W + bw) / 2, y0 + bh), 28, fill=(245, 240, 232, 235))
     for i, l in enumerate(lines):
-        d.text((W / 2, y0 + 25 + i * lh + lh / 2), l, font=f, fill=(28, 24, 22), anchor="mm")
+        d.text((W / 2, y0 + 20 + i * lh + lh / 2), l, font=f, fill=(28, 24, 22), anchor="mm")
     return lay
 
 def still_frames(seg):
@@ -60,7 +60,7 @@ def still_frames(seg):
 
 def video_frames(seg):
     cmd = ["ffmpeg", "-v", "error", "-ss", str(seg.get("start", 0)), "-t", str(seg["dur"]), "-i", seg["src"],
-           "-vf", f"fps={FPS}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"]
+           "-vf", f"setpts=PTS/{seg.get('speed', 1)},fps={FPS}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"]
     p = subprocess.Popen(cmd, stdout=subprocess.PIPE)
     probe = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
                             "-of", "csv=p=0", seg["src"]], capture_output=True, text=True).stdout.strip().split(",")
@@ -76,7 +76,7 @@ def main(spec, out):
                             "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "19",
                             "-preset", "medium", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
     for seg in segs:
-        lay = text_layer(seg.get("text", ""), seg.get("pos", "bottom"))
+        lay = text_layer(seg.get("text", ""), seg.get("pos", "bottom"), seg.get("size", 64))
         gen = still_frames(seg) if seg["kind"] == "still" else video_frames(seg)
         for fr in gen:
             fr = fr.convert("RGBA"); fr.alpha_composite(lay)

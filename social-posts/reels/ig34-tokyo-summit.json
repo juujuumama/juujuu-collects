@@ -22,24 +22,12 @@
    "text": "general assembly (2026), from my crystal republic series"
   },
   {
-   "kind": "still",
-   "src": "/home/user/juujuu-collects/social-posts/news/images/n4-crystal-republic-inside.jpg",
-   "dur": 2,
+   "kind": "video",
+   "src": "social-posts/reels/tokyo-venue-screen.mp4",
+   "start": 2.5,
+   "dur": 7.5,
    "text": "general assembly, on view inside the summit",
-   "square": true
-  },
-  {
-   "kind": "still",
-   "src": "/home/user/juujuu-collects/social-posts/news/images/n4-on-screen-inside.jpg",
-   "dur": 2,
-   "square": true
-  },
-  {
-   "kind": "still",
-   "src": "/home/user/juujuu-collects/social-posts/news/images/n4-artists-projection.jpg",
-   "dur": 2.2,
-   "text": "sept 27 \u00b7 shibuya, tokyo",
-   "square": true
+   "pos": "bottom"
   }
  ]
 }

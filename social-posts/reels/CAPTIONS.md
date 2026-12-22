@@ -1,22 +1,7 @@
 # IG reel captions (Sierra adds music and posts these by hand)
 
-## IG27 · Mon Dec 28 · algorithmic bloom, root 2 fruit (philly)
-Video: reels/ig27-philly-root-2-fruit-draft.mp4
-
-```
-algorithmic bloom 🌸 (2026)
-
-a woman tends a garden where the flowers have been replaced by notifications. she waters them like living plants … a metaphor for the invisible labor of keeping an online creative practice alive: posting, replying, chasing trends, studying analytics, feeding the algorithm.
-
-this september it played on the big screen at the root 2 fruit festival at cira green in philadelphia, curated by forbidden fruit 💟
-
-created and animated with @midjourney · 1/1 on @transient_labs, collected
-
-#aiart #animation #digitalart #philadelphia #artfestival
-```
-
-## IG30 · Thu Dec 31 · artists holiday, moments. gallery (nyc)
-Video: reels/ig30-artists-holiday-draft.mp4
+## IG27 · Mon Dec 28 · artists holiday, moments. gallery (nyc)
+Video: reels/ig27-artists-holiday-draft.mp4
 
 ```
 3 of my works are on view in nyc through january 31 🎄
@@ -30,6 +15,21 @@ each one started with my custom, personalized generative models, then i painted 
 if you're in the city for the holidays, go see them in person 💟
 
 #nycart #artexhibition #aiart #holidayart #mixedmediaart
+```
+
+## IG30 · Thu Dec 31 · algorithmic bloom, root 2 fruit (philly)
+Video: reels/ig30-philly-root-2-fruit-draft.mp4
+
+```
+algorithmic bloom 🌸 (2026)
+
+a woman tends a garden where the flowers have been replaced by notifications. she waters them like living plants … a metaphor for the invisible labor of keeping an online creative practice alive: posting, replying, chasing trends, studying analytics, feeding the algorithm.
+
+this september it played on the big screen at the root 2 fruit festival at cira green in philadelphia, curated by forbidden fruit 💟
+
+created and animated with @midjourney · 1/1 on @transient_labs, collected
+
+#aiart #animation #digitalart #philadelphia #artfestival
 ```
 
 ## IG34 · Tue Jan 5 · general assembly, ai psychosis summit (tokyo)

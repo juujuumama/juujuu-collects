@@ -16,11 +16,13 @@ E='''query($a:[String!],$since:timestamptz){
  }}'''
 ev=gql(E,{'a':list(addrs),'since':since})
 if 'errors' in ev: print(ev['errors']); sys.exit(1)
+import os
+HJ=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','handles.json')))
 rows=[]
 for e in ev['data']['event']:
     if not re.search('buy|accept|settle|mint',e['marketplace_event_type'] or ''): continue
     t=e['token']; c=(t['creators'] or [{}])[0].get('holder') or {}
     rows.append(dict(time=e['timestamp'],wallet=addrs[e['recipient_address']],title=t['name'],artist=c.get('alias') or c.get('tzdomain') or c.get('address'),
-      x=(c.get('twitter') or '').rstrip('/').split('/')[-1] or None,tez=(e['price'] or 0)/1e6,qty=e['amount'],
+      x=(HJ.get(c.get('alias') or '',{}).get('x')) or (c.get('twitter') or '').rstrip('/').split('/')[-1] or None,tez=(e['price'] or 0)/1e6,qty=e['amount'],
       link=f"https://objkt.com/tokens/{t['fa_contract']}/{t['token_id']}",type=e['marketplace_event_type']))
 print(json.dumps({'wallets':addrs,'buys':rows},indent=1,ensure_ascii=False))

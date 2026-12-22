@@ -179,5 +179,9 @@
   "gems": {
     "x": "_____gems_____",
     "note": "gems.tez collector, confirmed by Sierra Dec 22"
+  },
+  "MJuventa": {
+    "x": "MJuventa",
+    "note": "confirmed by Sierra Dec 22 (tezos tuesday)"
   }
 }

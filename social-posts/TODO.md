@@ -25,3 +25,7 @@ The 8:12am morning reminder reads this file and includes open items. Check items
 - [x] X article posted (Dec 8): https://x.com/juujuumama/status/2130299018496405927
 - [x] Fine ornaments reel (Dec 4)
 - [x] Sky's the limit reel (Dec 7)
+
+## juujuu collects: more chains (Dec 22)
+- [ ] **Sierra:** link the Arno wallet to thevault.art (363 works on arnolabs.io/juujuumama, almost none in the vault) and refresh the Solana wallet (Mallow: desolalasisi and others missing). Reminder set for 3pm Dec 22.
+- [ ] **Then:** re-check the vault and mix Arno (Avalanche) + Mallow (Solana) works into future sets. cdn.mallow.art is allowed now.

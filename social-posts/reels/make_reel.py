@@ -32,12 +32,14 @@ def text_layer(text, pos, size=64):
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     if not text: return lay
     d = ImageDraw.Draw(lay); f = ImageFont.truetype(FONT, size)
-    words, lines, cur = text.split(), [], ""
-    for w in words:
-        t = (cur + " " + w).strip()
-        if d.textlength(t, font=f) > W - 200: lines.append(cur); cur = w
-        else: cur = t
-    lines.append(cur)
+    lines = []
+    for para in text.split("\n"):
+        cur = ""
+        for w in para.split():
+            t = (cur + " " + w).strip()
+            if d.textlength(t, font=f) > W - 200: lines.append(cur); cur = w
+            else: cur = t
+        lines.append(cur)
     lh = round(size * 1.22); bh = lh * len(lines) + 40
     y0 = pos - bh / 2 if isinstance(pos, (int, float)) else (230 if pos == "top" else H - 330 - bh)
     bw = max(d.textlength(l, font=f) for l in lines) + 80

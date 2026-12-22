@@ -49,19 +49,26 @@
   {
    "kind": "still",
    "src": "/home/user/juujuu-collects/social-posts/exhibition/most-wonderful-time.jpg",
-   "dur": 1.6
+   "dur": 1.6,
+   "text": "most wonderful time (2026)",
+   "pos": 1818,
+   "size": 54
   },
   {
    "kind": "still",
    "src": "/home/user/juujuu-collects/social-posts/exhibition/fine-ornaments.jpg",
-   "dur": 1.6
+   "dur": 1.6,
+   "text": "fine ornaments (2026)",
+   "pos": 1818,
+   "size": 54
   },
   {
    "kind": "still",
    "src": "/home/user/juujuu-collects/social-posts/batch-2/ig16-the-gift.jpg",
-   "dur": 2.4,
-   "text": "artists holiday \u00b7 moments. gallery \u00b7 dream downtown, nyc",
-   "pos": "bottom"
+   "dur": 3.2,
+   "text": "the gift (2026)\non view at moments. gallery in nyc for the artists holiday exhibition",
+   "pos": 1745,
+   "size": 46
   }
  ]
 }

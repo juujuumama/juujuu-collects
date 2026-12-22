@@ -72,5 +72,9 @@ The X article ("everything i built while i was offline") is posted by hand on X,
 | Sat Dec 26 | IG25 crystal republic (gen art, ai design awards finalist carousel, tag @ai.designawards; Buffer 6b206579ac21d036a8bec057) | Buffer (scheduled) |
 | Sun Dec 27 | IG26 ancestral ground (collage, last analog collage of 2026; Buffer 6b20952d48a3319c550cf422) | Buffer (scheduled) |
 | Mon Dec 28 | IG27 reel: exhibition — MUST show Sierra's art in Philly or Tokyo | Sierra |
+| Tue Dec 29 | IG28 chosen by the cabal (gen art; IG draft 6b2a794b769921a26d04633e, 11am once Sierra okays the caption) | Buffer (draft) |
 | Wed Dec 30 | IG playroom carousel (art in the playroom: starboy + basquiat print, 3 slides in ig-carousels/playroom; Buffer 6b29cd55b3fbd43a63a21fed, 11am) | Buffer (scheduled) |
+| Thu Dec 31 | IG30 2026 sales + exhibitions recap reel | Sierra |
+| Fri Jan 1 | IG31 harvesting likes (gen art, new year; IG draft 6b2a794e14c60d8275110ccb, 11am once Sierra okays the caption) | Buffer (draft) |
+| Sat Jan 2 | IG32 k is for kiss carousel: room mockup, the canvas, klimt's "the kiss" (needs the klimt image + caption ok) | Buffer (planned) |
 | Thu Dec 31 | IG30 reel: exhibition (more shows) | Sierra |

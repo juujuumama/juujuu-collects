@@ -1,0 +1,45 @@
+{
+ "segments": [
+  {
+   "kind": "still",
+   "src": "/home/user/juujuu-collects/social-posts/news/images/n4-billboard.jpg",
+   "dur": 2.6,
+   "zoom": 1.15,
+   "text": "my name on a screen in shibuya, tokyo",
+   "pos": "top"
+  },
+  {
+   "kind": "still",
+   "src": "/home/user/juujuu-collects/social-posts/news/images/n4-venue-street.jpg",
+   "dur": 2,
+   "text": "ai psychosis summit ii: angel wings"
+  },
+  {
+   "kind": "video",
+   "src": "/home/user/juujuu-collects/social-posts/for-sale/general-assembly.mp4",
+   "start": 0,
+   "dur": 3.2,
+   "text": "general assembly (2026)"
+  },
+  {
+   "kind": "still",
+   "src": "/home/user/juujuu-collects/social-posts/news/images/n4-crystal-republic-inside.jpg",
+   "dur": 2,
+   "text": "crystal republic, on view inside",
+   "square": true
+  },
+  {
+   "kind": "still",
+   "src": "/home/user/juujuu-collects/social-posts/news/images/n4-on-screen-inside.jpg",
+   "dur": 2,
+   "square": true
+  },
+  {
+   "kind": "still",
+   "src": "/home/user/juujuu-collects/social-posts/news/images/n4-artists-projection.jpg",
+   "dur": 2.2,
+   "text": "sept 27 \u00b7 shibuya, tokyo",
+   "square": true
+  }
+ ]
+}

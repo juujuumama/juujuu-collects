@@ -10,7 +10,7 @@ a woman tends a garden where the flowers have been replaced by notifications. sh
 
 this september it played on the big screen at the root 2 fruit festival at cira green in philadelphia, curated by forbidden fruit 💟
 
-[HOW IT WAS MADE: needs Sierra] · 1/1 animation on @transient_labs, collected
+created and animated with @midjourney · 1/1 on @transient_labs, collected
 
 #aiart #animation #digitalart #philadelphia #artfestival
 ```

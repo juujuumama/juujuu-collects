@@ -53,6 +53,8 @@ def main(out, today=None):
                 lab, col = ("TODAY · you post this reel" if p["type"] == "reel" else "TODAY · Buffer posts"), (200, 40, 110)
             else:
                 lab, col = ("reel · you post by hand" if p["type"] == "reel" else None), (0, 0, 0)
+            if p.get("status") == "suggested":
+                lab, col = "suggestion · needs your ok", (120, 70, 170)
             if lab:
                 td.rounded_rectangle((10, H - 46, W - 10, H - 10), 8, fill=col)
                 td.text((W / 2, H - 28), lab, font=f(17, True), fill="white", anchor="mm")

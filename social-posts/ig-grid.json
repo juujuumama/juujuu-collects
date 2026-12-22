@@ -1,5 +1,5 @@
 {
- "note": "Instagram posts in posting order. Add each new IG post here (image path is relative to social-posts/). type: reel | gen | collage. Reels are posted by Sierra by hand. type also: carousel | open (image null = placeholder tile).",
+ "note": "Instagram posts in posting order. Add each new IG post here (image path is relative to social-posts/). type: reel | gen | collage. Reels are posted by Sierra by hand. type also: carousel | open (image null = placeholder tile); status \"suggested\" = waiting on Sierra.",
  "posts": [
   {
    "n": 1,
@@ -186,16 +186,18 @@
   {
    "n": 27,
    "date": "2026-12-28",
-   "title": "exhibition reel (Philly/Tokyo)",
+   "title": "exhibition reel: general assembly (Tokyo)",
    "type": "reel",
-   "image": null
+   "status": "suggested",
+   "image": "previews/general-assembly-frame.jpg"
   },
   {
    "n": 28,
    "date": "2026-12-29",
-   "title": "open: your pick",
-   "type": "open",
-   "image": null
+   "title": "chosen by the cabal",
+   "type": "gen",
+   "status": "suggested",
+   "image": "for-sale/a11-chosen-by-the-cabal.jpg"
   },
   {
    "n": 29,
@@ -206,20 +208,43 @@
   },
   {
    "n": 30,
-   "date": "2027-01-01",
-   "title": "open: your pick",
-   "type": "open",
+   "date": "2026-12-31",
+   "title": "2026 sales + exhibitions recap reel",
+   "type": "reel",
    "image": null
   },
   {
    "n": 31,
+   "date": "2027-01-01",
+   "title": "harvesting likes",
+   "type": "gen",
+   "status": "suggested",
+   "image": "for-sale/a2-harvesting-likes.jpg"
+  },
+  {
+   "n": 32,
+   "date": "2027-01-02",
+   "title": "canvas prints: k is for kiss + n is for nap",
+   "type": "carousel",
+   "status": "suggested",
+   "image": "canvas/web-mockup-kiss.jpg"
+  },
+  {
+   "n": 33,
    "date": "2027-01-04",
    "title": "2026 shows",
    "type": "carousel",
    "image": "carousels/2026-shows/juujuumama-2026-shows-01.jpg"
   },
   {
-   "n": 32,
+   "n": 34,
+   "date": "2027-01-05",
+   "title": "juujuu scribble / mosh time-lapse reel",
+   "type": "reel",
+   "image": null
+  },
+  {
+   "n": 35,
    "date": "2027-01-07",
    "title": "art + tools",
    "type": "carousel",

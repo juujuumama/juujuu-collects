@@ -7,7 +7,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 W, H, FPS = 1080, 1920, 30
-FONT = "/usr/share/fonts/opentype/inter/Inter-Medium.otf"
+FONT = "/home/user/juujuu-collects/fonts/fraunces-latin-500-italic.woff2"  # site serif (Fraunces)
 
 def fit_vertical(im):
     """Fill 1080x1920: portrait images are cropped, others sit on a blurred copy of themselves."""
@@ -31,7 +31,7 @@ def fit_vertical(im):
 def text_layer(text, pos):
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     if not text: return lay
-    d = ImageDraw.Draw(lay); f = ImageFont.truetype(FONT, 58)
+    d = ImageDraw.Draw(lay); f = ImageFont.truetype(FONT, 64)
     words, lines, cur = text.split(), [], ""
     for w in words:
         t = (cur + " " + w).strip()
@@ -41,9 +41,9 @@ def text_layer(text, pos):
     lh = 78; bh = lh * len(lines) + 50
     y0 = 230 if pos == "top" else H - 330 - bh
     bw = max(d.textlength(l, font=f) for l in lines) + 80
-    d.rounded_rectangle(((W - bw) / 2, y0, (W + bw) / 2, y0 + bh), 28, fill=(0, 0, 0, 150))
+    d.rounded_rectangle(((W - bw) / 2, y0, (W + bw) / 2, y0 + bh), 28, fill=(245, 240, 232, 235))
     for i, l in enumerate(lines):
-        d.text((W / 2, y0 + 25 + i * lh + lh / 2), l, font=f, fill="white", anchor="mm")
+        d.text((W / 2, y0 + 25 + i * lh + lh / 2), l, font=f, fill=(28, 24, 22), anchor="mm")
     return lay
 
 def still_frames(seg):

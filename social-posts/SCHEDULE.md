@@ -79,3 +79,5 @@ The X article ("everything i built while i was offline") is posted by hand on X,
 | Fri Jan 1 | IG31 harvesting likes (gen art, new year; IG 6b2a794e14c60d8275110ccb, 11am; tags @thewebbyawards; add objkt + pixeline pulse IG handles when Sierra sends them) | Buffer (scheduled) |
 | Sat Jan 2 | IG32 k is for kiss carousel: room mockup, the canvas, klimt's "the kiss" (IG 6b2a7b4214c60d827511ac1b, 11am; slides in ig-carousels/k-is-for-kiss; canvas still available, $175 + shipping) | Buffer (scheduled) |
 | Thu Dec 31 | IG30 reel: exhibition (more shows) | Sierra |
+
+- Tue Dec 29 1pm: "little bird" (2026) 1/1 video + original music, chorus lyrics in small caps; replies: how it was made + 222 tez on objkt, then link (X 6b2c36573503cc1080c8a812 / Bsky 6b2c366aa67e7d5caa4d5afb). Approved Dec 23.

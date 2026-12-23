@@ -42,8 +42,6 @@ Bluesky mirrors X exactly: same posts, same times (Sierra, Dec 4). The Bluesky-o
 
 The X article ("everything i built while i was offline") is posted by hand on X, suggested Fri Dec 4 at 10am. No scheduled post links to it. A2 harvesting likes is folded into N6.
 
-**Unscheduled X/Bluesky drafts:** "play time" (2026) playroom post (Sierra Dec 22; X 6b2b028fa30292cd832cd353 / Bsky 6b2b02920e2d6912ecb3f148); needs a slot once queues open.
-
 ## Instagram (11am daily)
 | date | post | who |
 |---|---|---|

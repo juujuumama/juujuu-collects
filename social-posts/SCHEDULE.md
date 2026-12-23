@@ -83,3 +83,5 @@ The X article ("everything i built while i was offline") is posted by hand on X,
 - Sun Dec 27 1pm (moved up from Tue Dec 29 by Sierra Dec 23): "little bird" (2026) 1/1 video + original music, chorus lyrics in small caps; replies: how it was made + 222 tez on objkt, then link (X 6b2c36573503cc1080c8a812 / Bsky 6b2c366aa67e7d5caa4d5afb). Approved Dec 23.
 
 - Fri Dec 25 (Sierra Dec 23): 10am "the house i became" free 1/1 mint on @TransientLabs (X 6b2c37760af4bcbb62622da0 / Bsky 6b2c37780af4bcbb62623033) · 4pm little tree (moved from 11am) · cookie village moved to drafts (X 6b18b4e094ff6218562c238b / Bsky 6b18b4fb03621d5071576655).
+
+- Dec 23 (Sierra): evening posts move from 7pm to 6pm daily. Moved: fine ornaments Dec 23 → 6pm, reach Dec 24 → 6pm, play time Dec 27 → 6pm (Sunday = 11am / 1pm / 6pm).

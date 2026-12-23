@@ -1,13 +1,14 @@
 # X + Bluesky plan, Sat Dec 26 to Fri Jan 1: 3 posts a day (copy drafted Dec 23, awaiting Sierra's OK)
 
+Evening posts go at 6pm daily (Sierra Dec 23; was 7pm). Sunday: 11am, 1pm, 6pm.
 juujuu collects every 3 days at 11am: verdant Dec 26, red room Dec 29, next set Jan 1.
 Each post is a thread: post 1 = text + image, reply = link. Bluesky: @handles become plain names.
 Prices checked Dec 23 (objkt + Transient); re-check again right before each is scheduled (SuperRare ones too).
 
-| day | 11am | afternoon | 7pm |
+| day | 11am | afternoon | 6pm |
 |---|---|---|---|
 | Sat Dec 26 | 🔒 verdant (drafted) | 1pm 🎁 open editions | 4pm flock city (scheduled) |
-| Sun Dec 27 | drifting away (Transient) | 1pm little bird (scheduled) · 4pm play time (scheduled) | |
+| Sun Dec 27 | drifting away (Transient) | 1pm little bird (scheduled) | play time (scheduled, moved to 6pm) |
 | Mon Dec 28 | n is for nap canvas (drafted) | 1pm mountain (SuperRare) | summer of bites (Transient) |
 | Tue Dec 29 | 🔒 red room (drafted) | 1pm k is for kiss canvas | the house i became promo |
 | Wed Dec 30 | hands off GIF, no caption | 1pm vow to remember promo | snowing stars last call |
@@ -39,7 +40,7 @@ to rise above ⛰️
 
 1/1 · 0.2 eth · still available on @SuperRare ↓
 
-**Mon 7pm summer of bites** (transient/summer-of-bites.jpg; https://www.transient.xyz/mint/summer-of-bites; 3 of 3 left, 0.01 eth)
+**Mon 6pm summer of bites** (transient/summer-of-bites.jpg; https://www.transient.xyz/mint/summer-of-bites; 3 of 3 left, 0.01 eth)
 "summer of bites" (2026)
 
 a summer measured not by vacations or sunsets, but by the marks left behind 🦟
@@ -53,7 +54,7 @@ inspired by gustav klimt's "the kiss." klimt wrapped two lovers in gold … i wa
 
 30 x 24 inch canvas · edition of 1 · signed. $175 + shipping, dm to claim 💟
 
-**Tue 7pm the house i became** (christmas/the-house-i-became-promo.jpg, a different work from the series; mint link)
+**Tue 6pm the house i became** (christmas/the-house-i-became-promo.jpg, a different work from the series; mint link)
 "𝘵𝘩𝘦 𝘩𝘰𝘶𝘴𝘦 𝘪 𝘣𝘦𝘤𝘢𝘮𝘦" (2026)
 
 still minting: 20 artworks, each a 1/1 on eth, 𝗙𝗥𝗘𝗘 on @TransientLabs
@@ -71,7 +72,7 @@ reply 2: link
 
 20 tez on @dropdotart ↓
 
-**Wed 7pm snowing stars last call** (snowing stars GIF; objkt link)
+**Wed 6pm snowing stars last call** (snowing stars GIF; objkt link)
 last call ❄️
 
 "snowing stars" open edition closes tomorrow morning (dec 31, 10:41am et). 5.5 tez on @objktcom ↓
@@ -90,7 +91,7 @@ last day of 2026 to collect one … 11 of 30 collected, 19 still to be revealed
 
 20 tez on @dropdotart ↓
 
-**Thu 7pm for your safety** (for-sale/a4-for-your-safety.jpg; 1 of 3 left)
+**Thu 6pm for your safety** (for-sale/a4-for-your-safety.jpg; 1 of 3 left)
 "for your safety" (2026)
 
 cameras on every lamppost, watching the walk home
@@ -104,7 +105,7 @@ new year, same goal: rest 💤
 
 edition of 3 · 2 left · 15 tez on @objktcom ↓
 
-**Fri 7pm the house i became 2** (another work from the series; mint link)
+**Fri 6pm the house i became 2** (another work from the series; mint link)
 "𝘵𝘩𝘦 𝘩𝘰𝘶𝘴𝘦 𝘪 𝘣𝘦𝘤𝘢𝘮𝘦" (2026)
 
 start 2027 with a 1/1 on eth, 𝗙𝗥𝗘𝗘 💟

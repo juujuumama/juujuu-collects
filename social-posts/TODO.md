@@ -8,7 +8,8 @@ The 8:12am morning reminder reads this file and includes open items. Check items
 - [ ] **Thu Dec 31 reel: algorithmic bloom at root 2 fruit (philly).** Draft video (no music) in reels/ig30-philly-root-2-fruit-draft.mp4. Sierra adds music and posts it.
 - [ ] **Reel captions:** reels/CAPTIONS.md.
 - [ ] **Pick Instagram posts for Dec 29–Jan 1 (Dec 26 crystal republic + Dec 27 ancestral ground done).** Gen art Dec 26, Dec 29, Jan 1 (fireworks / new year works for Dec 29 + Jan 1); collage Dec 27, Dec 30 (sparkly / gold / new beginnings, or a canvas print). Send Claude the images for captions. Remind Sierra in the Dec 13 morning reminder.
-- [ ] **Christmas Day (Fri Dec 25): repost the 2 low-price objkt open editions** as a holiday gift to collectors (last works of 2026, made with her new custom holiday tools). snowing stars + [second OE: Sierra to confirm]. Copy for approval.
+- [ ] **Sat Dec 26: open edition gift repost** (snowing stars + little tree) as a holiday gift to collectors, last works of 2026 made with her new custom holiday tools. Copy for approval.
+- [ ] **Sierra: mint "little tree" as an objkt open edition** (holiday event), then send me the link + price so I update the Dec 25 11am little tree post to "new open edition on objkt".
 - [ ] **Christmas Day reel (IG24, Fri Dec 25): warm toes.** Caption is in batch-1/PLAN.md (IG9).
 - [ ] **⚠️ Exhibition reels start Mon Dec 28 (IG27): show your art in Philly or Tokyo.** Then Thu Dec 31 (IG30) another exhibition reel. (Sierra asked not to let her forget.)
 - [ ] **Instagram reel: exhibitions + sales recap.** Summit photos from Tokyo, other live exhibition photos (Philly / Root 2 Fruit, Marfa / Art Blocks, Moments of the Unknown NYC) and the works that sold (SuperRare: system agents, overstimulation, the beast wears my face). Sierra edits it with music. Slots: IG27 Mon Dec 28 and IG30 Thu Dec 31. Images to pull from: `news/images/`.

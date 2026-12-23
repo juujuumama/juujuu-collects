@@ -8,6 +8,7 @@ The 8:12am morning reminder reads this file and includes open items. Check items
 - [ ] **Thu Dec 31 reel: algorithmic bloom at root 2 fruit (philly).** Draft video (no music) in reels/ig30-philly-root-2-fruit-draft.mp4. Sierra adds music and posts it.
 - [ ] **Reel captions:** reels/CAPTIONS.md.
 - [ ] **Pick Instagram posts for Dec 29–Jan 1 (Dec 26 crystal republic + Dec 27 ancestral ground done).** Gen art Dec 26, Dec 29, Jan 1 (fireworks / new year works for Dec 29 + Jan 1); collage Dec 27, Dec 30 (sparkly / gold / new beginnings, or a canvas print). Send Claude the images for captions. Remind Sierra in the Dec 13 morning reminder.
+- [ ] **After the holidays: "little bird" (2026) 1/1 video + original music** (objkt KT1LCr282V8FY77epuNZDRPHQ8RLfJKX2qp7/7, 222 tez, minted Dec 23). Post 1 = video (social-posts/video/little-bird-x.mp4, H.264) with chorus lyrics in small caps; reply = title/how it was made/price; reply 2 = link. Draft shown Dec 23, awaiting OK + date (suggest Tue Dec 29 1pm).
 - [ ] **Sat Dec 26: open edition gift repost** (snowing stars + little tree) as a holiday gift to collectors, last works of 2026 made with her new custom holiday tools. Copy for approval.
 - [ ] **Sierra: mint "little tree" as an objkt open edition** (holiday event), then send me the link + price so I update the Dec 25 11am little tree post to "new open edition on objkt".
 - [ ] **Christmas Day reel (IG24, Fri Dec 25): warm toes.** Caption is in batch-1/PLAN.md (IG9).

@@ -39,6 +39,7 @@ Bluesky mirrors X exactly: same posts, same times (Sierra, Dec 4). The Bluesky-o
 | Thu Dec 24 | 11am the gift (X 6b19ff4e8cbf86efa75f4dec / Bsky 6b19ff50cea6b783f0d3d021, scheduled) · 7pm "reach" (2026) unminted, time-lapse video batch-2/reach-timelapse.mp4 (swapped from still by Sierra Dec 22) (X 6b296ef1e64b62e1bd16512e / Bsky 6b296eef7a792a6c59a0b073, scheduled) | 4pm C1 "n is for nap" canvas 🟢 (scheduled Dec 22 fill: X 6b17b229ee2d0d4882212d06 / Bsky 6b17b22d94f7f1d40f7f1593) |
 | Fri Dec 25 | 11am "little tree" (2026) unminted (X 6b296ef37a792a6c59a0b081 / Bsky 6b296ef4e64b62e1bd16515a, scheduled) | 4pm X7 cookie village (scheduled Dec 22 fill: X 6b18b4e094ff6218562c238b / Bsky 6b18b4fb03621d5071576655) |
 | Sat Dec 26 | 🔒 red room (set 7) drafts X 6b29bbc8b3fbd43a639af687 / Bsky 6b29bbd7b3fbd43a639af963; no slot set yet, queues full (plan has Sun Dec 27 11am) | 4pm A12 "flock city" 🟢 SuperRare thread (0.17 eth listed, re-checked Dec 22; X 6b2afe1d26d3a0dbe546ba94 / Bsky 6b2afe2ea7f3c175859a6552, scheduled) |
+| Sun Dec 27 | 🔒 red room (set 7, drafts; schedule in next fill) | 4pm "play time" (2026) playroom post (Sierra Dec 22; X 6b2b028fa30292cd832cd353 / Bsky 6b2b02920e2d6912ecb3f148, scheduled) |
 
 The X article ("everything i built while i was offline") is posted by hand on X, suggested Fri Dec 4 at 10am. No scheduled post links to it. A2 harvesting likes is folded into N6.
 

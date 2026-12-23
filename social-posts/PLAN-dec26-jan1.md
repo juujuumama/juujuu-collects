@@ -1,14 +1,112 @@
-# X + Bluesky plan, Sat Dec 26 to Fri Jan 1: 3 posts a day (proposed Dec 23, awaiting Sierra's OK)
+# X + Bluesky plan, Sat Dec 26 to Fri Jan 1: 3 posts a day (copy drafted Dec 23, awaiting Sierra's OK)
 
 juujuu collects every 3 days at 11am: verdant Dec 26, red room Dec 29, next set Jan 1.
-Big posts Tue to Thu. For-sale prices are re-checked before each one is scheduled. Queues hold 10 per channel, so the daily fill schedules these a few days ahead as slots open.
+Each post is a thread: post 1 = text + image, reply = link. Bluesky: @handles become plain names.
+Prices checked Dec 23 (objkt + Transient); re-check again right before each is scheduled (SuperRare ones too).
 
-| day | 11am | 1pm / 4pm | 7pm |
+| day | 11am | afternoon | 7pm |
 |---|---|---|---|
-| Sat Dec 26 | 🔒 verdant (drafted) | 1pm 🎁 snowing stars + little tree open editions (new copy) | 4pm flock city (scheduled) |
-| Sun Dec 27 | held in love (objkt, 11 tez) | 1pm little bird (scheduled, moved up by Sierra Dec 23) · 4pm play time (scheduled) | (open) |
-| Mon Dec 28 | n is for nap canvas (drafted) | 1pm mountain (SuperRare 0.2 eth) | juju man (objkt 50 tez) |
-| Tue Dec 29 | 🔒 red room (drafted) | 1pm k is for kiss canvas (X version of the IG copy) | 2026 shows recap thread (from the IG carousel) |
-| Wed Dec 30 | hands off GIF, no caption (I make a light GIF from the SuperRare file) | 1pm art + tools post: which one do you want more of in 2027? | snowing stars last call (open edition ends Dec 31 10:41am ET) |
-| Thu Dec 31 | harvesting likes, new-year wish (objkt 111 tez) | 4pm hidden gem (SuperRare 0.25 eth) | for your safety (objkt 20 tez) |
-| Fri Jan 1 | 🔒 juujuu collects, next set | 1pm firm mattress (objkt 15 tez) | crystal republic, AI Design Awards finalist + barcelona 2027 |
+| Sat Dec 26 | 🔒 verdant (drafted) | 1pm 🎁 open editions | 4pm flock city (scheduled) |
+| Sun Dec 27 | drifting away (Transient) | 1pm little bird (scheduled) · 4pm play time (scheduled) | |
+| Mon Dec 28 | n is for nap canvas (drafted) | 1pm mountain (SuperRare) | summer of bites (Transient) |
+| Tue Dec 29 | 🔒 red room (drafted) | 1pm k is for kiss canvas | the house i became promo |
+| Wed Dec 30 | hands off GIF, no caption | 1pm vow to remember promo | snowing stars last call |
+| Thu Dec 31 | harvesting likes new-year wish | 4pm general assembly (objkt) | for your safety (last edition) |
+| Fri Jan 1 | 🔒 juujuu collects, next set | 1pm firm mattress | crystal republic finalist |
+
+Swaps by Sierra Dec 23: held in love + juju man out (replaced by Transient editions drifting away + summer of bites); 2026 shows recap + art & tools out (replaced by the house i became + vow to remember promos). hidden gem swapped for general assembly (hidden gem print posted Dec 22).
+
+## copy
+
+**Sat 1pm open editions** (images: snowing stars GIF + little tree; links: snowing stars objkt + little tree objkt once minted)
+two open editions to close out 2026 🎄
+
+"snowing stars" + "little tree," some of my last works of the year, made with my new custom holiday tools
+
+a little gift for collectors, low price on @objktcom ↓
+
+**Sun 11am drifting away** (transient/drifting-away.gif; https://www.transient.xyz/mint/drifting-away; 3 of 3 left, 0.02 eth)
+"drifting away" (2026)
+
+don't know if i'm getting closer or further
+
+edition of 3 · 0.02 eth on @TransientLabs ↓
+
+**Mon 1pm mountain** (for-sale/a1-mountain.jpg; SuperRare 0.2 eth, re-check)
+"mountain" (2026)
+
+to rise above ⛰️
+
+1/1 · 0.2 eth · still available on @SuperRare ↓
+
+**Mon 7pm summer of bites** (transient/summer-of-bites.jpg; https://www.transient.xyz/mint/summer-of-bites; 3 of 3 left, 0.01 eth)
+"summer of bites" (2026)
+
+a summer measured not by vacations or sunsets, but by the marks left behind 🦟
+
+edition of 3 · 0.01 eth on @TransientLabs ↓
+
+**Tue 1pm k is for kiss** (canvas mockup + art; no link)
+"k is for kiss" (2026) 💋
+
+inspired by gustav klimt's "the kiss." klimt wrapped two lovers in gold … i wanted that same glow around a mother and her baby, the first kiss any of us knows
+
+30 x 24 inch canvas · edition of 1 · signed. $175 + shipping, dm to claim 💟
+
+**Tue 7pm the house i became** (christmas/the-house-i-became-promo.jpg, a different work from the series; mint link)
+"𝘵𝘩𝘦 𝘩𝘰𝘶𝘴𝘦 𝘪 𝘣𝘦𝘤𝘢𝘮𝘦" (2026)
+
+still minting: 20 artworks, each a 1/1 on eth, 𝗙𝗥𝗘𝗘 on @TransientLabs
+
+a woman turning into the walls, windows and rooms around her. grab yours before they're gone 💟 ↓
+
+**Wed 11am hands off** (light GIF made from the SuperRare file; no caption on post 1)
+reply 1: "hand off // hands off" (2026) · 1/1 · 0.17 eth on @SuperRare ↓
+reply 2: link
+
+**Wed 1pm vow to remember** (a vow work image; drop link)
+ᴠᴏᴡ ᴛᴏ ʀᴇᴍᴇᴍʙᴇʀ 💟
+
+11 of 30 collected, 19 still waiting to be revealed
+
+20 tez on @dropdotart ↓
+
+**Wed 7pm snowing stars last call** (snowing stars GIF; objkt link)
+last call ❄️
+
+"snowing stars" open edition closes tomorrow morning (dec 31, 10:41am et). 5.5 tez on @objktcom ↓
+
+**Thu 11am harvesting likes** (for-sale/a2-harvesting-likes.jpg; collected by FlyingBeagle, so no price or link)
+"harvesting likes" (2026) 🌸
+
+what if likes and hearts were fruit growing in a garden we've tended? nourishing, valuable, and never quite enough
+
+my wish for 2027: make what feeds you, whatever the count says 💟
+
+**Thu 4pm general assembly** (for-sale/general-assembly.mp4; https://objkt.com/tokens/KT1HS2ARf3rQSqDdWhuZd4hXfnKgE9a17NA5/5)
+"general assembly" (2026) 💎
+
+from my crystal republic world, where gemstones become architecture and flowers become monuments
+
+1/1 · 111 tez on @objktcom ↓
+
+**Thu 7pm for your safety** (for-sale/a4-for-your-safety.jpg; 1 of 3 left)
+"for your safety" (2026)
+
+cameras on every lamppost, watching the walk home
+
+last edition left · 20 tez on @objktcom ↓
+
+**Fri 1pm firm mattress** (for-sale/a10-firm-mattress.jpg; 2 of 3 left)
+"firm mattress" (2026)
+
+new year, same goal: rest 💤
+
+edition of 3 · 2 left · 15 tez on @objktcom ↓
+
+**Fri 7pm crystal republic** (news/images/crystal-republic-*.jpg; no link)
+"crystal republic" 💎 is a finalist in the ai design awards, sci-fi & fantasy, fantasy worlds
+
+a science-fantasy world built around abundance … black life imagined through wonder, pleasure and limitless scale
+
+next stop: barcelona, march 2027 ✈️

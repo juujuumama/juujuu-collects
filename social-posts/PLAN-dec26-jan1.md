@@ -1,25 +1,26 @@
-# X + Bluesky plan, Sat Dec 26 to Fri Jan 1: 3 posts a day (copy drafted Dec 23, awaiting Sierra's OK)
+# X + Bluesky plan, Sat Dec 26 to Fri Jan 1: 3 posts a day (copy APPROVED by Sierra Dec 23)
 
-Evening posts go at 6pm daily (Sierra Dec 23; was 7pm). Sunday: 11am, 1pm, 6pm.
+Times (Sierra Dec 23): every post not yet scheduled goes at 11am / 2:30pm / 6pm ET. Already-scheduled posts keep their times (little bird Sun 1pm, flock city Sat 4pm).
+The daily fill schedules these as Buffer slots free up (10 per channel), in date order.
 juujuu collects every 3 days at 11am: verdant Dec 26, red room Dec 29, next set Jan 1.
 Each post is a thread: post 1 = text + image, reply = link. Bluesky: @handles become plain names.
 Prices checked Dec 23 (objkt + Transient); re-check again right before each is scheduled (SuperRare ones too).
 
-| day | 11am | afternoon | 6pm |
+| day | 11am | 2:30pm | 6pm |
 |---|---|---|---|
-| Sat Dec 26 | 🔒 verdant (drafted) | 1pm 🎁 open editions | 4pm flock city (scheduled) |
+| Sat Dec 26 | 🔒 verdant (SCHEDULED) | 🎁 open editions · 4pm flock city (scheduled) | |
 | Sun Dec 27 | drifting away (Transient) | 1pm little bird (scheduled) | play time (scheduled, moved to 6pm) |
-| Mon Dec 28 | n is for nap canvas (drafted) | 1pm mountain (SuperRare) | summer of bites (Transient) |
-| Tue Dec 29 | 🔒 red room (drafted) | 1pm k is for kiss canvas | the house i became promo |
-| Wed Dec 30 | hands off GIF, no caption | 1pm vow to remember promo | snowing stars last call |
-| Thu Dec 31 | burn it in the art (Transient) | 4pm vow to remember promo 2 | for your safety (last edition) |
-| Fri Jan 1 | 🔒 juujuu collects, next set | 1pm firm mattress | the house i became promo 2 |
+| Mon Dec 28 | n is for nap canvas (drafted) | mountain (SuperRare) | summer of bites (Transient) |
+| Tue Dec 29 | 🔒 red room (drafted) | k is for kiss canvas | the house i became promo |
+| Wed Dec 30 | hands off GIF, no caption | vow to remember promo | snowing stars last call |
+| Thu Dec 31 | burn it in the art (Transient) | vow to remember promo 2 | for your safety (last edition) |
+| Fri Jan 1 | 🔒 juujuu collects, next set | firm mattress | the house i became promo 2 |
 
 Swaps by Sierra Dec 23: held in love + juju man out (replaced by Transient editions drifting away + summer of bites); 2026 shows recap + art & tools out (replaced by the house i became + vow to remember promos). hidden gem out (print posted Dec 22). harvesting likes out (sold); pruning for the algo is sold out too, so burn it in the art takes Thu 11am. general assembly + crystal republic out (posted recently); replaced by a second vow promo and a second house promo.
 
 ## copy
 
-**Sat 1pm open editions** (images: snowing stars GIF + little tree; links: snowing stars objkt + little tree objkt once minted)
+**Sat 2:30pm open editions** (images: snowing stars GIF + little tree; links: snowing stars objkt + little tree objkt once minted)
 two open editions to close out 2026 🎄
 
 "snowing stars" + "little tree," some of my last works of the year, made with my new custom holiday tools
@@ -33,7 +34,7 @@ don't know if i'm getting closer or further
 
 edition of 3 · 0.02 eth on @TransientLabs ↓
 
-**Mon 1pm mountain** (for-sale/a1-mountain.jpg; SuperRare 0.2 eth, re-check)
+**Mon 2:30pm mountain** (for-sale/a1-mountain.jpg; SuperRare 0.2 eth, re-check)
 "mountain" (2026)
 
 to rise above ⛰️
@@ -47,7 +48,7 @@ a summer measured not by vacations or sunsets, but by the marks left behind 🦟
 
 edition of 3 · 0.01 eth on @TransientLabs ↓
 
-**Tue 1pm k is for kiss** (canvas mockup + art; no link)
+**Tue 2:30pm k is for kiss** (canvas mockup + art; no link)
 "k is for kiss" (2026) 💋
 
 inspired by gustav klimt's "the kiss." klimt wrapped two lovers in gold … i wanted that same glow around a mother and her baby, the first kiss any of us knows
@@ -65,7 +66,7 @@ a woman turning into the walls, windows and rooms around her. grab yours before 
 reply 1: "hand off // hands off" (2026) · 1/1 · 0.17 eth on @SuperRare ↓
 reply 2: link
 
-**Wed 1pm vow to remember** (a vow work image; drop link)
+**Wed 2:30pm vow to remember** (a vow work image; drop link)
 ᴠᴏᴡ ᴛᴏ ʀᴇᴍᴇᴍʙᴇʀ 💟
 
 11 of 30 collected, 19 still waiting to be revealed
@@ -84,7 +85,7 @@ pages filled with heartbreak and problems that once felt impossible to escape. i
 
 a little ritual for the new year · edition of 3 · 0.015 eth on @TransientLabs ↓
 
-**Thu 4pm vow to remember 2** (sold/art/vow-what-will-he.jpg; drop link)
+**Thu 2:30pm vow to remember 2** (sold/art/vow-what-will-he.jpg; drop link)
 ᴠᴏᴡ ᴛᴏ ʀᴇᴍᴇᴍʙᴇʀ 💟
 
 last day of 2026 to collect one … 11 of 30 collected, 19 still to be revealed
@@ -98,7 +99,7 @@ cameras on every lamppost, watching the walk home
 
 last edition left · 20 tez on @objktcom ↓
 
-**Fri 1pm firm mattress** (for-sale/a10-firm-mattress.jpg; 2 of 3 left)
+**Fri 2:30pm firm mattress** (for-sale/a10-firm-mattress.jpg; 2 of 3 left)
 "firm mattress" (2026)
 
 new year, same goal: rest 💤

@@ -85,3 +85,5 @@ The X article ("everything i built while i was offline") is posted by hand on X,
 - Fri Dec 25 (Sierra Dec 23): 10am "the house i became" free 1/1 mint on @TransientLabs (X 6b2c37760af4bcbb62622da0 / Bsky 6b2c37780af4bcbb62623033) · 4pm little tree (moved from 11am) · cookie village moved to drafts (X 6b18b4e094ff6218562c238b / Bsky 6b18b4fb03621d5071576655).
 
 - Dec 23 (Sierra): evening posts move from 7pm to 6pm daily. Moved: fine ornaments Dec 23 → 6pm, reach Dec 24 → 6pm, play time Dec 27 → 6pm (Sunday = 11am / 1pm / 6pm).
+
+- Dec 23 (Sierra): Dec 26–Jan 1 copy approved (social-posts/PLAN-dec26-jan1.md). Posts not yet scheduled go at 11am / 2:30pm / 6pm ET. verdant scheduled Sat Dec 26 11am.

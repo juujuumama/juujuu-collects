@@ -9,7 +9,7 @@ The 8:12am morning reminder reads this file and includes open items. Check items
 - [ ] **Reel captions:** reels/CAPTIONS.md.
 - [ ] **Pick Instagram posts for Dec 29–Jan 1 (Dec 26 crystal republic + Dec 27 ancestral ground done).** Gen art Dec 26, Dec 29, Jan 1 (fireworks / new year works for Dec 29 + Jan 1); collage Dec 27, Dec 30 (sparkly / gold / new beginnings, or a canvas print). Send Claude the images for captions. Remind Sierra in the Dec 13 morning reminder.
 - [x] **"little bird" (2026) 1/1 video + music** scheduled Tue Dec 29 1pm, X 6b2c36573503cc1080c8a812 / Bsky 6b2c366aa67e7d5caa4d5afb (approved Dec 23). Queues now 10/10 on X and Bluesky.
-- [ ] **Fri Dec 25 10am: "the house i became" free 1/1 mint (Transient, ETH, 20 supply, 1/wallet, opens 10am ET)** as Sierra's christmas gift. Image christmas/the-house-i-became.jpg. Draft shown Dec 23, awaiting OK; schedule once a queue slot frees.
+- [x] **Fri Dec 25 10am: "the house i became"** free 1/1 mint on Transient, scheduled (X 6b2c37760af4bcbb62622da0 / Bsky 6b2c37780af4bcbb62623033). Little tree moved to 4pm; cookie village to drafts (Sierra Dec 23).
 - [ ] **Sat Dec 26: open edition gift repost** (snowing stars + little tree) as a holiday gift to collectors, last works of 2026 made with her new custom holiday tools. Copy for approval.
 - [ ] **Sierra: mint "little tree" as an objkt open edition** (holiday event), then send me the link + price so I update the Dec 25 11am little tree post to "new open edition on objkt".
 - [ ] **Christmas Day reel (IG24, Fri Dec 25): warm toes.** Caption is in batch-1/PLAN.md (IG9).

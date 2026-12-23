@@ -81,3 +81,5 @@ The X article ("everything i built while i was offline") is posted by hand on X,
 | Thu Dec 31 | IG30 reel: exhibition (more shows) | Sierra |
 
 - Tue Dec 29 1pm: "little bird" (2026) 1/1 video + original music, chorus lyrics in small caps; replies: how it was made + 222 tez on objkt, then link (X 6b2c36573503cc1080c8a812 / Bsky 6b2c366aa67e7d5caa4d5afb). Approved Dec 23.
+
+- Fri Dec 25 (Sierra Dec 23): 10am "the house i became" free 1/1 mint on @TransientLabs (X 6b2c37760af4bcbb62622da0 / Bsky 6b2c37780af4bcbb62623033) · 4pm little tree (moved from 11am) · cookie village moved to drafts (X 6b18b4e094ff6218562c238b / Bsky 6b18b4fb03621d5071576655).

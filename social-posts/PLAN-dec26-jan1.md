@@ -11,10 +11,10 @@ Prices checked Dec 23 (objkt + Transient); re-check again right before each is s
 | Mon Dec 28 | n is for nap canvas (drafted) | 1pm mountain (SuperRare) | summer of bites (Transient) |
 | Tue Dec 29 | 🔒 red room (drafted) | 1pm k is for kiss canvas | the house i became promo |
 | Wed Dec 30 | hands off GIF, no caption | 1pm vow to remember promo | snowing stars last call |
-| Thu Dec 31 | harvesting likes new-year wish | 4pm general assembly (objkt) | for your safety (last edition) |
-| Fri Jan 1 | 🔒 juujuu collects, next set | 1pm firm mattress | crystal republic finalist |
+| Thu Dec 31 | burn it in the art (Transient) | 4pm vow to remember promo 2 | for your safety (last edition) |
+| Fri Jan 1 | 🔒 juujuu collects, next set | 1pm firm mattress | the house i became promo 2 |
 
-Swaps by Sierra Dec 23: held in love + juju man out (replaced by Transient editions drifting away + summer of bites); 2026 shows recap + art & tools out (replaced by the house i became + vow to remember promos). hidden gem swapped for general assembly (hidden gem print posted Dec 22).
+Swaps by Sierra Dec 23: held in love + juju man out (replaced by Transient editions drifting away + summer of bites); 2026 shows recap + art & tools out (replaced by the house i became + vow to remember promos). hidden gem out (print posted Dec 22). harvesting likes out (sold); pruning for the algo is sold out too, so burn it in the art takes Thu 11am. general assembly + crystal republic out (posted recently); replaced by a second vow promo and a second house promo.
 
 ## copy
 
@@ -76,19 +76,19 @@ last call ❄️
 
 "snowing stars" open edition closes tomorrow morning (dec 31, 10:41am et). 5.5 tez on @objktcom ↓
 
-**Thu 11am harvesting likes** (for-sale/a2-harvesting-likes.jpg; collected by FlyingBeagle, so no price or link)
-"harvesting likes" (2026) 🌸
+**Thu 11am burn it in the art** (transient/burn-it-in-the-art.mp4, video with Sierra's song; https://www.transient.xyz/mint/burn-it-in-the-art; 3 of 3 left, 0.015 eth) — approved by Sierra Dec 23
+"burn it in the art" (2026) 🔥
 
-what if likes and hearts were fruit growing in a garden we've tended? nourishing, valuable, and never quite enough
+pages filled with heartbreak and problems that once felt impossible to escape. i couldn't destroy them, so i burned them in the art instead
 
-my wish for 2027: make what feeds you, whatever the count says 💟
+a little ritual for the new year · edition of 3 · 0.015 eth on @TransientLabs ↓
 
-**Thu 4pm general assembly** (for-sale/general-assembly.mp4; https://objkt.com/tokens/KT1HS2ARf3rQSqDdWhuZd4hXfnKgE9a17NA5/5)
-"general assembly" (2026) 💎
+**Thu 4pm vow to remember 2** (sold/art/vow-what-will-he.jpg; drop link)
+ᴠᴏᴡ ᴛᴏ ʀᴇᴍᴇᴍʙᴇʀ 💟
 
-from my crystal republic world, where gemstones become architecture and flowers become monuments
+last day of 2026 to collect one … 11 of 30 collected, 19 still to be revealed
 
-1/1 · 111 tez on @objktcom ↓
+20 tez on @dropdotart ↓
 
 **Thu 7pm for your safety** (for-sale/a4-for-your-safety.jpg; 1 of 3 left)
 "for your safety" (2026)
@@ -104,9 +104,9 @@ new year, same goal: rest 💤
 
 edition of 3 · 2 left · 15 tez on @objktcom ↓
 
-**Fri 7pm crystal republic** (news/images/crystal-republic-*.jpg; no link)
-"crystal republic" 💎 is a finalist in the ai design awards, sci-fi & fantasy, fantasy worlds
+**Fri 7pm the house i became 2** (another work from the series; mint link)
+"𝘵𝘩𝘦 𝘩𝘰𝘶𝘴𝘦 𝘪 𝘣𝘦𝘤𝘢𝘮𝘦" (2026)
 
-a science-fantasy world built around abundance … black life imagined through wonder, pleasure and limitless scale
+start 2027 with a 1/1 on eth, 𝗙𝗥𝗘𝗘 💟
 
-next stop: barcelona, march 2027 ✈️
+20 collages of a woman turning into the walls, windows and rooms around her. still minting on @TransientLabs ↓

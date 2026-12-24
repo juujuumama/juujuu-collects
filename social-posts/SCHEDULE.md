@@ -87,3 +87,4 @@ The X article ("everything i built while i was offline") is posted by hand on X,
 - Dec 23 (Sierra): evening posts move from 7pm to 6pm daily. Moved: fine ornaments Dec 23 → 6pm, reach Dec 24 → 6pm, play time Dec 27 → 6pm (Sunday = 11am / 1pm / 6pm).
 
 - Dec 23 (Sierra): Dec 26–Jan 1 copy approved (social-posts/PLAN-dec26-jan1.md). Posts not yet scheduled go at 11am / 2:30pm / 6pm ET. verdant scheduled Sat Dec 26 11am.
+- Thu Dec 24 9:22am: good morning + happy holidays (Basquiat colors book photo), posted now at Sierra's request. X 6b2d2ab8b187c1e57cc84e03 / Bsky 6b2d2abc19ced2050abe3413. Not on IG.

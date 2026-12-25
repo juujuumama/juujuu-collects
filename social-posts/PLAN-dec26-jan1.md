@@ -8,7 +8,7 @@ Prices checked Dec 23 (objkt + Transient); re-check again right before each is s
 
 | day | 11am | 2:30pm | 6pm |
 |---|---|---|---|
-| Sat Dec 26 | 🔒 verdant (SCHEDULED) | 🎁 snowing stars gift (little tree not minting; copy awaiting OK) · 4pm flock city (scheduled) | |
+| Sat Dec 26 | 🔒 verdant (SCHEDULED) | 🎁 snowing stars gift (SCHEDULED X 6b2ea62d1190b2fe84ac500c / Bsky 6b2ea6312b0a871074e5eed8) · 4pm flock city (scheduled) | |
 | Sun Dec 27 | drifting away (Transient) | 1pm little bird (scheduled) | play time (scheduled, moved to 6pm) |
 | Mon Dec 28 | n is for nap canvas (drafted) | mountain (SuperRare) | summer of bites (Transient) |
 | Tue Dec 29 | 🔒 red room (drafted) | k is for kiss canvas | the house i became promo |

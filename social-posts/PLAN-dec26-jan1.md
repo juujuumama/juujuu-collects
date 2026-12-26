@@ -11,10 +11,10 @@ Prices checked Dec 23 (objkt + Transient); re-check again right before each is s
 | Sat Dec 26 | 🔒 verdant (SCHEDULED) | 🎁 snowing stars gift (SCHEDULED X 6b2ea62d1190b2fe84ac500c / Bsky 6b2ea6312b0a871074e5eed8) · 4pm flock city (scheduled) | |
 | Sun Dec 27 | drifting away (Transient) | 1pm little bird (scheduled) | play time (scheduled, moved to 6pm) |
 | Mon Dec 28 | n is for nap canvas (drafted) | mountain (SuperRare) | summer of bites (Transient) |
-| Tue Dec 29 | 🔒 red room (drafted) | k is for kiss canvas | the house i became promo |
+| Tue Dec 29 | 🔒 red room (drafted) | k is for kiss canvas | ~~the house i became promo~~ SOLD OUT → flock city |
 | Wed Dec 30 | hands off GIF, no caption | vow to remember promo | snowing stars last call |
 | Thu Dec 31 | burn it in the art (Transient) | vow to remember promo 2 | for your safety (last edition) |
-| Fri Jan 1 | 🔒 juujuu collects, next set | firm mattress | the house i became promo 2 |
+| Fri Jan 1 | 🔒 juujuu collects, next set | firm mattress | ~~the house i became promo 2~~ SOLD OUT → mountain (if not placed earlier) |
 
 Swaps by Sierra Dec 23: held in love + juju man out (replaced by Transient editions drifting away + summer of bites); 2026 shows recap + art & tools out (replaced by the house i became + vow to remember promos). hidden gem out (print posted Dec 22). harvesting likes out (sold); pruning for the algo is sold out too, so burn it in the art takes Thu 11am. general assembly + crystal republic out (posted recently); replaced by a second vow promo and a second house promo.
 

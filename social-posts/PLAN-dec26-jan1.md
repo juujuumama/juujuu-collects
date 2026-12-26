@@ -34,7 +34,7 @@ don't know if i'm getting closer or further
 
 edition of 3 · 0.02 eth on @TransientLabs ↓
 
-**Mon 2:30pm mountain** (for-sale/a1-mountain.jpg; SuperRare 0.2 eth, re-check)
+**Mon 2:30pm mountain** (for-sale/a1-mountain.jpg; SuperRare 0.2 eth, confirmed by Sierra Dec 25; schedule Mon 2:30pm as soon as a slot opens)
 "mountain" (2026)
 
 to rise above ⛰️

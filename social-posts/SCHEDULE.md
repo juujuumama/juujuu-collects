@@ -88,3 +88,4 @@ The X article ("everything i built while i was offline") is posted by hand on X,
 
 - Dec 23 (Sierra): Dec 26–Jan 1 copy approved (social-posts/PLAN-dec26-jan1.md). Posts not yet scheduled go at 11am / 2:30pm / 6pm ET. verdant scheduled Sat Dec 26 11am.
 - Thu Dec 24 9:22am: good morning + happy holidays (Basquiat colors book photo), posted now at Sierra's request. X 6b2d2ab8b187c1e57cc84e03 / Bsky 6b2d2abc19ced2050abe3413. Not on IG.
+- Dec 25 (Sierra): little bird SOLD to moodslime (@moodslime_) on objkt. Sun Dec 27 1pm post: video + lyrics, reply "collected by @moodslime_ … thank you for giving my last musical animated work of 2026 a home", then objkt link reply. Fill Dec 25: drifting away Sun 11am (X 6b2f27139150bd720a7ff6c8 / Bsky 6b2f272a20526577bb994a02), n is for nap Mon 11am, red room Tue 11am on X only (Bluesky still draft; paused by Sierra).

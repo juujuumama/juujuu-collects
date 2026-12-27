@@ -3,6 +3,7 @@
 The 8:12am morning reminder reads this file and includes open items. Check items off (or ask Claude to) when done.
 
 ## Open
+- [ ] **⏰ Mon Dec 28: schedule Instagram content** (Sierra asked Dec 27). Send Claude: the "2026 wrapped" carousel (Dec 31), a still for Jan 4, a reel for Jan 6, a still for Jan 7. Grid placeholders are the pink tiles.
 - [ ] **Sun Jan 3 reel: ai psychosis summit, tokyo** (moved up from Jan 5 for the carousel → reel → still cadence). Draft video (no music) in reels/ig34-tokyo-summit-draft.mp4. Sierra adds music and posts it.
 - [ ] **Mon Dec 28 reel: artists holiday at moments. gallery (nyc).** Draft video (no music) in reels/ig27-artists-holiday-draft.mp4. Sierra adds music and posts it.
 - [ ] **Thu Dec 31 reel: algorithmic bloom at root 2 fruit (philly).** Draft video (no music) in reels/ig30-philly-root-2-fruit-draft.mp4. Sierra adds music and posts it.

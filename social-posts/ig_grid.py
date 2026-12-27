@@ -12,7 +12,7 @@ W, H, G = 360, 480, 4
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 f = lambda s, b=False: ImageFont.truetype(BOLD if b else FONT, s)
-NEXT = {"reel": "gen art", "gen": "collage", "collage": "reel", "carousel": "tue carousel / thu reel / sat post", "open": "your pick"}
+NEXT = {"carousel": "reel", "reel": "still image", "gen": "carousel", "collage": "carousel", "open": "your pick"}  # 2027 cadence: carousel -> reel -> still
 
 def main(out, today=None):
     today = today or (datetime.datetime.utcnow() - datetime.timedelta(hours=5)).date().isoformat()

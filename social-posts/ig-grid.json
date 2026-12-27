@@ -212,36 +212,68 @@
    "image": "reels/ig30-cover.jpg"
   },
   {
-   "n": 31,
+   "date": "2026-12-31",
+   "title": "2026 wrapped (coming)",
+   "type": "carousel",
+   "image": null,
+   "status": "suggested",
+   "n": 31
+  },
+  {
+   "n": 32,
    "date": "2027-01-01",
    "title": "harvesting likes",
    "type": "gen",
    "image": "for-sale/a2-harvesting-likes.jpg"
   },
   {
-   "n": 32,
+   "n": 33,
    "date": "2027-01-02",
    "title": "k is for kiss carousel (+ klimt)",
    "type": "carousel",
    "image": "ig-carousels/k-is-for-kiss/01.jpg"
   },
   {
-   "n": 33,
-   "date": "2027-01-04",
-   "title": "2026 shows",
-   "type": "carousel",
-   "image": "carousels/2026-shows/juujuumama-2026-shows-01.jpg"
-  },
-  {
    "n": 34,
-   "date": "2027-01-05",
+   "date": "2027-01-03",
    "title": "ai psychosis summit, tokyo reel",
    "type": "reel",
    "image": "reels/ig34-cover.jpg"
   },
   {
-   "n": 35,
+   "date": "2027-01-04",
+   "title": "still image (sierra picks)",
+   "type": "open",
+   "image": null,
+   "status": "suggested",
+   "n": 35
+  },
+  {
+   "n": 36,
+   "date": "2027-01-05",
+   "title": "2026 shows",
+   "type": "carousel",
+   "image": "carousels/2026-shows/juujuumama-2026-shows-01.jpg"
+  },
+  {
+   "date": "2027-01-06",
+   "title": "reel (sierra picks)",
+   "type": "open",
+   "image": null,
+   "status": "suggested",
+   "n": 37
+  },
+  {
    "date": "2027-01-07",
+   "title": "still image (sierra picks)",
+   "type": "open",
+   "image": null,
+   "status": "suggested",
+   "n": 38
+  },
+  {
+   "n": 39,
+   "date": "2027-01-08",
    "title": "art + tools",
    "type": "carousel",
    "image": "carousels/art-and-tools/juujuumama-carousel-01.jpg"

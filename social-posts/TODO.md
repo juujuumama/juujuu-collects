@@ -3,7 +3,7 @@
 The 8:12am morning reminder reads this file and includes open items. Check items off (or ask Claude to) when done.
 
 ## Open
-- [ ] **Tue Jan 5 reel: ai psychosis summit, tokyo.** Draft video (no music) in reels/ig34-tokyo-summit-draft.mp4. Sierra adds music and posts it.
+- [ ] **Sun Jan 3 reel: ai psychosis summit, tokyo** (moved up from Jan 5 for the carousel → reel → still cadence). Draft video (no music) in reels/ig34-tokyo-summit-draft.mp4. Sierra adds music and posts it.
 - [ ] **Mon Dec 28 reel: artists holiday at moments. gallery (nyc).** Draft video (no music) in reels/ig27-artists-holiday-draft.mp4. Sierra adds music and posts it.
 - [ ] **Thu Dec 31 reel: algorithmic bloom at root 2 fruit (philly).** Draft video (no music) in reels/ig30-philly-root-2-fruit-draft.mp4. Sierra adds music and posts it.
 - [ ] **Reel captions:** reels/CAPTIONS.md.
@@ -16,6 +16,9 @@ The 8:12am morning reminder reads this file and includes open items. Check items
 - [ ] **⚠️ Exhibition reels start Mon Dec 28 (IG27): show your art in Philly or Tokyo.** Then Thu Dec 31 (IG30) another exhibition reel. (Sierra asked not to let her forget.)
 - [ ] **Instagram reel: exhibitions + sales recap.** Summit photos from Tokyo, other live exhibition photos (Philly / Root 2 Fruit, Marfa / Art Blocks, Moments of the Unknown NYC) and the works that sold (SuperRare: system agents, overstimulation, the beast wears my face). Sierra edits it with music. Slots: IG27 Mon Dec 28 and IG30 Thu Dec 31. Images to pull from: `news/images/`.
 - [ ] **Canvas prints on Instagram.** Post "n is for nap" and "k is for kiss" (mockup + art carousel, same captions + hashtags) in free IG spots after the planned grid (after Dec 21). Images in social-posts/canvas/.
+
+- [ ] **New IG picks for 2027 cadence:** still image Mon Jan 4, reel Wed Jan 6, still image Thu Jan 7 (carousels Jan 5 "2026 shows" + Jan 8 "art + tools" moved in Buffer Dec 27).
+- [ ] **Wed Dec 31: "2026 wrapped" carousel** on X, Bluesky and IG. Sierra sends the images.
 
 ## Done
 - [x] Best posting times check (Dec 21): see analytics/times-check-2026-12-21.md

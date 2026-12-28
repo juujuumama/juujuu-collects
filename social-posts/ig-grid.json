@@ -273,6 +273,28 @@
    "title": "art + tools",
    "type": "carousel",
    "image": "carousels/art-and-tools/juujuumama-carousel-01.jpg"
+  },
+  {
+   "n": 40,
+   "date": "2027-01-09",
+   "title": "vow to remember reel",
+   "type": "reel",
+   "image": "reels/ig40-cover.jpg"
+  },
+  {
+   "n": 41,
+   "date": "2027-01-10",
+   "title": "digital still (sierra picks)",
+   "type": "open",
+   "image": null,
+   "status": "suggested"
+  },
+  {
+   "n": 42,
+   "date": "2027-01-11",
+   "title": "favorite collages of 2026",
+   "type": "carousel",
+   "image": "carousels/favorite-collages-2026/01-cover.jpg"
   }
  ]
 }

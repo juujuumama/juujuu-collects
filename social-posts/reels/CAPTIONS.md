@@ -57,9 +57,26 @@ for the last two years i've been home with my son. my days are spent tending …
 
 20 images of a woman turning into the walls, windows and rooms around her. made with midjourney v8.1 in july 2026, my last release of raw midjourney outputs. my practice is moving toward my own tools for overpainting, glitch and digital collage, so this one closes a chapter.
 
-i debated how to release it for over 5 months, then gave all 20 away as a free gift on transient labs. all claimed in under 24 hours 💟
+i debated how to release it for over 5 months, then gave all 20 away as a free gift on @transient_labs. all claimed in under 24 hours 💟
 
 thank you to everyone who gave one a home.
 
 #aiart #midjourney #digitalart #motherhood #blackartist
+```
+
+## IG40 · Fri Jan 9 · vow to remember (19 left to reveal)
+Video: reels/ig40-vow-to-remember-draft.mp4 (34s, no music; Sierra adds music and posts it). Re-check the count on objkt/drop.art the morning of (11 of 30 revealed as of Dec 28).
+
+```
+vow to remember (2026) 💟
+
+a reflection on stepping away from cannabis after nearly 20 years. then i became a mother, and my son made presence feel urgent. his childhood is happening once, and i don't want these years to feel fuzzy when i look back on them.
+
+each work starts as a midjourney v8.2 image, then gets glitched and animated with ribt//labs … fragmented and distorted, the way memory works.
+
+30 unique 1/1s, each one revealed only when it's collected. 11 revealed so far, 19 still waiting.
+
+20 tez each on @drop.art · link in bio
+
+#tezosart #glitchart #motherhood #digitalart #blackartist
 ```

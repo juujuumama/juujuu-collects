@@ -19,7 +19,7 @@ The 8:12am morning reminder reads this file and includes open items. Check items
 - [ ] **Canvas prints on Instagram.** Post "n is for nap" and "k is for kiss" (mockup + art carousel, same captions + hashtags) in free IG spots after the planned grid (after Dec 21). Images in social-posts/canvas/.
 
 - [ ] **New IG picks for 2027 cadence:** still image Mon Jan 4, reel Wed Jan 6, still image Thu Jan 7 (carousels Jan 5 "2026 shows" + Jan 8 "art + tools" moved in Buffer Dec 27).
-- [ ] **Wed Dec 31: "2026 wrapped" carousel** on X, Bluesky and IG. Sierra sends the images.
+- [ ] **⏰ Remind Sierra Mon Dec 28: send the "2026 wrapped" carousel + video** (she was updating them Dec 27). They go out Wed Dec 31 on X, Bluesky and IG.
 
 ## Done
 - [x] Best posting times check (Dec 21): see analytics/times-check-2026-12-21.md

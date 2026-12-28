@@ -356,7 +356,7 @@
   "theme": "deep water",
   "today": "deep water",
   "why": "",
-  "status": "planned",
+  "status": "drafted",
   "works": [
    {
     "src": "evm_0x299f9c8b8dc9fd59eb1d181d0bb589ef673d50e0_19.img",
@@ -395,7 +395,11 @@
     "focus_x": 0.5
    }
   ],
-  "template": "band"
+  "template": "band",
+  "buffer": {
+   "x": "6b32f71f13c76ae06204545d",
+   "bluesky": "6b32f71b87798c4a5e648478"
+  }
  },
  {
   "no": 9,

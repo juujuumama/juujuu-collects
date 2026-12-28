@@ -8,10 +8,8 @@ The 8:12am morning reminder reads this file and includes open items. Check items
 - [ ] **Mon Dec 28 reel: artists holiday at moments. gallery (nyc).** Draft video (no music) in reels/ig27-artists-holiday-draft.mp4. Sierra adds music and posts it.
 - [ ] **Thu Dec 31 reel: algorithmic bloom at root 2 fruit (philly).** Draft video (no music) in reels/ig30-philly-root-2-fruit-draft.mp4. Sierra adds music and posts it.
 - [ ] **Reel captions:** reels/CAPTIONS.md.
-- [ ] **Pick Instagram posts for Dec 29–Jan 1 (Dec 26 crystal republic + Dec 27 ancestral ground done).** Gen art Dec 26, Dec 29, Jan 1 (fireworks / new year works for Dec 29 + Jan 1); collage Dec 27, Dec 30 (sparkly / gold / new beginnings, or a canvas print). Send Claude the images for captions. Remind Sierra in the Dec 13 morning reminder.
 - [x] **"little bird" (2026) 1/1 video + music** scheduled Sun Dec 27 1pm (moved up by Sierra Dec 23), X 6b2c36573503cc1080c8a812 / Bsky 6b2c366aa67e7d5caa4d5afb (approved Dec 23). Queues now 10/10 on X and Bluesky.
 - [x] **Fri Dec 25 10am: "the house i became"** free 1/1 mint on Transient, scheduled (X 6b2c37760af4bcbb62622da0 / Bsky 6b2c37780af4bcbb62623033). Little tree moved to 4pm; cookie village to drafts (Sierra Dec 23).
-- [ ] **Sat Dec 26 2:30pm: open edition gift post** (snowing stars + little tree). Copy approved Dec 23 (PLAN-dec26-jan1.md); little tree dropped (not minting); reworked to snowing stars only, approved + scheduled Dec 25.
 - [x] ~~**Sierra: mint "little tree" as an objkt open edition**~~ Sierra Dec 25: not minting it for now (assume no unless she says otherwise). Dec 25 little tree post stays "unminted". (holiday event), then send me the link + price so I update the Dec 25 4pm little tree post to "new open edition on objkt".
 - [x] **Christmas Day reel (IG24, Fri Dec 25): warm toes.** Posted by Sierra Dec 25. Caption is in batch-1/PLAN.md (IG9).
 - [ ] **⚠️ Exhibition reels start Mon Dec 28 (IG27): show your art in Philly or Tokyo.** Then Thu Dec 31 (IG30) another exhibition reel. (Sierra asked not to let her forget.)
@@ -22,6 +20,8 @@ The 8:12am morning reminder reads this file and includes open items. Check items
 - [ ] **⏰ Remind Sierra Mon Dec 28: send the "2026 wrapped" carousel + video** (she was updating them Dec 27). They go out Wed Dec 31 on X, Bluesky and IG.
 
 ## Done
+- [x] **Sat Dec 26 2:30pm: open edition gift post** (snowing stars + little tree). Copy approved Dec 23 (PLAN-dec26-jan1.md); little tree dropped (not minting); reworked to snowing stars only, approved + scheduled Dec 25.
+- [x] **Pick Instagram posts for Dec 29–Jan 1 (Dec 26 crystal republic + Dec 27 ancestral ground done).** Gen art Dec 26, Dec 29, Jan 1 (fireworks / new year works for Dec 29 + Jan 1); collage Dec 27, Dec 30 (sparkly / gold / new beginnings, or a canvas print). Send Claude the images for captions. Remind Sierra in the Dec 13 morning reminder.
 - [x] Best posting times check (Dec 21): see analytics/times-check-2026-12-21.md
 - [x] X12 article quote post (scheduled Fri Dec 18, 4pm)
 - [x] COZY tezos tuesday recap (went out Dec 17, 9:30am)

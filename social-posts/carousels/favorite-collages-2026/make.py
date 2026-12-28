@@ -40,11 +40,11 @@ def footer(d, n):
 random.seed(7)
 # cover
 c = Image.new("RGBA", (W, H), CREAM + (255,)); d = ImageDraw.Draw(c)
-d.text((70, 90), "2026", font=mono(30), fill=PINK)
 d.text((64, 130), "my favorite", font=serif(118), fill=INK)
 d.text((64, 250), "collages", font=serif_i(140), fill=INK)
+d.text((70, 420), "from 2026", font=mono(40), fill=PINK)
 ims = [Image.open(os.path.join(D, w[0])) for w in WORKS]
-place(c, ims[0], 270, 820, (360, 520), 4); place(c, ims[2], 800, 790, (380, 480), -5); place(c, ims[1], 540, 1010, (380, 360), 2)
+place(c, ims[0], 260, 850, (340, 500), 4); place(c, ims[2], 820, 830, (360, 460), -5); place(c, ims[1], 545, 1020, (360, 340), 2)
 footer(d, 1); c.convert("RGB").save(os.path.join(D, "01-cover.jpg"), quality=93)
 # one slide per work
 for i, (fn, title, note) in enumerate(WORKS):

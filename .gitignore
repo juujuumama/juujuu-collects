@@ -4,3 +4,6 @@ __pycache__/
 no-*/
 out/
 cache/
+
+# vow GIF clips (large; rebuild from objkt CDN, see reels/ig40-vow-to-remember.json)
+social-posts/reels/vow/

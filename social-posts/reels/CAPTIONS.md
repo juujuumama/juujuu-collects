@@ -80,3 +80,20 @@ each work starts as a midjourney v8.2 image, then gets glitched and animated wit
 
 #tezosart #glitchart #motherhood #digitalart #blackartist
 ```
+
+## IG42 · Sun Jan 11 · carousel: my favorite collages from 2026
+Slides: carousels/favorite-collages-2026/01-04 (build: python3 -I make.py)
+
+```
+my favorite collages from 2026 ✂️
+
+blue squares: a vintage calvin and hobbes comic, cut into squares against blue paint. so much fun to make.
+
+violin: made while i was teaching a collage workshop, cutting right alongside everyone.
+
+les américains: my first time using the inside of a junk mail envelope … those security patterns became something i love.
+
+hand-cut collage · which one's your favorite?
+
+#analogcollage #handcutcollage #papercollage #collageart #collageartist
+```

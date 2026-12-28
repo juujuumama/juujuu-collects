@@ -66,7 +66,7 @@ def still_frames(seg):
         yield base.crop((round(x), round(y), round(x + cw), round(y + ch))).resize((W, H), Image.BILINEAR)
 
 def video_frames(seg):
-    cmd = ["ffmpeg", "-v", "error", "-ss", str(seg.get("start", 0)), "-t", str(seg["dur"]), "-i", seg["src"],
+    cmd = ["ffmpeg", "-nostdin", "-v", "error", "-stream_loop", "-1", "-ss", str(seg.get("start", 0)), "-t", str(seg["dur"]), "-i", seg["src"],
            "-vf", f"setpts=PTS/{seg.get('speed', 1)},fps={FPS}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"]
     p = subprocess.Popen(cmd, stdout=subprocess.PIPE)
     probe = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
@@ -75,7 +75,7 @@ def video_frames(seg):
     while True:
         b = p.stdout.read(vw * vh * 3)
         if len(b) < vw * vh * 3: break
-        yield fit_vertical(Image.frombytes("RGB", (vw, vh), b))
+        yield fit_vertical(Image.frombytes("RGB", (vw, vh), b), seg.get("fg_w"), seg.get("fg_top"))
 
 def main(spec, out):
     segs = json.load(open(spec))["segments"]

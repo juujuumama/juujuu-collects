@@ -5,7 +5,6 @@ The 8:12am morning reminder reads this file and includes open items. Check items
 ## Open
 - [ ] **⏰ Mon Dec 28: schedule Instagram content** (Sierra asked Dec 27). Send Claude: the "2026 wrapped" carousel (Dec 31), a still for Jan 4, a reel for Jan 6, a still for Jan 7. Grid placeholders are the pink tiles.
 - [ ] **Sun Jan 3 reel: ai psychosis summit, tokyo** (moved up from Jan 5 for the carousel → reel → still cadence). Draft video (no music) in reels/ig34-tokyo-summit-draft.mp4. Sierra adds music and posts it.
-- [ ] **Mon Dec 28 reel: artists holiday at moments. gallery (nyc).** Draft video (no music) in reels/ig27-artists-holiday-draft.mp4. Sierra adds music and posts it.
 - [ ] **Thu Dec 31 reel: algorithmic bloom at root 2 fruit (philly).** Draft video (no music) in reels/ig30-philly-root-2-fruit-draft.mp4. Sierra adds music and posts it.
 - [ ] **Reel captions:** reels/CAPTIONS.md.
 - [x] **"little bird" (2026) 1/1 video + music** scheduled Sun Dec 27 1pm (moved up by Sierra Dec 23), X 6b2c36573503cc1080c8a812 / Bsky 6b2c366aa67e7d5caa4d5afb (approved Dec 23). Queues now 10/10 on X and Bluesky.
@@ -20,6 +19,7 @@ The 8:12am morning reminder reads this file and includes open items. Check items
 - [ ] **⏰ Remind Sierra Mon Dec 28: send the "2026 wrapped" carousel + video** (she was updating them Dec 27). They go out Wed Dec 31 on X, Bluesky and IG.
 
 ## Done
+- [x] **Mon Dec 28 reel: artists holiday at moments. gallery (nyc).** Draft video (no music) in reels/ig27-artists-holiday-draft.mp4. Sierra adds music and posts it. Posted by Sierra Dec 28.
 - [x] **Sat Dec 26 2:30pm: open edition gift post** (snowing stars + little tree). Copy approved Dec 23 (PLAN-dec26-jan1.md); little tree dropped (not minting); reworked to snowing stars only, approved + scheduled Dec 25.
 - [x] **Pick Instagram posts for Dec 29–Jan 1 (Dec 26 crystal republic + Dec 27 ancestral ground done).** Gen art Dec 26, Dec 29, Jan 1 (fireworks / new year works for Dec 29 + Jan 1); collage Dec 27, Dec 30 (sparkly / gold / new beginnings, or a canvas print). Send Claude the images for captions. Remind Sierra in the Dec 13 morning reminder.
 - [x] Best posting times check (Dec 21): see analytics/times-check-2026-12-21.md

@@ -9,11 +9,12 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 W, H, FPS = 1080, 1920, 30
 FONT = "/home/user/juujuu-collects/fonts/fraunces-latin-500-italic.woff2"  # site serif (Fraunces)
 
-def fit_vertical(im):
-    """Fill 1080x1920: portrait images are cropped, others sit on a blurred copy of themselves."""
+def fit_vertical(im, fg_w=None, fg_top=None):
+    """Fill 1080x1920: portrait images are cropped, others sit on a blurred copy of themselves.
+    fg_w/fg_top (optional): shrink the image to fg_w px wide and place its top at fg_top, leaving room for text."""
     im = im.convert("RGB")
     r = im.width / im.height
-    if r <= 0.62:
+    if r <= 0.62 and not fg_w:
         s = max(W / im.width, H / im.height)
         im2 = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
         x, y = (im2.width - W) // 2, (im2.height - H) // 2
@@ -23,6 +24,10 @@ def fit_vertical(im):
     x, y = (bg.width - W) // 2, (bg.height - H) // 2
     bg = bg.crop((x, y, x + W, y + H)).filter(ImageFilter.GaussianBlur(40))
     bg = Image.blend(bg, Image.new("RGB", (W, H), (0, 0, 0)), 0.35)
+    if fg_w:
+        fg = im.resize((fg_w, round(im.height * fg_w / im.width)), Image.LANCZOS)
+        bg.paste(fg, ((W - fg.width) // 2, fg_top if fg_top is not None else (H - fg.height) // 2))
+        return bg
     fg = im.copy(); fg.thumbnail((W, H - 500), Image.LANCZOS)
     if fg.width < W: fg = fg.resize((W, round(fg.height * W / fg.width)), Image.LANCZOS)
     bg.paste(fg, ((W - fg.width) // 2, (H - fg.height) // 2))
@@ -53,7 +58,7 @@ def still_frames(seg):
     if seg.get("square"):
         a = min(im.size); cx = seg.get("cx", 0.5)
         x = round((im.width - a) * cx); im = im.crop((x, (im.height - a) // 2, x + a, (im.height - a) // 2 + a))
-    base = fit_vertical(im)
+    base = fit_vertical(im, seg.get("fg_w"), seg.get("fg_top"))
     n = round(seg["dur"] * FPS); z0, z1 = 1.0, seg.get("zoom", 1.08)
     for i in range(n):
         z = z0 + (z1 - z0) * i / max(1, n - 1)

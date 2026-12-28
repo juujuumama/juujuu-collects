@@ -6,8 +6,10 @@
    "dur": 3.0,
    "zoom": 1.08,
    "text": "the house i became (2026)",
-   "pos": "top",
-   "size": 70
+   "pos": 380,
+   "size": 70,
+   "fg_w": 860,
+   "fg_top": 640
   },
   {
    "kind": "still",
@@ -15,8 +17,10 @@
    "dur": 3.4,
    "zoom": 1.08,
    "text": "for two years i've been home with my son, holding the house and everyone in it together",
-   "pos": "top",
-   "size": 50
+   "pos": 380,
+   "size": 50,
+   "fg_w": 860,
+   "fg_top": 640
   },
   {
    "kind": "still",
@@ -24,8 +28,10 @@
    "dur": 3.2,
    "zoom": 1.08,
    "text": "somewhere in that, the line between me and the house started to blur",
-   "pos": "top",
-   "size": 52
+   "pos": 380,
+   "size": 52,
+   "fg_w": 860,
+   "fg_top": 640
   },
   {
    "kind": "still",
@@ -33,8 +39,10 @@
    "dur": 3.2,
    "zoom": 1.08,
    "text": "20 collages of a woman turning into the walls, windows and rooms around her",
-   "pos": "top",
-   "size": 50
+   "pos": 380,
+   "size": 50,
+   "fg_w": 860,
+   "fg_top": 640
   },
   {
    "kind": "still",
@@ -42,7 +50,9 @@
    "dur": 0.5,
    "zoom": 1.03,
    "text": "",
-   "pos": "top"
+   "pos": "top",
+   "fg_w": 860,
+   "fg_top": 640
   },
   {
    "kind": "still",
@@ -50,7 +60,9 @@
    "dur": 0.5,
    "zoom": 1.03,
    "text": "",
-   "pos": "top"
+   "pos": "top",
+   "fg_w": 860,
+   "fg_top": 640
   },
   {
    "kind": "still",
@@ -58,7 +70,9 @@
    "dur": 0.5,
    "zoom": 1.03,
    "text": "",
-   "pos": "top"
+   "pos": "top",
+   "fg_w": 860,
+   "fg_top": 640
   },
   {
    "kind": "still",
@@ -66,7 +80,9 @@
    "dur": 0.5,
    "zoom": 1.03,
    "text": "",
-   "pos": "top"
+   "pos": "top",
+   "fg_w": 860,
+   "fg_top": 640
   },
   {
    "kind": "still",
@@ -74,7 +90,9 @@
    "dur": 0.5,
    "zoom": 1.03,
    "text": "",
-   "pos": "top"
+   "pos": "top",
+   "fg_w": 860,
+   "fg_top": 640
   },
   {
    "kind": "still",
@@ -82,7 +100,9 @@
    "dur": 0.5,
    "zoom": 1.03,
    "text": "",
-   "pos": "top"
+   "pos": "top",
+   "fg_w": 860,
+   "fg_top": 640
   },
   {
    "kind": "still",
@@ -90,7 +110,9 @@
    "dur": 0.5,
    "zoom": 1.03,
    "text": "",
-   "pos": "top"
+   "pos": "top",
+   "fg_w": 860,
+   "fg_top": 640
   },
   {
    "kind": "still",
@@ -98,7 +120,9 @@
    "dur": 0.5,
    "zoom": 1.03,
    "text": "",
-   "pos": "top"
+   "pos": "top",
+   "fg_w": 860,
+   "fg_top": 640
   },
   {
    "kind": "still",
@@ -106,8 +130,10 @@
    "dur": 3.4,
    "zoom": 1.08,
    "text": "my last release of raw midjourney outputs. this one closes a chapter",
-   "pos": "top",
-   "size": 52
+   "pos": 380,
+   "size": 52,
+   "fg_w": 860,
+   "fg_top": 640
   },
   {
    "kind": "still",
@@ -115,8 +141,10 @@
    "dur": 3.0,
    "zoom": 1.08,
    "text": "i debated how to release it for over 5 months",
-   "pos": "top",
-   "size": 54
+   "pos": 380,
+   "size": 54,
+   "fg_w": 860,
+   "fg_top": 640
   },
   {
    "kind": "still",
@@ -124,8 +152,10 @@
    "dur": 3.2,
    "zoom": 1.08,
    "text": "then gave all 20 away as a free gift to close the year",
-   "pos": "top",
-   "size": 54
+   "pos": 380,
+   "size": 54,
+   "fg_w": 860,
+   "fg_top": 640
   },
   {
    "kind": "still",
@@ -133,7 +163,9 @@
    "dur": 0.5,
    "zoom": 1.03,
    "text": "",
-   "pos": "top"
+   "pos": "top",
+   "fg_w": 860,
+   "fg_top": 640
   },
   {
    "kind": "still",
@@ -141,7 +173,9 @@
    "dur": 0.5,
    "zoom": 1.03,
    "text": "",
-   "pos": "top"
+   "pos": "top",
+   "fg_w": 860,
+   "fg_top": 640
   },
   {
    "kind": "still",
@@ -149,7 +183,9 @@
    "dur": 0.5,
    "zoom": 1.03,
    "text": "",
-   "pos": "top"
+   "pos": "top",
+   "fg_w": 860,
+   "fg_top": 640
   },
   {
    "kind": "still",
@@ -157,7 +193,9 @@
    "dur": 0.5,
    "zoom": 1.03,
    "text": "",
-   "pos": "top"
+   "pos": "top",
+   "fg_w": 860,
+   "fg_top": 640
   },
   {
    "kind": "still",
@@ -165,8 +203,10 @@
    "dur": 3.4,
    "zoom": 1.08,
    "text": "all 20 claimed in under 24 hours\nsold out",
-   "pos": "top",
-   "size": 58
+   "pos": 380,
+   "size": 58,
+   "fg_w": 860,
+   "fg_top": 640
   },
   {
    "kind": "still",
@@ -174,8 +214,10 @@
    "dur": 3.0,
    "zoom": 1.08,
    "text": "thank you for giving them a home",
-   "pos": "top",
-   "size": 58
+   "pos": 380,
+   "size": 58,
+   "fg_w": 860,
+   "fg_top": 640
   }
  ]
 }

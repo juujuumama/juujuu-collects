@@ -87,7 +87,7 @@ Slides: carousels/favorite-collages-2026/01-04 (build: python3 -I make.py)
 ```
 my favorite collages from 2026 ✂️
 
-blue squares: a vintage calvin and hobbes comic, cut into squares against blue paint. so much fun to make.
+blue squares: a vintage calvin and hobbes comic cut into squares, alternating with squares from a magazine photo of an abstract painting. so much fun to make.
 
 violin: made while i was teaching a collage workshop, cutting right alongside everyone.
 

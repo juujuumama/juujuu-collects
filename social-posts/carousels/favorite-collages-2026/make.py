@@ -6,7 +6,7 @@ W, H = 1080, 1350; CREAM = (244, 238, 228); INK = (30, 26, 40); PINK = (214, 51,
 serif_i = lambda s: ImageFont.truetype(F + "instrument-serif-latin-400-italic.woff2", s)
 serif = lambda s: ImageFont.truetype(F + "instrument-serif-latin-400-normal.woff2", s)
 mono = lambda s: ImageFont.truetype(F + "courier-prime-latin-400-normal.woff2", s)
-WORKS = [("bluesquares.jpg", "blue squares", "cut from a vintage calvin and hobbes comic, squared off against blue paint. so much fun to make."),
+WORKS = [("bluesquares.jpg", "blue squares", "a vintage calvin and hobbes comic cut into squares, alternating with squares from a magazine photo of an abstract painting. so much fun to make."),
          ("violin.jpg", "violin", "made while i was teaching a collage workshop, cutting right alongside everyone."),
          ("lesamericains.jpg", "les américains", "my first time using the inside of a junk mail envelope. those patterns became something i love.")]
 

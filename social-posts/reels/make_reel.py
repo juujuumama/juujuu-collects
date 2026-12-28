@@ -72,10 +72,18 @@ def video_frames(seg):
     probe = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
                             "-of", "csv=p=0", seg["src"]], capture_output=True, text=True).stdout.strip().split(",")
     vw, vh = int(probe[0]), int(probe[1])
+    bg = None
     while True:
         b = p.stdout.read(vw * vh * 3)
         if len(b) < vw * vh * 3: break
-        yield fit_vertical(Image.frombytes("RGB", (vw, vh), b), seg.get("fg_w"), seg.get("fg_top"))
+        im = Image.frombytes("RGB", (vw, vh), b)
+        if seg.get("still_bg") and seg.get("fg_w"):
+            # blurred background frozen on the segment's first frame; only the artwork moves
+            if bg is None: bg = fit_vertical(im, seg["fg_w"], H)
+            fr = bg.copy(); fg = im.resize((seg["fg_w"], round(vh * seg["fg_w"] / vw)), Image.LANCZOS)
+            fr.paste(fg, ((W - fg.width) // 2, seg.get("fg_top", (H - fg.height) // 2))); yield fr
+        else:
+            yield fit_vertical(im, seg.get("fg_w"), seg.get("fg_top"))
 
 def main(spec, out):
     segs = json.load(open(spec))["segments"]

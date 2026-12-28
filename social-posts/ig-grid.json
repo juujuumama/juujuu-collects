@@ -213,10 +213,9 @@
   },
   {
    "date": "2026-12-31",
-   "title": "2026 wrapped (coming)",
+   "title": "2026 wrapped",
    "type": "carousel",
-   "image": null,
-   "status": "suggested",
+   "image": "wrapped/01-cover.png",
    "n": 31
   },
   {

@@ -46,3 +46,20 @@ made with my personalized @midjourney v8.2 model, september 2026
 
 #aiart #afrofuturism #tokyo #shibuya #midjourney
 ```
+
+## IG37 · Wed Jan 6 · the house i became (sold out)
+Video: reels/ig37-the-house-i-became-draft.mp4 (34.8s, no music; Sierra adds music and posts it)
+
+```
+the house i became (2026) 🏠
+
+for the last two years i've been home with my son. my days are spent tending … cooking, cleaning, caretaking, holding the house together. somewhere in that, the line between me and the house started to blur.
+
+20 images of a woman turning into the walls, windows and rooms around her. made with midjourney v8.1 in july 2026, my last release of raw midjourney outputs. my practice is moving toward my own tools for overpainting, glitch and digital collage, so this one closes a chapter.
+
+i debated how to release it for over 5 months, then gave all 20 away as a free gift on transient labs. all claimed in under 24 hours 💟
+
+thank you to everyone who gave one a home.
+
+#aiart #midjourney #digitalart #motherhood #blackartist
+```

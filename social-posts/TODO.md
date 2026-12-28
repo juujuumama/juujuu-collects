@@ -15,7 +15,7 @@ The 8:12am morning reminder reads this file and includes open items. Check items
 - [ ] **Instagram reel: exhibitions + sales recap.** Summit photos from Tokyo, other live exhibition photos (Philly / Root 2 Fruit, Marfa / Art Blocks, Moments of the Unknown NYC) and the works that sold (SuperRare: system agents, overstimulation, the beast wears my face). Sierra edits it with music. Slots: IG27 Mon Dec 28 and IG30 Thu Dec 31. Images to pull from: `news/images/`.
 - [ ] **Canvas prints on Instagram.** Post "n is for nap" and "k is for kiss" (mockup + art carousel, same captions + hashtags) in free IG spots after the planned grid (after Dec 21). Images in social-posts/canvas/.
 
-- [ ] **New IG picks for 2027 cadence:** still image Mon Jan 4, reel Wed Jan 6, still image Thu Jan 7 (carousels Jan 5 "2026 shows" + Jan 8 "art + tools" moved in Buffer Dec 27).
+- [ ] **Wed Jan 6 reel: the house i became (sold out).** Draft video (no music) in reels/ig37-the-house-i-became-draft.mp4, caption in reels/CAPTIONS.md. Sierra adds music and posts it. (Jan 4 + Jan 7 collages scheduled Dec 28.)
 - [ ] **⏰ Remind Sierra Mon Dec 28: send the "2026 wrapped" carousel + video** (she was updating them Dec 27). They go out Wed Dec 31 on X, Bluesky and IG.
 
 ## Done

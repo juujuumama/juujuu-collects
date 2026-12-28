@@ -48,7 +48,7 @@ made with my personalized @midjourney v8.2 model, september 2026
 ```
 
 ## IG37 · Wed Jan 6 · the house i became (sold out)
-Video: reels/ig37-the-house-i-became-draft.mp4 (34.8s, no music; Sierra adds music and posts it)
+Video: reels/ig37-the-house-i-became-draft.mp4 (about 46s, no music; Sierra adds music and posts it)
 
 ```
 the house i became (2026) 🏠

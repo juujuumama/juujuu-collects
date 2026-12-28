@@ -13,7 +13,7 @@ Prices checked Dec 23 (objkt + Transient); re-check again right before each is s
 | Mon Dec 28 | n is for nap canvas (drafted) | mountain (SuperRare) | summer of bites (Transient) |
 | Tue Dec 29 | 🔒 red room | vow to remember promo (replaced k is for kiss, Sierra Dec 26; k is for kiss stays on IG Jan 2) | ~~the house i became promo~~ SOLD OUT → flock city |
 | Wed Dec 30 | hands off GIF, no caption | ~~vow promo~~ moved to Tue → mountain | snowing stars last call |
-| Thu Dec 31 | burn it in the art (Transient) | vow to remember promo 2 | for your safety (last edition) |
+| Thu Dec 31 | burn it in the art (Transient) | 2026 wrapped video (Sierra Dec 28) | vow to remember promo 2 (moved from 2:30pm) · ~~for your safety~~ → January |
 | Fri Jan 1 | 🔒 juujuu collects, next set | firm mattress | ~~the house i became promo 2~~ SOLD OUT → mountain (if not placed earlier) |
 
 Swaps by Sierra Dec 23: held in love + juju man out (replaced by Transient editions drifting away + summer of bites); 2026 shows recap + art & tools out (replaced by the house i became + vow to remember promos). hidden gem out (print posted Dec 22). harvesting likes out (sold); pruning for the algo is sold out too, so burn it in the art takes Thu 11am. general assembly + crystal republic out (posted recently); replaced by a second vow promo and a second house promo.

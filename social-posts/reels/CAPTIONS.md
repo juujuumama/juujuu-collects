@@ -97,3 +97,16 @@ hand-cut collage · which one's your favorite?
 
 #analogcollage #handcutcollage #papercollage #collageart #collageartist
 ```
+
+## IG41 · Sat Jan 10 · still: system agents (draft, awaiting Sierra's ok)
+Image: news/images/n1-system-agents.jpg (original 3:2, no frame)
+
+```
+system agents (2026) 💻
+
+inspired by the matrix (1999) … rows of identical agents in suits covered in code, made with neon dreamscape, a custom model i trained on my own work.
+
+it showed in the artist corner at the lumberyard during art blocks marfa weekend, curated by aventurine, and was collected on superrare by justin aversano. 3 months in a row of 1/1 sales there 💟
+
+#aiart #custommodel #digitalart #superrare #artblocks #thematrix
+```

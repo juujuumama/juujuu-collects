@@ -12,6 +12,7 @@ Rules: ETH rotation SuperRare → Transient → networked.art (one a day, 2:30pm
 | Thu Jan 7 | 🔒 juujuu collects | SR: mommy did it!!, 0.15 | with you (collage) |
 | Fri Jan 8 | art + tools (from IG carousel) | Transient: chasing butterflies (1/1), 0.2 reserve | objkt: mr. golden sun |
 | Sat Jan 9 | objkt: slipping through my fingers | networked: cotton candy quartz (2023), $158 | vow to remember reel |
-| Sun Jan 10 | 🔒 juujuu collects | SR: a pain inside, 0.25 | system agents (sold, Marfa story) |
+| Sun Jan 10 | 🔒 juujuu collects | SR: a pain inside, 0.25 | personal / process (TBD) |
 
 Next Transient days (Jan 11+): midjourney medical, saint futbol, the power of love.
+- Dec 28: Sierra: don't post system agents. Removed from X/Bluesky Jan 10 6pm.

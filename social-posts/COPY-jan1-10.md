@@ -1,0 +1,154 @@
+# X copy, Jan 1–10, 2027. DRAFT for Sierra's approval; nothing is scheduled yet.
+Every for-sale post is a thread: text + image, then the link alone in the reply.
+Bluesky gets the same text with @handles as plain names (superrare, transient labs, objkt, networked.art).
+Prices re-checked the day before each post.
+
+## Fri Jan 1
+**11am · juujuu collects: deep water** (X draft already built)
+**2:30pm · SuperRare**
+"seen potential" (2026)
+
+about projection: the way we fill in the missing pieces and mistake potential for reality.
+
+1/1 · 0.15 eth · available on @SuperRare ↓
+**6pm · follow me on IG** (X draft already built)
+
+## Sat Jan 2
+**11am · cowrie eyes** ⚠️ NEED SIERRA'S NOTES (year, size, what it's about)
+"cowrie eyes" (2026) ✂️
+
+[one line from sierra]
+
+hand-cut collage
+**2:30pm · Transient**
+"what are you?" (2026)
+
+1/1 · reserve auction · 0.2 eth on @TransientLabs ↓
+(⚠️ no description on the token; want to add a line?)
+**6pm · objkt**
+"patient history" (2026)
+
+inspired by my trips to the ER over the last couple of years, and how it feels to be a patient instead of just a person.
+
+midjourney + digital painting · ed. 5 · 3 left · 20 tez on @objktcom ↓
+
+## Sun Jan 3
+**11am · ancestral ground**
+"ancestral ground" (2026) ✂️
+
+striding over autumn mountains beneath a moss-draped oak … my last analog collage of 2026, pieced together from discarded magazines.
+**2:30pm · networked.art** (reminder to relist at 9am; add price once relisted)
+"saint crash out" (2026)
+
+the patron saint of posting through it 🕯️ my first time taking images apart and glitching them by hand: midjourney base, animated with ribt//labs tools.
+
+1/1 · [price] on networked.art ↓
+**6pm · objkt**
+"she wore (green) feathers" (2026) 🪶
+
+shaggy feather coat, textured tights, thigh-high boots
+
+1/1 · 50 tez on @objktcom ↓
+
+## Mon Jan 4
+**11am · juujuu collects** (built by kit.py on the day)
+**2:30pm · SuperRare**
+"going home" (2026)
+
+an early output from "cut from elsewhere," a model i trained on titles.xyz using only my hand-cut collages from 2024–2026 ✂️
+
+1/1 · 0.25 eth · available on @SuperRare ↓
+**6pm · our ancestors adorned their crowns in gold**
+"our ancestors adorned their crowns in gold" (2026) ✂️
+
+locs swept up and cuffed in gold, a flower held close … a small collage about the beauty we inherit.
+
+hand-cut collage · 4.5 × 3.5 in
+
+## Tue Jan 5
+**11am · 2026 shows** (from the IG carousel)
+last year my art traveled around the world 🌍
+
+[city list from the carousel] … thank you to every curator and space that showed my work 💟
+**1pm · #tezostuesday open call** (theme TBD)
+**2:30pm · Transient**
+"family artifacts" (2026)
+
+toys, keepsakes and gifts become artifacts of childhood … small vessels that carry memory long after we outgrow them.
+
+edition of 3 · 0.01 eth on @TransientLabs ↓
+**6pm · objkt**
+"(no) crying in the casino" (2026) 🎰
+
+made with neon dreamscape, my custom AI model on titles.xyz
+
+last edition · 20 tez on @objktcom ↓
+
+## Wed Jan 6
+**11am · objkt**
+"maybe you were there" (2026)
+
+1/1 · 15 tez on @objktcom ↓
+**2:30pm · networked.art**
+"man wey wear bead" (2023) 📿
+
+"man who wears beads." in nigerian culture, beads often signify wealth, status and heritage.
+
+1/1 · $237 on networked.art ↓
+**6pm · personal / process** ⚠️ need a photo or idea from Sierra
+
+## Thu Jan 7
+**11am · juujuu collects**
+**2:30pm · SuperRare**
+"mommy did it!!" (2026)
+
+about the little things parents take care of every day, and the moment a child realizes you'll always try to protect them.
+
+1/1 · 0.15 eth · available on @SuperRare ↓
+**6pm · with you**
+"with you" (2026) ✂️
+
+two figures, forehead to forehead, holding a stone heart between them … a reminder of who you carry into the new year.
+
+hand-cut collage · 4.5 × 3.5 in
+
+## Fri Jan 8
+**11am · art + tools** (from the IG carousel)
+the tools behind my art 🛠️ [summary from the carousel]
+**2:30pm · Transient**
+"chasing butterflies" (2026) 🦋
+
+1/1 · reserve auction · 0.2 eth on @TransientLabs ↓
+**6pm · objkt**
+"mr. golden sun" (2026) ☀️
+
+oh mr. sun, sun, mr. golden sun, please shine down on me
+
+midjourney base, glitched + animated by hand with ribt//labs
+
+1/1 · 100 tez on @objktcom ↓
+
+## Sat Jan 9
+**11am · objkt**
+"slipping through my fingers" (2026)
+
+how can little legs move so fast?
+
+midjourney + digital painting · ed. 5 · 4 left · 20 tez on @objktcom ↓
+**2:30pm · networked.art**
+"cotton candy quartz" (2023) 🍬
+
+a pink quartz cluster that looks just like cotton candy … a crystal confection ✨
+
+1/1 · $158 on networked.art ↓
+**6pm · vow to remember reel** (cross-post of the IG reel; count re-checked that day)
+
+## Sun Jan 10
+**11am · juujuu collects**
+**2:30pm · SuperRare**
+"a pain inside" (2026)
+
+another early output from "cut from elsewhere," my titles.xyz model trained only on my hand-cut collages ✂️
+
+1/1 · 0.25 eth · available on @SuperRare ↓
+**6pm · personal / process** ⚠️ need a photo or idea from Sierra

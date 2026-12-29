@@ -1,0 +1,15 @@
+# X / Bluesky plan, Jan 1–10, 2027 (draft lineup, not yet approved; copy not written)
+Rules: ETH rotation SuperRare → Transient → networked.art (one a day, 2:30pm); at most one objkt work a day; juujuu collects every 3 days at 11am.
+
+| day | 11am | 2:30pm (ETH) | 6pm |
+|---|---|---|---|
+| Fri Jan 1 | 🔒 deep water (X draft ready) | SR: seen potential, 0.15 | follow me on IG (X draft ready) |
+| Sat Jan 2 | cowrie eyes (new collage) | Transient: midjourney medical, 0.1 reserve | objkt: patient history |
+| Sun Jan 3 | ancestral ground (collage) | networked: saint crash out (Sierra relisting; 9am reminder set) | objkt: she wore (green) feathers |
+| Mon Jan 4 | 🔒 juujuu collects | SR: going home, 0.25 | our ancestors adorned their crowns in gold (collage) |
+| Tue Jan 5 | 2026 shows (from IG carousel) + 1pm #tezostuesday | Transient: saint futbol, 0.05 reserve | objkt: (no) crying in the casino |
+| Wed Jan 6 | objkt: maybe you were there | networked: man wey wear bead (2023), $237 | personal / process |
+| Thu Jan 7 | 🔒 juujuu collects | SR: mommy did it!!, 0.15 | with you (collage) |
+| Fri Jan 8 | art + tools (from IG carousel) | Transient: the power of love, 0.05 reserve | objkt: mr. golden sun |
+| Sat Jan 9 | objkt: slipping through my fingers | networked: cotton candy quartz (2023), $158 | vow to remember reel |
+| Sun Jan 10 | 🔒 juujuu collects | SR: a pain inside, 0.25 | system agents (sold, Marfa story) |

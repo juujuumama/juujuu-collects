@@ -4,7 +4,7 @@ Rules: ETH rotation SuperRare → Transient → networked.art (one a day, 2:30pm
 | day | 11am | 2:30pm (ETH) | 6pm |
 |---|---|---|---|
 | Fri Jan 1 | 🔒 deep water (X draft ready) | SR: seen potential, 0.15 | follow me on IG (X draft ready) |
-| Sat Jan 2 | cowrie eyes (new collage) | Transient: what are you? (1/1), 0.2 reserve | objkt: patient history |
+| Sat Jan 2 | cowrie eyes (new collage) | Transient: what are you? (1/1), 0.2 reserve | vow to remember promo (moved from Wed Dec 30; X 6b2f2a029150bd720a80df63 / Bsky 6b2f2a0773b72b98a4eea3a8) |
 | Sun Jan 3 | ancestral ground (collage) | networked: saint crash out (Sierra relisting; 9am reminder set) | objkt: she wore (green) feathers |
 | Mon Jan 4 | 🔒 juujuu collects | SR: going home, 0.25 | our ancestors adorned their crowns in gold (collage) |
 | Tue Jan 5 | 2026 shows (from IG carousel) + 1pm #tezostuesday | Transient: family artifacts (ed of 3), 0.01 | objkt: (no) crying in the casino |
@@ -16,3 +16,4 @@ Rules: ETH rotation SuperRare → Transient → networked.art (one a day, 2:30pm
 
 Next Transient days (Jan 11+): midjourney medical, saint futbol, the power of love.
 - Dec 28: Sierra: don't post system agents. Removed from X/Bluesky Jan 10 6pm.
+- Dec 29 (Sierra): vow promo moved Wed Dec 30 2:30pm → Sat Jan 2 6pm, replacing patient history (it moves to the next round). Wed Dec 30 2:30pm = garnet sold out.

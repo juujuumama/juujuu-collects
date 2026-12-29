@@ -26,12 +26,7 @@ hand-cut collage from magazines and books · 10 × 7 in
 as a black multiracial woman, "what are you?" is a question i've been asked more times than i can count. this work is about existing between categories while refusing to be reduced to one.
 
 1/1 · 0.2 eth reserve on @TransientLabs ↓
-**6pm · objkt**
-"patient history" (2026)
-
-inspired by my trips to the ER since the complications around my son's birth, and how it feels to be a patient instead of just a person.
-
-midjourney + digital painting · ed. 5 · 3 left · 20 tez on @objktcom ↓
+**6pm · vow to remember promo** (already scheduled, moved from Wed Dec 30; re-check the count Friday)
 
 ## Sun Jan 3
 **11am · ancestral ground**

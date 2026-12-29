@@ -1,6 +1,6 @@
 # X copy, Jan 1–10, 2027. DRAFT for Sierra's approval; nothing is scheduled yet.
 Every for-sale post is a thread: text + image, then the link alone in the reply.
-Bluesky gets the same text with @handles as plain names (superrare, transient labs, objkt, networked.art).
+Bluesky gets the same text with @handles as plain names (superrare, transient labs, objkt, networked).
 Prices re-checked the day before each post.
 
 ## Fri Jan 1
@@ -14,21 +14,22 @@ about projection: the way we fill in the missing pieces and mistake potential fo
 **6pm · follow me on IG** (X draft already built)
 
 ## Sat Jan 2
-**11am · cowrie eyes** ⚠️ NEED SIERRA'S NOTES (year, size, what it's about)
+**11am · cowrie eyes** (new, never posted)
 "cowrie eyes" (2026) ✂️
 
-[one line from sierra]
+a porcelain face with cowrie shells for eyes, wrapped in a beaded headscarf dotted with red gems.
 
-hand-cut collage
+hand-cut collage from magazines and books · 10 × 7 in
 **2:30pm · Transient**
 "what are you?" (2026)
 
-1/1 · reserve auction · 0.2 eth on @TransientLabs ↓
-(⚠️ no description on the token; want to add a line?)
+as a black multiracial woman, "what are you?" is a question i've been asked more times than i can count. this work is about existing between categories while refusing to be reduced to one.
+
+1/1 · 0.2 eth reserve on @TransientLabs ↓
 **6pm · objkt**
 "patient history" (2026)
 
-inspired by my trips to the ER over the last couple of years, and how it feels to be a patient instead of just a person.
+inspired by my trips to the ER since the complications around my son's birth, and how it feels to be a patient instead of just a person.
 
 midjourney + digital painting · ed. 5 · 3 left · 20 tez on @objktcom ↓
 
@@ -42,7 +43,7 @@ striding over autumn mountains beneath a moss-draped oak … my last analog coll
 
 the patron saint of posting through it 🕯️ my first time taking images apart and glitching them by hand: midjourney base, animated with ribt//labs tools.
 
-1/1 · [price] on networked.art ↓
+1/1 · [price] on @networkeddotart ↓
 **6pm · objkt**
 "she wore (green) feathers" (2026) 🪶
 
@@ -74,7 +75,7 @@ last year my art traveled around the world 🌍
 **2:30pm · Transient**
 "family artifacts" (2026)
 
-toys, keepsakes and gifts become artifacts of childhood … small vessels that carry memory long after we outgrow them.
+before we left a visit with family friends, she handed my son a small toy robot. toys and keepsakes become artifacts of childhood … small vessels that carry memory.
 
 edition of 3 · 0.01 eth on @TransientLabs ↓
 **6pm · objkt**
@@ -94,15 +95,15 @@ last edition · 20 tez on @objktcom ↓
 
 "man who wears beads." in nigerian culture, beads often signify wealth, status and heritage.
 
-1/1 · $237 on networked.art ↓
-**6pm · personal / process** ⚠️ need a photo or idea from Sierra
+1/1 · $237 on @networkeddotart ↓
+**6pm · open** (ideas in chat)
 
 ## Thu Jan 7
 **11am · juujuu collects**
 **2:30pm · SuperRare**
 "mommy did it!!" (2026)
 
-about the little things parents take care of every day, and the moment a child realizes you'll always try to protect them.
+a few flies got into the apartment and i ran room to room with a towel. my son cried at the commotion, then pointed to one i'd missed … we were on the same team.
 
 1/1 · 0.15 eth · available on @SuperRare ↓
 **6pm · with you**
@@ -118,7 +119,9 @@ the tools behind my art 🛠️ [summary from the carousel]
 **2:30pm · Transient**
 "chasing butterflies" (2026) 🦋
 
-1/1 · reserve auction · 0.2 eth on @TransientLabs ↓
+my son ran toward something beautiful with a toddler's confidence. i chased him, but not fast enough to stop the fall. the butterfly is also a caution sign: kids see wonder where we see danger.
+
+1/1 · 0.2 eth reserve on @TransientLabs ↓
 **6pm · objkt**
 "mr. golden sun" (2026) ☀️
 
@@ -140,7 +143,7 @@ midjourney + digital painting · ed. 5 · 4 left · 20 tez on @objktcom ↓
 
 a pink quartz cluster that looks just like cotton candy … a crystal confection ✨
 
-1/1 · $158 on networked.art ↓
+1/1 · $158 on @networkeddotart ↓
 **6pm · vow to remember reel** (cross-post of the IG reel; count re-checked that day)
 
 ## Sun Jan 10
@@ -151,4 +154,4 @@ a pink quartz cluster that looks just like cotton candy … a crystal confection
 another early output from "cut from elsewhere," my titles.xyz model trained only on my hand-cut collages ✂️
 
 1/1 · 0.25 eth · available on @SuperRare ↓
-**6pm · personal / process** ⚠️ need a photo or idea from Sierra
+**6pm · open** (ideas in chat)

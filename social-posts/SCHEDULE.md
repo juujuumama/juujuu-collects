@@ -106,3 +106,5 @@ The X article ("everything i built while i was offline") is posted by hand on X,
 - Dec 29 (Sierra): apophyllite + garnet sold-out replies now link the HER collection (objkt.com/collections/KT1PNk2xJKsGHffXAGEJVniwHXkN7XcxxM1D) with "other artworks from the HER collection here ↓" instead of the token link.
 
 - Dec 29 fill: deep water X (6b32f71f13c76ae06204545d) scheduled Jan 1 11am; seen potential scheduled Jan 1 2:30pm, X 6b343a6b2a68e87cc6909bed / Bsky 6b343a6ef825697b227a3510 (price re-checked: 0.15). X/Bsky now 10/10. IG 9/10; the open slot is for system agents (Jan 10), which is waiting on IG handles.
+
+- Dec 29 (Sierra): deleted the 6pm flock city X post (still image + "u.s."). Redone as a video (social-posts/for-sale/flock-city.mp4, from the on-chain GIF) saying "united states", X 6b343e6e8c7ad6599fffa8ad, Tue 6:30pm. The Bluesky post (6b2afe2ea7f3c175859a6552) already went out with the old version. Lesson: use the animated original for animated works.

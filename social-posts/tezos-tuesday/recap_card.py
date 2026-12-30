@@ -49,9 +49,11 @@ def cover(im, w, h):
 
 
 def card(theme, works, out, idx, total, kicker):
-    rows = (len(works) + COLS - 1) // COLS
+    # 2 or 4 works: a 2-column grid with bigger tiles, so the card has no dead space
+    cols, tile, gap = (2, 780, 110) if len(works) in (2, 4) else (COLS, TILE, GAP)
+    rows = (len(works) + cols - 1) // cols
     top = 400
-    H = top + rows * (TILE + LABEL) + (rows - 1) * (GAP - 40) + 150
+    H = top + rows * (tile + LABEL) + (rows - 1) * (gap - 40) + 150
     H = max(H, int(W * 1.25)) if rows == 3 else H
     rng = np.random.default_rng(idx * 13 + 5)
     c = grain((W, H), PAPER, 9, seed=idx + 3).convert("RGBA")
@@ -64,30 +66,30 @@ def card(theme, works, out, idx, total, kicker):
     sub = kicker + (f"   ·   {idx}/{total}" if total > 1 else "")
     d.text((x0 + 4, 250), sub, font=F("type-b", 46), fill=INK)
     d.line([(x0, 325), (W - 130, 325)], fill=INK, width=3)
-    gx = (W - (COLS * TILE + (COLS - 1) * GAP)) // 2
-    ft, fa = F("serif-i", 40), F("type", 30)
+    gx = (W - (cols * tile + (cols - 1) * gap)) // 2
+    ft, fa = F("serif-i", 40 if tile == TILE else 48), F("type", 30 if tile == TILE else 36)
     for i, wk in enumerate(works):
-        r, col = divmod(i, COLS)
+        r, col = divmod(i, cols)
         # center a short last row
-        n_in_row = min(COLS, len(works) - r * COLS)
-        ox = gx + (COLS - n_in_row) * (TILE + GAP) // 2
-        x = ox + col * (TILE + GAP)
-        y = top + r * (TILE + LABEL + GAP - 40)
-        # whole artwork, no crop: fit inside the TILE box, centered, bottom-aligned to the label
+        n_in_row = min(cols, len(works) - r * cols)
+        ox = gx + (cols - n_in_row) * (tile + gap) // 2
+        x = ox + col * (tile + gap)
+        y = top + r * (tile + LABEL + gap - 40)
+        # whole artwork, no crop: fit inside the tile box, centered, bottom-aligned to the label
         src = Image.open(wk["file"]).convert("RGB")
-        s = min(TILE / src.width, TILE / src.height)
+        s = min(tile / src.width, tile / src.height)
         art = src.resize((max(1, int(src.width * s)), max(1, int(src.height * s))), Image.LANCZOS)
         fr = Image.new("RGBA", (art.width + 24, art.height + 24), (250, 247, 240, 255))
         fr.paste(art, (12, 12))
-        ax, ay = x + (TILE - art.width) // 2, y + (TILE - art.height)
+        ax, ay = x + (tile - art.width) // 2, y + (tile - art.height)
         deg = float(rng.uniform(-1.4, 1.4))
         shadow_paste(c, rotate(fr, deg), (ax - 12, ay - 12), offset=(4, 8), blur=9, opacity=0.35)
         if rng.random() < 0.55:
             c.alpha_composite(rotate(tape(130, 40, rng), float(rng.uniform(-25, 25))), (ax + art.width // 2 - 65, ay - 30))
         d = ImageDraw.Draw(c)
-        t = fit(d, f"“{wk['name'].lower()}”", ft, TILE)
-        d.text((x, y + TILE + 26), t, font=ft, fill=INK)
-        d.text((x + 2, y + TILE + 78), fit(d, clean_name(wk["artist"]).lower(), fa, TILE), font=fa, fill=DIM)
+        t = fit(d, f"“{wk['name'].lower()}”", ft, tile)
+        d.text((x, y + tile + 26), t, font=ft, fill=INK)
+        d.text((x + 2, y + tile + (78 if tile == TILE else 88)), fit(d, clean_name(wk["artist"]).lower(), fa, tile), font=fa, fill=DIM)
     d.text((W - 130, H - 70), "juujuumama.art", font=F("type", 28), fill=DIM, anchor="rs")
     c.convert("RGB").save(out, "JPEG", quality=92, optimize=True)
 

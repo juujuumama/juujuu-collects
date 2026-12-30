@@ -110,3 +110,5 @@ The X article ("everything i built while i was offline") is posted by hand on X,
 - Dec 29 (Sierra): deleted the 6pm flock city X post (still image + "u.s."). Redone as a video (social-posts/for-sale/flock-city.mp4, from the on-chain GIF) saying "united states", X 6b343e6e8c7ad6599fffa8ad, Tue 6:30pm. The Bluesky post (6b2afe2ea7f3c175859a6552) already went out with the old version. Lesson: use the animated original for animated works.
 
 - Dec 30 (Sierra): Thu Dec 31 11am burn it in the art replaced by summer of bites collected thank-you (first edition, @speakingtomato; card sold/summer-of-bites-collected.jpg; X 6b34fcf02d966fc1e39a9163 / Bsky 6b34fcf4897ea290667e16ce; reply = mint link). burn it in the art moved to Mon Jan 11 2:30pm (the next Transient day in the ETH rotation; still 3 of 3 left).
+
+- Dec 30: tezos tuesday FINAL CHAPTER recap drafted (cards tezos-tuesday/recap/final-chapter-*; 16 personal + 4 itan; X draft 6b350a700ddb17bb3ee0a3fb / Bsky draft 6b350a73066df54c8283e384). Waiting on Sierra: copy approval, entry count ("over 150" is an estimate from 181 replies), time (proposed 1pm today, once the 11am post frees a slot).

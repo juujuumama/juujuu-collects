@@ -114,3 +114,4 @@ The X article ("everything i built while i was offline") is posted by hand on X,
 - Dec 30: tezos tuesday FINAL CHAPTER recap drafted (cards tezos-tuesday/recap/final-chapter-*; 16 personal + 4 itan; X draft 6b350a700ddb17bb3ee0a3fb / Bsky draft 6b350a73066df54c8283e384). Waiting on Sierra: copy approval, entry count ("over 150" is an estimate from 181 replies), time (proposed 1pm today, once the 11am post frees a slot).
 
 - Dec 30 (Sierra): tezos tuesday FINAL CHAPTER recap approved, Wed 9:30am (X 6b350a700ddb17bb3ee0a3fb / Bsky 6b350a73066df54c8283e384); ìtàn card redone as a 2x2 grid. hand off // hands off moved 11am → 11:30am. burn it in the art temporarily moved to drafts to free a slot; to be re-scheduled to Jan 11 2:30pm after 9:30am (reminder set).
+- Dec 30: recap sent 9:30am on X and Bluesky; burn it in the art re-scheduled to Jan 11 2:30pm (X 6b31de6565381f754b83c253 / Bsky 6b31df62cd21efd262e1ea24).

@@ -31,8 +31,8 @@ Editions still minting:
 | family artifacts | 2026 | 0.01 eth | 3 of 3 | https://www.transient.xyz/mint/family-artifacts |
 | bird of paradise | 2026 | 0.005 eth | 1 of 3 (posted Dec 13) | https://www.transient.xyz/mint/bird-of-paradise |
 | drifting away | 2026 | 0.02 eth | 3 of 3 (posted recently) | https://www.transient.xyz/mint/drifting-away |
-| summer of bites | 2026 | 0.01 eth | 3 of 3 (posted Dec 25) | https://www.transient.xyz/mint/summer-of-bites |
-| burn it in the art | 2026 | 0.015 eth | 3 of 3 (scheduled Dec 31) | https://www.transient.xyz/mint/burn-it-in-the-art |
+| summer of bites | 2026 | 0.01 eth | 2 of 3 (1st collected by speakingtomato; thank-you Dec 31) | https://www.transient.xyz/mint/summer-of-bites |
+| burn it in the art | 2026 | 0.015 eth | 3 of 3 (scheduled Jan 11) | https://www.transient.xyz/mint/burn-it-in-the-art |
 
 ## networked.art (listed; year = mint year)
 | title | year | price | link |

@@ -14,6 +14,6 @@ Rules: ETH rotation SuperRare → Transient → networked.art (one a day, 2:30pm
 | Sat Jan 9 | objkt: slipping through my fingers | networked: cotton candy quartz (2023), $158 | vow to remember reel |
 | Sun Jan 10 | 🔒 juujuu collects | SR: a pain inside, 0.25 | personal / process (TBD) |
 
-Next Transient days (Jan 11+): midjourney medical, saint futbol, the power of love.
+Next Transient days (Jan 11+): Jan 11 burn it in the art (scheduled), then midjourney medical, saint futbol, the power of love.
 - Dec 28: Sierra: don't post system agents. Removed from X/Bluesky Jan 10 6pm.
 - Dec 29 (Sierra): vow promo moved Wed Dec 30 2:30pm → Sat Jan 2 6pm, replacing patient history (it moves to the next round). Wed Dec 30 2:30pm = garnet sold out.

@@ -4,7 +4,6 @@ The 8:12am morning reminder reads this file and includes open items. Check items
 
 ## Open
 - [ ] **Sun Jan 3 reel: ai psychosis summit, tokyo** (moved up from Jan 5 for the carousel → reel → still cadence). Draft video (no music) in reels/ig34-tokyo-summit-draft.mp4. Sierra adds music and posts it.
-- [ ] **Thu Dec 31 reel: algorithmic bloom at root 2 fruit (philly).** Draft video (no music) in reels/ig30-philly-root-2-fruit-draft.mp4. Sierra adds music and posts it.
 - [ ] **Reel captions:** reels/CAPTIONS.md.
 - [x] **"little bird" (2026) 1/1 video + music** scheduled Sun Dec 27 1pm (moved up by Sierra Dec 23), X 6b2c36573503cc1080c8a812 / Bsky 6b2c366aa67e7d5caa4d5afb (approved Dec 23). Queues now 10/10 on X and Bluesky.
 - [x] **Fri Dec 25 10am: "the house i became"** free 1/1 mint on Transient, scheduled (X 6b2c37760af4bcbb62622da0 / Bsky 6b2c37780af4bcbb62623033). Little tree moved to 4pm; cookie village to drafts (Sierra Dec 23).
@@ -16,6 +15,7 @@ The 8:12am morning reminder reads this file and includes open items. Check items
 - [ ] **Wed Jan 6 reel: the house i became (sold out).** Draft video (no music) in reels/ig37-the-house-i-became-draft.mp4, caption in reels/CAPTIONS.md. Sierra adds music and posts it. (Jan 4 + Jan 7 collages scheduled Dec 28.)
 
 ## Done
+- [x] **Thu Dec 31 reel: algorithmic bloom at root 2 fruit (philly).** Draft video (no music) in reels/ig30-philly-root-2-fruit-draft.mp4. Sierra adds music and posts it. Posted by Sierra Dec 31.
 - [x] **⏰ Mon Dec 28: schedule Instagram content** (Sierra asked Dec 27). Send Claude: the "2026 wrapped" carousel (Dec 31), a still for Jan 4, a reel for Jan 6, a still for Jan 7. Grid placeholders are the pink tiles. (done Dec 28)
 - [x] **⚠️ Exhibition reels start Mon Dec 28 (IG27): show your art in Philly or Tokyo.** Then Thu Dec 31 (IG30) another exhibition reel. (Sierra asked not to let her forget.) (done Dec 28)
 - [x] **⏰ Remind Sierra Mon Dec 28: send the "2026 wrapped" carousel + video** (she was updating them Dec 27). They go out Wed Dec 31 on X, Bluesky and IG. (done Dec 28)

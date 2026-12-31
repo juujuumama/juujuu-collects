@@ -1,5 +1,5 @@
 {
- "note": "Instagram posts in posting order. Add each new IG post here (image path is relative to social-posts/). type: reel | gen | collage. Reels are posted by Sierra by hand. type also: carousel | open (image null = placeholder tile); status \"suggested\" = waiting on Sierra.",
+ "note": "Instagram posts in posting order. Add each new IG post here (image path is relative to social-posts/). type: reel | gen | collage. Reels are posted by Sierra by hand. type also: carousel | open (image null = placeholder tile); status \"suggested\" = waiting on Sierra. | system agents (IG draft 6b3298da308dc3a0c63127c5) moved off Jan 10 for art vs artist (Sierra Dec 31); next open still slot once IG handles are in.",
  "posts": [
   {
    "n": 1,
@@ -284,9 +284,9 @@
   {
    "n": 41,
    "date": "2027-01-10",
-   "title": "system agents",
+   "title": "art vs artist",
    "type": "gen",
-   "image": "news/images/n1-system-agents.jpg"
+   "image": "art-vs-artist/art-vs-artist-2026.jpg"
   },
   {
    "n": 42,

@@ -122,3 +122,4 @@ The X article ("everything i built while i was offline") is posted by hand on X,
 - Dec 31 (Sierra): art vs artist on IG Sat Jan 10 11am (IG 6b368b3357624d7ef74b4848), replacing system agents (draft stays, next open still slot once handles are in).
 - Dec 31 (Sierra): both vow promos (Dec 31 6pm, Jan 6 6pm, X+Bsky) now use the moving montage vow/vow-22-left.mp4 instead of a still.
 - Dec 31 (Sierra): Fri Jan 1 11am is now the wish list new year post (objkt 1/1, 222 tez, gif for-sale/wish-list.gif), X 6b36d3f32d966fc1e36d4d79 / Bsky 6b36e12be2ea5b48368cece2. juujuu collects deep water moved to Sat Jan 2 2:30pm (X 6b32f71f13c76ae06204545d / Bsky 6b32f71b87798c4a5e648478). what are you? needs a new day.
+- Jan 1 (Sierra): Sun Jan 3 11am ancestral ground (X 6b37dbe47dc5efb2735427f2 / Bsky 6b37dbec4ded4d9c910c1163) and 6pm she wore (green) feathers, 50 tez checked (X 6b37dbf25491fab3503ea540 / Bsky 6b37dbfb4ded4d9c910c22e2). Queues X 10/10, Bsky 9/10.

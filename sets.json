@@ -406,7 +406,7 @@
   "theme": "amber",
   "today": "amber",
   "why": "",
-  "status": "planned",
+  "status": "drafted",
   "works": [
    {
     "src": "evm_0xe1c3e1eecf71928389a174ef7e11afe13612bd15_6.img",
@@ -445,7 +445,11 @@
     "focus_x": 0.5
    }
   ],
-  "template": "tape"
+  "template": "tape",
+  "buffer": {
+   "x": "6b390c2d7dc5efb273da7a18",
+   "bluesky": "6b390c3c7dc5efb273da83fe"
+  }
  },
  {
   "no": 10,

@@ -142,5 +142,23 @@
   "title": "Black Raven",
   "theme": "deep water",
   "drafted": "2026-12-28"
+ },
+ "evm:0xe1c3e1eecf71928389a174ef7e11afe13612bd15:6": {
+  "artist": "Ladejisolamide",
+  "title": "ADESEWA",
+  "theme": "amber",
+  "drafted": "2027-01-02"
+ },
+ "tezos:kt1mdqg2ka8duzyjhbnifbw2hezxy9axxzsu:1": {
+  "artist": "J. Franziska",
+  "title": "Anima Mundi: Thresholds [Teaser Edition]",
+  "theme": "amber",
+  "drafted": "2027-01-02"
+ },
+ "evm:0x1b33b5fdbe9f62785b8c035eefc2b1f423b7a4d8:11": {
+  "artist": "EVO",
+  "title": "As the Universe, So the Soul",
+  "theme": "amber",
+  "drafted": "2027-01-02"
  }
 }
